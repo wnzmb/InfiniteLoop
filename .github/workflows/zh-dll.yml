@@ -5,7 +5,7 @@ name: 简体中文 dll
 # 全流程在 GitHub 上跑：不需要用户的电脑开机，也不需要本地 gh 登录。
 on:
   schedule:
-    - cron: '10 4 * * *'   # 每天 12:40（UTC+8）
+    - cron: '10 4 * * *'   # 每天 12:10（UTC+8）
   workflow_dispatch:
     inputs:
       ref:
