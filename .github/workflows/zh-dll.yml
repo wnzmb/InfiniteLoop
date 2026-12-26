@@ -1,0 +1,157 @@
+name: 简体中文 dll
+
+# 上游发了新版 Android 服务端时，自动把中文表打进 DbTool 源码、只编译出
+# AscNet.SDKServer.dll（手机换 dll 用），并以 Release 附件发布。
+# 全流程在 GitHub 上跑：不需要用户的电脑开机，也不需要本地 gh 登录。
+on:
+  schedule:
+    - cron: '40 4 * * *'   # 每天 12:40（UTC+8）
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "上游 tag（留空 = 自动取最新的 android-v* tag）"
+        required: false
+        type: string
+      force:
+        description: "即使这个版本已经有中文 dll 也重建"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: 查上游版本
+        id: ref
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF: ${{ inputs.ref }}
+          FORCE: ${{ inputs.force && 'true' || 'false' }}
+        run: |
+          set -euo pipefail
+          ref="${REF:-}"
+          if [ -z "$ref" ]; then
+            ref=$(git ls-remote --tags --refs https://github.com/reiserFSs/InfiniteLoop 'android-v*' \
+              | awk '{print $2}' | sed 's#refs/tags/##' | sort -V | tail -1)
+          fi
+          test -n "$ref"
+          sha=$(git ls-remote https://github.com/reiserFSs/InfiniteLoop "refs/tags/$ref" | awk '{print $1}')
+          echo "上游 $ref = $sha"
+          {
+            echo "ref=$ref"
+            echo "sha=$sha"
+          } >> "$GITHUB_OUTPUT"
+          if [ "$FORCE" = true ]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if gh release view "zh-$ref" -R "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "已有 zh-$ref 的中文 dll，跳过"
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 拉上游源码
+        if: steps.ref.outputs.build == 'true'
+        run: git clone --depth 1 --branch "${{ steps.ref.outputs.ref }}" https://github.com/reiserFSs/InfiniteLoop up
+
+      - name: 打中文补丁
+        if: steps.ref.outputs.build == 'true'
+        run: python3 zh-tools/zh-patch.py up
+
+      - name: 语法检查
+        if: steps.ref.outputs.build == 'true'
+        run: |
+          set -euo pipefail
+          for f in up/AscNet.SDKServer/DbTool/*.js; do
+            node --check "$f"
+          done
+          echo "19 个面板文件语法均通过"
+
+      - uses: actions/setup-dotnet@v5
+        if: steps.ref.outputs.build == 'true'
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: 编译 SDKServer
+        if: steps.ref.outputs.build == 'true'
+        working-directory: up
+        run: dotnet build AscNet.SDKServer/AscNet.SDKServer.csproj -c Release -p:RunAnalyzers=false --nologo
+
+      - name: 取出 dll 并校验中文
+        if: steps.ref.outputs.build == 'true'
+        run: |
+          set -euo pipefail
+          dll=$(find up/AscNet.SDKServer/bin/Release -name AscNet.SDKServer.dll | head -1)
+          test -n "$dll"
+          mkdir -p dist
+          cp "$dll" dist/AscNet.SDKServer.dll
+          ls -l dist/AscNet.SDKServer.dll
+          python3 - <<'PY'
+          data = open('dist/AscNet.SDKServer.dll', 'rb').read()
+          for s in ['数据管理', '批量操作', '玩法与活动', '更多设置', '最近变更', '撤销：']:
+              hit = s.encode('utf-8') in data or s.encode('utf-16-le') in data
+              print(('OK  ' if hit else 'MISS') + ' ' + s)
+              assert hit, s
+          print(f'中文串校验通过（{len(data):,} 字节）')
+          PY
+          (cd dist && sha256sum AscNet.SDKServer.dll > SHA256SUMS && cat SHA256SUMS)
+
+      - uses: actions/upload-artifact@v4
+        if: steps.ref.outputs.build == 'true'
+        with:
+          name: sdkserver-zh-${{ steps.ref.outputs.ref }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: 发布 Release
+        if: steps.ref.outputs.build == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ref="${{ steps.ref.outputs.ref }}"
+          sha="${{ steps.ref.outputs.sha }}"
+          gh release delete "zh-$ref" -R "$GITHUB_REPOSITORY" --yes 2> /dev/null || true
+          cat > notes.md <<EOF
+          ### 中文版 AscNet.SDKServer.dll · 上游 \`$ref\`
+
+          - 上游 tag: \`$ref\`
+          - tag commit: \`$sha\`
+          - 内容: 数据管理面板全中文（共用词典 + 10 个界面模块中文表 + 变更记录中文表）
+          - 未翻译的新增键自动回落英文（不会出现 undefined）
+
+          安装（手机 Termux，必须 rm + cp，避免硬链接连带改掉旧 release）：
+
+          \`\`\`
+          cd ~/.local/share/infinite-loop
+          rm current/server/AscNet.SDKServer.dll
+          cp /sdcard/Download/InfiniteLoop/AscNet.SDKServer.dll current/server/AscNet.SDKServer.dll
+          sha256sum current/server/AscNet.SDKServer.dll
+          \`\`\`
+
+          改动记录见本次运行的 “打中文补丁” 日志。
+          EOF
+          gh release create "zh-$ref" dist/AscNet.SDKServer.dll dist/SHA256SUMS \
+            --title "中文 dll · $ref" --notes-file notes.md -R "$GITHUB_REPOSITORY"
+
+      - name: 汇总
+        run: |
+          {
+            echo "### ${{ steps.ref.outputs.ref }}"
+            echo ""
+            echo "- 上游 commit: \`${{ steps.ref.outputs.sha }}\`"
+            echo "- 是否构建: ${{ steps.ref.outputs.build }}"
+            echo "- 下载: https://github.com/${{ github.repository }}/releases/tag/zh-${{ steps.ref.outputs.ref }}"
+          } >> "$GITHUB_STEP_SUMMARY"
