@@ -65,6 +65,36 @@
       },
       errors: {},
     },
+  
+    'zh-CN': {
+      gr: {
+        title: '装备', all: '全部', weapons: '武器', memories: '意识', filter: '筛选', filters: '筛选条件',
+        rarityAll: '全部', rarityLabel: '星级', wornLabel: '佩戴', rarity: n => `${n}★`, rarityLow: '4★ 及以下', wornAll: '全部', worn: '已佩戴', unworn: '未佩戴',
+        byCharacter: '按构造体', anyone: '任意', lockedOnly: '仅已锁定', hypertunable: '可觉醒的意识', notMax: '仅未满级',
+        clearFilters: '清除筛选', apply: '显示这些', count: n => `${n} 件`,
+        meta: (l, m, b) => `Lv ${l}/${m} · 突破 ${b}`, resonanceShort: (n, m) => `共鸣 ${n}/${m}`, hypertuneShort: n => `觉醒 ${n}`, ocShort: (n, m) => `超越 ${n}/${m}`,
+        lockedTag: '已锁定', wornTag: '已佩戴', teamTag: '组队', maxTag: '满级',
+        select: '选择', selectDone: '结束选择', selected: n => `已选 ${n} 件`, selectHint: '点击即可选择', selectShown: '选择当前显示的全部', clearSelection: '清除选择',
+        actions: '对已选装备', actMax: '拉满', actMaxMeta: '突破、等级、超越与觉醒都到上限', actLock: '锁定', actUnlock: '解锁',
+        actDismantle: '拆解', actDismantleMeta: '和游戏里一样返还素材', actRemove: '删除', actRemoveMeta: '不返还任何素材',
+        confirmMax: n => `把 ${n} 件拉满？`, confirmDismantle: n => `拆解 ${n} 件？`, confirmRemove: n => `删除 ${n} 件？`,
+        confirmBulkBody: '已佩戴、已锁定和组队中的装备不能拆解或删除。可在变更记录里撤回。',
+        tooMany: n => `一次最多 ${n} 件。`, noneSelected: '请先选择装备。',
+        wearer: '佩戴者', nobody: '无人佩戴', putOn: '让构造体佩戴', putOnTo: n => `让 ${n} 佩戴`, chooseWearer: '要佩戴的构造体', noWearers: '没有能佩戴它的构造体。',
+        swapNote: '把武器从其他构造体身上移过来时，对方会拿到当前这件。',
+        lock: '锁定', lockMeta: '已锁定的装备不能拆解或删除', hypertune: '觉醒', hypertuneSlot: n => `觉醒槽 ${n}`,
+        on: '开', off: '关', turnOn: '觉醒', turnOff: '取消觉醒', needResonance: '请先在这个槽位放入共鸣。',
+        needMax: '觉醒要求意识处于最高突破与最高等级（用「拉满」即可提升）。', noEffect: '表里没有说明文本。',
+        hypertuneNote: '和游戏里一样，已放入共鸣的槽位可以觉醒。不消耗素材。',
+        suitTitle: n => `套装效果：${n}`, suitWorn: (n, w) => w ? `${w} 正在佩戴 ${n}` : '未佩戴，未生效', pieces: n => `${n} 件套`,
+        active: '生效中', remaining: n => `还差 ${n} 件`, members: list => `套装意识：${list}`, noSuitNames: '服务端的表里没有套装效果文本。',
+        oc: '超越（OC）', ocLevel: '超越等级', ocSuits: '已激活的意识套装', ocSuitsNote: '超越可选用的套装。未使用的可以移除。', chosen: '已选择',
+        removeSuit: '移除这套套装', removeSuitTitle: n => `移除 ${n}？`,
+        cubSkills: '佩戴技能', cubSkillsMeta: '已佩戴的主技能与支援技能', mainSkill: '主技能', support: n => `支援技能（最多 ${n} 个）`,
+        supportOver: n => `该品质最多 ${n} 个。`, cubLock: '锁定', noSupport: '没有支援技能。',
+      },
+      errors: {},
+    },
   };
   const own = STRINGS[A.T.lang] || STRINGS.en;
   A.T.gr = own.gr;
