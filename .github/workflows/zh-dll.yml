@@ -105,6 +105,21 @@ jobs:
               assert hit, s
           print(f'中文串校验通过（{len(data):,} 字节）')
           PY
+          python3 - <<'PY'
+          import base64, gzip, re, pathlib
+          cs = pathlib.Path('up/AscNet.Common/Database/Transfer/ZhNames.cs').read_text(encoding='utf-8')
+          head = cs.split('private const string Payload =', 1)[1].split(';', 1)[0]
+          payload = ''.join(re.findall(r'"([^"]*)"', head))
+          text = gzip.decompress(base64.b64decode(payload)).decode('utf-8')
+          lines = text.split('\n')
+          print(f'名字覆盖表 {len(lines)} 条')
+          assert len(lines) > 4000, '名字表条数异常'
+          for s in ['1\x1fCogs\t螺母', '3\x1fBlack Card\t黑卡', '4\x1fSerum\t免疫血清']:
+              assert s in text, s
+          data = pathlib.Path('dist/AscNet.SDKServer.dll').read_bytes()
+          assert b'ZhNames' in data, 'dll 里没有 ZhNames'
+          print('名字覆盖表校验通过')
+          PY
           (cd dist && sha256sum AscNet.SDKServer.dll > SHA256SUMS && cat SHA256SUMS)
 
       - uses: actions/upload-artifact@v4
@@ -129,7 +144,7 @@ jobs:
 
           - 上游 tag: \`$ref\`
           - tag commit: \`$sha\`
-          - 内容: 数据管理面板全中文（共用词典 + 10 个界面模块中文表 + 变更记录中文表）
+          - 内容: 数据管理面板全中文（共用词典 + 10 个界面模块中文表 + 变更记录中文表）\n- 数据名: 道具 / 构造体 / 装备 / 涂装名称换成国服简体中文（查不到回落英文）
           - 未翻译的新增键自动回落英文（不会出现 undefined）
 
           安装（手机 Termux，必须 rm + cp，避免硬链接连带改掉旧 release）：

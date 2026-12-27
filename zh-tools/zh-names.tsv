@@ -1,0 +1,4373 @@
+kind	id	english	chinese
+item	1	Cogs	螺母
+item	2	Black Card	黑卡
+item	3	Black Card	黑卡
+item	4	Serum	免疫血清
+item	5	Rainbow Card	虹卡
+item	6	Bullion	真钱
+item	7	Squad EXP	小队EXP
+item	8	Rainbow Card	虹卡
+item	9	Shard	碎片
+item	10	Rainbow Card	虹卡
+item	11	Friendship Point	友情点
+item	12	Skill Point	技能点
+item	13	Daily Activity	日活跃度
+item	14	Weekly Activity	周活跃度
+item	15	Particle	粒子
+item	16	Material	资材
+item	17	Scavenger MK-II	拾荒者MK-II
+item	18	Bounty EXP	赏金任务EXP
+item	19	Test item	测试道具
+item	20	Current	进度
+item	21	Fragment Shard	断章的碎片
+item	22	Scavenger MK-II	拾荒者MK-II
+item	23	War Zone Influence	战区影响力
+item	24	4★ Weapon Shard	4星·武器碎片
+item	25	5★ Weapon Shard	5星·武器碎片
+item	26	6★ Weapon Shard	6星·武器碎片
+item	27	4★ Memory Shard	4星·意识碎片
+item	28	5★ Memory Shard	5星·意识碎片
+item	29	6★ Memory Shard	6星·意识碎片
+item	30	Dorm Coin	宿舍币
+item	31	Decor Coin	家具币
+item	32	Coating Blueprint	涂装设计图
+item	33	Coating Sketch	涂装设计草稿
+item	34	A-Class Inver Material	A级逆元材料
+item	35	S-Class Inver Material	S级逆元材料
+item	36	Residence Permit	入住凭证
+item	37	Proof of Honor	赞誉之证
+item	38	Command Bureau Contribution	指挥局贡献
+item	39	United Achievement Points	联合绩点
+item	40	Command Bureau EXP	指挥局经验
+item	41	Return Progress	回归进度
+item	42	Type II Vote	二型投票券
+item	43	Progress	进度
+item	44	Pioneer Medal	先锋勋章
+item	45	Weapon Coating Blueprint	武器涂装设计图
+item	46	Beacon Amplifier Points	信标增幅点数
+item	47	Special Support Token	特殊支援信物
+item	48	S-Rank Uniframe Material	S级独域材料
+item	49	Scene Blueprint	场景设计图
+item	50	Action Points	行动力
+item	51	Aberrant Cube	畸变方块
+item	52	Add-On Unit	插件单元
+item	53	Command Bureau Name Change Card	指挥局改名卡
+item	54	War Zone Merit	战区功勋值
+item	55	Battle Data	战斗数据
+item	56	Kinetic Potion	动能试剂
+item	57	Core Module	核心模块
+item	58	Minor Core Module	低级核心模块
+item	59	Trap Doll	陷阱人偶
+item	60	Intel Value	情报值
+item	61	A-Rank Structure Material	A级架构材料
+item	62	S-Rank Structure Material	S级架构材料
+item	63	Signal Diffuser	信号扩散装置
+item	64	Signal Anchor	信号锚标
+item	65	Unipower Module	域能模块
+item	71	Bonus Move	加步数
+item	72	Enhanced Red	强化红
+item	73	Enhanced Blue	强化蓝
+item	74	Enhanced Yellow	强化黄
+item	75	Enhanced Basic Attack	强化普攻
+item	76	Clear One Row	消除一行
+item	77	Clear One Column	消除一列
+item	78	Clear Same Color	消除同色
+item	79	Change Orb	改变球
+item	80	Swap Orb	交换球
+item	91	Nanami: Storm	七实·风暴
+item	92	Lee: Palefire	里·异火
+item	93	Watanabe: Nightblade	渡边·夜刃
+item	94	Lucia: Plume	露西亚·鸦羽
+item	95	Vera: Garnet	薇拉·绯耀
+item	96	Letter of Invitation	角色邀请函
+item	97	Weapon Coupon	武器锻造券
+item	98	CUB Coupon	辅助机兑换券
+item	99	Rainbow Card	虹卡
+item	100	Strange Mark	怪异的印记
+item	101	Popular Gift	人气礼品
+item	102	Trade Voucher	贸易凭据
+item	103	Dispatch Certificate	遣测凭证
+item	104	Supply Card	物资供应卡
+item	105	Creation Operator	创生算符
+item	106	Makeup Sign-in Card	出勤补录卡
+item	107	Welcome Back Letter	回归信笺
+item	200	Phantom Pain Scar	幻痛伤痕
+item	201	Booster Structural Part - Yuan Ye	支援架构零件-元谒
+item	202	Booster Structural Part - Noctua	支援架构零件-沃托
+item	203	Booster Structural Part - Toniris	支援架构零件-庭霓
+item	204	Booster Structural Part - Frost Oath	支援架构零件-霜誓
+item	205	Booster Structural Part - Seeshell	支援架构零件-冷观
+item	206	Booster Structural Part - Nitor	支援架构零件-宵煌
+item	207	Booster Structural Part - Lingya	支援架构零件-伶崖
+item	208	Booster Structural Part - Boreas	支援架构零件-沧翊
+item	209	Booster Structural Part - Thorny	支援架构零件-棘钧
+item	210	Booster Structural Part - Jet Jaeger	支援架构零件-啸钺
+item	211	Booster Structural Part - Moonhopper	支援架构零件-暝月
+item	212	Booster Structural Part - Shimmer	支援架构零件-霏粼
+item	213	Booster Structural Part - Punchy	支援架构零件-掣矩
+item	214	Booster Structural Part - Rainbow	支援架构零件-虹霁
+item	215	Booster Structural Part - Motorbolt	支援架构零件-坼霆
+item	216	Booster Structural Part - Hades Fangs	支援架构零件-冥牙
+item	217	Booster Structural Part - Dawn Chorus	支援架构零件-昼翼
+item	218	Booster Structural Part - Cetus	支援架构零件-潜泽
+item	219	Booster Structural Part - Shadow Wing	支援架构零件-夜蝠
+item	220	Booster Structural Part - Huiyu	支援架构零件-徽羽
+item	221	Booster Structural Part - Guardrake	支援架构零件-肃噩
+item	222	Booster Structural Part - Dreamwing	支援架构零件-寐寤
+item	223	Booster Structural Part - Snowveil	支援架构零件-瑞雪
+item	224	Booster Structural Part - Corvus	支援架构零件-熠空
+item	225	Booster Structural Part - Bramble Angler	支援架构零件-鮟棘
+item	226	Booster Structural Part - Diamaton	支援架构零件-杼菱
+item	227	Booster Structural Part - Billie	支援架构零件-彼莉
+item	228	Booster Structural Part - Snow Waltz	支援架构零件-雪歌
+item	229	Booster Structural Part - Wrathfang	支援架构零件-啸牙
+item	230	Booster Structural Part - Mirage Blades	支援架构零件-幻影剑
+item	231	Booster Structural Part - Cavaliere	支援架构零件-科沃兹
+item	232	Booster Structural Part - Noctiluca	支援架构零件-浊璃
+item	233	Booster Structural Part - Scaled Rampart	支援架构零件-鳞垒
+item	234	Booster Structural Part - Levvi	支援架构零件-浮浮
+item	235	Booster Structural Part - Beep-Boop	支援架构零件-吡啵
+item	236	Booster Structural Part - Buzzling	支援架构零件-波灵
+item	237	Booster Structural Part - Morigan	支援架构零件-摩利甘
+item	238	Booster Structural Part - Ignis	支援架构零件-焰燧
+item	239	Booster Structural Part - Allos	支援架构零件-异身
+item	240	Booster Structural Part - Grand Duke	支援架构零件-大公
+item	241	Booster Structural Part - Patrick	支援架构零件-派德里
+item	242	Booster Structural Part - Zafkiel	支援架构零件-刻刻帝
+item	243	Booster Structural Part - Kelpie	支援架构零件-凯尔派
+item	244	Booster Structural Part - Vulpecula	支援架构零件-聆璃
+item	245	Booster Structural Part - Tyammat	支援架构零件-提安马特
+item	300	HQ Shard	基地残片
+item	310	Shark-speare Figurine	鲨士碧儿手办
+item	311	Shark-speare Figurine	鲨士碧儿手办
+item	312	Shark-speare Figurine	鲨士碧儿手办
+item	313	Shark-speare Figurine	鲨士碧儿手办
+item	314	Amberia Figure	安博莉亚手办
+item	315	Amberia Figure	安博莉亚手办
+item	316	Amberia Figure	安博莉亚手办
+item	317	Amberia Figure	安博莉亚手办
+item	318	Luna's Data Sample	露娜数据样本
+item	319	Luna's Data Sample	露娜数据样本
+item	320	Lost Fragment	古铭残片
+item	321	Permission Code	访问权限代码
+item	322	Unknown Rubbings	未知拓本
+item	323	Memory on Stage	舞台记忆
+item	324	Key of Truth	真理之钥
+item	325	Origami Windmill	纸质风车
+item	330	Luna's Data Sample	露娜数据样本
+item	331	Luna's Data Sample	露娜数据样本
+item	332	Pterygota Queen Sample	枢蛉后采样
+item	333	Pterygota Queen Sample	枢蛉后采样
+item	334	Pterygota Queen Sample	枢蛉后采样
+item	335	Pterygota Queen Sample	枢蛉后采样
+item	336	Planetary Sequence	行星序列
+item	337	Planetary Sequence	行星序列
+item	338	Planetary Sequence	行星序列
+item	339	Planetary Sequence	行星序列
+item	350	Challenge Medal	挑战勋章
+item	360	Tokarev Tower Badge	黑星高塔纪念章
+item	361	Sand Tower Badge	沙海高塔纪念章
+item	362	Theme Park Tower Badge	游乐场高塔纪念章
+item	363	Theme Park Tower Badge	游乐场高塔纪念章
+item	364	Theme Park Tower Badge	游乐场高塔纪念章
+item	365	Aurora Sky Badge	极光天穹纪念章
+item	366	Aurora Sky Badge	极光天穹纪念章
+item	367	Aurora Sky Badge	极光天穹纪念章
+item	368	Bai Ze Badge	白泽枢纪念章
+item	369	Bai Ze Badge	白泽枢纪念章
+item	370	Bai Ze Badge	白泽枢纪念章
+item	371	Babel Tower: Morgana Sicily	巴别塔·荒尘蜃楼
+item	372	Babel Tower: Morgana Sicily	巴别塔·荒尘蜃楼
+item	373	Babel Tower: Morgana Sicily	巴别塔·荒尘蜃楼
+item	374	Babel Tower: Maelstrom	巴别塔·洋流涡
+item	375	Babel Tower: Maelstrom	巴别塔·洋流涡
+item	376	Babel Tower: Maelstrom	巴别塔·洋流涡
+item	377	Babel Tower: Nocturnal Path	巴别塔·岖夜行
+item	378	Babel Tower: Nocturnal Path	巴别塔·岖夜行
+item	379	Babel Tower: Nocturnal Path	巴别塔·岖夜行
+item	380	Babel Tower: Ruins of Nothingness	巴别塔·化物归墟
+item	381	Babel Tower: Ruins of Nothingness	巴别塔·化物归墟
+item	382	Babel Tower: Ruins of Nothingness	巴别塔·化物归墟
+item	383	Babel Tower: Triumphant Tide	巴别塔·凯旋潮
+item	384	Babel Tower: Triumphant Tide	巴别塔·凯旋潮
+item	385	Babel Tower: Triumphant Tide	巴别塔·凯旋潮
+item	386	Babel Tower: Sidereal Impression	巴别塔·印象星空
+item	387	Babel Tower: Sidereal Impression	巴别塔·印象星空
+item	388	Babel Tower: Sidereal Impression	巴别塔·印象星空
+item	389	Babel Tower: Infernal Forest	巴别塔·幽界林海
+item	390	Babel Tower: Infernal Forest	巴别塔·幽界林海
+item	391	Babel Tower: Infernal Forest	巴别塔·幽界林海
+item	392	Babel Tower: Seamless Stars	巴别塔·无隙星泊
+item	393	Babel Tower: Seamless Stars	巴别塔·无隙星泊
+item	394	Babel Tower: Seamless Stars	巴别塔·无隙星泊
+item	395	Babel Tower: Ruin's Shade	巴别塔·烬域墟影
+item	396	Babel Tower: Ruin's Shade	巴别塔·烬域墟影
+item	397	Babel Tower: Ruin's Shade	巴别塔·烬域墟影
+item	400	Mark of Friendship	友情之印
+item	401	Nightmare Medal	噩梦勋章
+item	402	Ultima: Palefire	终解·异火
+item	403	Ultima: Lotus	终解·红莲
+item	404	Ultima: Eclipse	终解·蚀暗
+item	405	Ultima: Storm	终解·风暴
+item	406	Ultima: Lux	终解·流光
+item	407	Ultima: Dawn	终解·黎明
+item	408	Ultima: Luminance	终解·仰光
+item	409	Ultima: Tenebrion	终解·暗能
+item	410	Ultima: Nightblade	终解·夜刃
+item	411	Ultima: Blast	终解·爆裂
+item	412	Ultima: Bastion	终解·重能
+item	413	Ultima: Zero	终解·零度
+item	414	Ultima: Ember	终解·烬燃
+item	415	Ultima: Entropy	终解·乱数
+item	416	Ultima: Pulse	终解·脉冲
+item	417	Ultima: Crimson Abyss	终解·深红之渊
+item	418	Ultima - Astral	终解·夙星
+item	419	Ultima - Brilliance	终解·溢彩
+item	420	Ultima: Veritas	终解·真理
+item	421	Ultima: Silverfang	终解·银牙
+item	422	Ultima: Arclight	终解·弧光
+item	423	Ultima: Plume	终解·鸦羽
+item	424	Ultima: Rozen	终解·瑰丽
+item	425	Ultima: Crocotta	终解·狂犬
+item	426	Ultima: Rigor	终解·凛冽
+item	427	Ultima: Pavo	终解·雀翎
+item	428	Ultima: Qilin	终解·游麟
+item	429	Ultima: Laurel	终解·银冕
+item	430	Ultima: 2B	终解·2B
+item	431	Ultima: 9S	终解·9S
+item	432	Ultima: A2	终解·A2
+item	433	Ultima: Hypnos	终解·明觉
+item	434	Ultima: Tempest	终解·岚音
+item	435	Ultima: Glory	终解·荣光
+item	436	Ultima: XXI	终解·XXI
+item	437	Ultima: Garnet	终解·绯耀
+item	438	Ultima: Flambeau	终解·戏炎
+item	439	Ultima - Empyrea	终解·极昼
+item	440	Ultima: Capriccio	终解·幻奏
+item	441	Ultima: Dragontoll	终解·华钟
+item	442	Ultima: Starfarer	终解·遥星之座
+item	443	Ultima: Starveil	终解·隐星
+item	444	Ultima: Scire	终解·辉晓
+item	445	Ultima: Arca	终解·逆旅
+item	446	Ultima: Stigmata	终解·深痕
+item	447	Ultima: Vitrum	终解·琉璃
+item	448	Ultima: Hyperreal	终解·超刻
+item	449	Ultima: Kaleido	终解·万华
+item	450	Ultima: Crimson Weave	终解·深红囚影
+item	451	Ultima: Zitherwoe	终解·清商
+item	452	Ultima: Feral	终解·森息
+item	453	Ultima: Indomitus	终解·擎驱
+item	454	Ultima: Echo	终解·回音
+item	455	Ultima: Lost Lullaby	终解·深谣
+item	456	Ultima: BLACK★ROCK SHOOTER	终解·BRS
+item	457	Ultima: Epitaph	终解·尘铭
+item	458	Ultima: Shukra	终解·启明
+item	459	Ultima: Decryptor	终解·觅语
+item	460	Ultima: Oblivion	终解·终焉
+item	461	Ultima: Ardeo	终解·耀炎
+item	462	Ultima: Solacetune	终解·檀心
+item	463	Ultima: Lucid Dreamer	终解·明晰梦
+item	464	Ultima: Pyroath	终解·誓焰
+item	465	Ultima: Fulgor	终解·徊闪
+item	466	Ultima: Startrail	终解·芒星之迹
+item	467	Ultima: Parhelion	终解·幻日
+item	468	Ultima: Daemonissa	终解·谬影
+item	469	Ultima: Pianissimo	终解·希声
+item	470	Ultima: Daybreak	终解·破晓
+item	471	Ultima: Geiravor	终解·灼惘
+item	472	Ultima: Vergil	终解·维吉尔
+item	473	Ultima: Dante	终解·但丁
+item	474	Ultima: Crepuscule	终解·晖暮
+item	475	Ultima: Secator	终解·裁律
+item	476	Ultima: Aegis	终解·铮骨
+item	477	Ultima: Limpidity	终解·霁梦
+item	478	Ultima: Spectre	终解·骇影
+item	479	Ultima: Arete	终解·极锋
+item	480	Ultima: Dirge	终解·亡歌
+item	481	Ultima: Aeternion	终解·不落日
+item	482	Ultima: Inverse Crown	终解·逆冕
+item	483	Ultima: Lacrimosa	终解·安魂
+item	484	Ultima: Effulgence	终解·烬航
+item	485	Ultima: Kurumi Tokisaki	终解·时崎狂三
+item	486	Ultima: Anabasis	终解·破渊
+item	487	Ultima: Fortunaster	终解·祈星
+item	488	Ultima: Chaos	终解·卡俄斯
+item	501	Inver-Shard - Palefire	逆元碎片-异火
+item	502	Inver-Shard - Lotus	逆元碎片-红莲
+item	503	Inver-Shard - Eclipse	逆元碎片-蚀暗
+item	504	Inver-Shard - Zero	逆元碎片-零度
+item	505	Inver-Shard - Storm	逆元碎片-风暴
+item	506	Inver-Shard - Bastion	逆元碎片-重能
+item	507	Inver-Shard - Blast	逆元碎片-爆裂
+item	508	Inver-Shard - Nightblade	逆元碎片-夜刃
+item	509	Inver-Shard - Brilliance	逆元碎片-溢彩
+item	512	Inver-Shard - Dawn	逆元碎片-黎明
+item	513	Inver-Shard - Lux	逆元碎片-流光
+item	514	Inver-Shard - Veritas	逆元碎片-真理
+item	515	Inver-Shard - Pulse	逆元碎片-脉冲
+item	516	Inver-Shard - Tenebrion	逆元碎片-暗能
+item	517	Inver-Shard - Ember	逆元碎片-烬燃
+item	521	Inver-Shard - Entropy	逆元碎片-乱数
+item	522	Inver-Shard - Crimson Abyss	逆元碎片-深红之渊
+item	523	Inver-Shard - Luminance	逆元碎片-仰光
+item	528	Inver-Shard - Astral	逆元碎片-夙星
+item	531	Inver-Shard - Silverfang	逆元碎片-银牙
+item	532	Inver-Shard - Plume	逆元碎片-鸦羽
+item	533	Inver-Shard - Rozen	逆元碎片-瑰丽
+item	534	Inver-Shard - Crocotta	逆元碎片-狂犬
+item	535	Inver-Shard - Rigor	逆元碎片-凛冽
+item	536	Inver-Shard - Pavo	逆元碎片-雀翎
+item	537	Inver-Shard - Qilin	逆元碎片-游麟
+item	538	Inver-Shard - Laurel	逆元碎片-银冕
+item	539	Inver-Shard - Arclight	逆元碎片-弧光
+item	540	Inver-Shard - 2B	逆元碎片-2B
+item	541	Inver-Shard - 9S	逆元碎片-9S
+item	542	Inver-Shard - A2	逆元碎片-A2
+item	543	Inver-Shard - Hypnos	逆元碎片-明觉
+item	544	Inver-Shard - Tempest	逆元碎片-岚音
+item	545	Inver-Shard - Glory	逆元碎片-荣光
+item	546	Inver-Shard - XXI	逆元碎片-XXI
+item	547	Inver-Shard - Garnet	逆元碎片-绯耀
+item	548	Inver-Shard - Flambeau	逆元碎片-戏炎
+item	549	Inver-Shard - Empyrea	逆元碎片-极昼
+item	550	Inver-Shard - Capriccio	逆元碎片-幻奏
+item	551	Inver-Shard - Dragontoll	逆元碎片-华钟
+item	552	Inver-Shard - Starfarer	逆元碎片-遥星之座
+item	553	Inver-Shard - Starveil	逆元碎片-隐星
+item	554	Inver-Shard - Scire	逆元碎片-辉晓
+item	555	Inver-Shard - Arca	逆元碎片-逆旅
+item	556	Inver-Shard - Stigmata	逆元碎片-深痕
+item	557	Inver-Shard - Vitrum	逆元碎片-琉璃
+item	558	Inver-Shard - Hyperreal	逆元碎片-超刻
+item	559	Inver-Shard - Kaleido	逆元碎片-万华
+item	560	Inver-Shard - Crimson Weave	逆元碎片-深红囚影
+item	561	Inver-Shard - Zitherwoe	逆元碎片-清商
+item	562	Inver-Shard - Feral	逆元碎片-森息
+item	563	Inver-Shard - Indomitus	逆元碎片-擎驱
+item	564	Inver-Shard - Echo	逆元碎片-回音
+item	565	Inver-Shard - Lost Lullaby	逆元碎片-深谣
+item	566	Inver-Shard - BLACK★ROCK SHOOTER	逆元碎片-BRS
+item	567	Inver-Shard - Epitaph	逆元碎片-尘铭
+item	568	Inver-Shard - Shukra	逆元碎片-启明
+item	569	Inver-Shard - Decryptor	逆元碎片-觅语
+item	570	Inver-Shard - Oblivion	逆元碎片-终焉
+item	571	Inver-Shard - Ardeo	逆元碎片-耀炎
+item	572	Inver-Shard - Solacetune	逆元碎片-檀心
+item	573	Inver-Shard - Lucid Dreamer	逆元碎片-明晰梦
+item	574	Inver-Shard - Pyroath	逆元碎片-誓焰
+item	575	Inver-Shard - Fulgor	逆元碎片-徊闪
+item	576	Inver-Shard - Startrail	逆元碎片-芒星之迹
+item	577	Inver-Shard - Parhelion	逆元碎片-幻日
+item	578	Inver-Shard - Daemonissa	逆元碎片-谬影
+item	579	Inver-Shard - Pianissimo	逆元碎片-希声
+item	580	Inver-Shard - Daybreak	逆元碎片-破晓
+item	581	Inver-Shard - Geiravor	逆元碎片-灼惘
+item	582	Inver-Shard - Vergil	逆元碎片-维吉尔
+item	583	Inver-Shard - Dante	逆元碎片-但丁
+item	584	Inver-Shard - Crepuscule	逆元碎片-晖暮
+item	585	Inver-Shard - Secator	逆元碎片-裁律
+item	586	Inver-Shard - Aegis	逆元碎片-铮骨
+item	587	Inver-Shard - Limpidity	逆元碎片-霁梦
+item	588	Inver-Shard - Spectre	逆元碎片-骇影
+item	589	Inver-Shard - Arete	逆元碎片-极锋
+item	590	Inver-Shard - Dirge	逆元碎片-亡歌
+item	591	Inver-Shard - Aeternion	逆元碎片-不落日
+item	592	Inver-Shard - Inverse Crown	逆元碎片-逆冕
+item	593	Inver-Shard - Lacrimosa	逆元碎片-安魂
+item	594	Inver-Shard - Effulgence	逆元碎片-烬航
+item	595	Inver-Shard - Kurumi Tokisaki	逆元碎片-时崎狂三
+item	596	Inver-Shard - Anabasis	逆元碎片-破渊
+item	597	Inver-Shard - Fortunaster	逆元碎片-祈星
+item	598	Inver-Shard - Chaos	逆元碎片-卡俄斯
+item	1000	Christmas Voucher	圣诞礼品券
+item	1001	Starry Hairclip	星星发卡
+item	1002	Snowball Bomb	雪球炸弹
+item	1003	Ice-cream Voucher	冰淇淋兑换券
+item	1004	Golden Retriever	金毛犬玩具
+item	1005	Red Packet	九龙红包
+item	1006	Christmas Froggie	阿呆蛙·圣诞
+item	1007	Plush Sheep	绵羊玩偶
+item	1008	Sudoku Hell	地狱数独
+item	1009	Legends of the Wild	旷野传说
+item	1010	Portable Sewing Kit	便携缝纫包
+item	1011	Hometown Snowman	故乡雪人
+item	1012	Dragon Revelation	龙与异域启示录
+item	1013	Art Collection	世界名画大全
+item	1014	Old Guitar	古旧吉他
+item	1015	Biting Shark	咬人齿鲨
+item	1020	Mini Lantern	小灯笼
+item	1021	Message Card	留言贺卡
+item	1022	Venus Rose	晨星玫瑰
+item	1023	Venus Coupon	晨星印花券
+item	1024	Antique Mirror	古典手镜
+item	1025	Portable Detector	手持探测器
+item	1026	Sword Command	剑状指令
+item	1027	Signal Point	信号点
+item	1028	Race Token	赛跑代币
+item	1029	Enameled Plum Blossom	珐琅玉梅
+item	1030	New Year Token	岁首币
+item	1031	Fate Token	命运代币
+item	1032	Phantom Battery	蓄幻电池
+item	1033	Moon Dust	月尘
+item	1034	Crumpled Paper	碎纸团
+item	1035	Klein Bottle	无界之瓶
+item	1036	Energy Cube	束能立方
+item	1037	Tea Tin	罐装茶叶
+item	1038	Fairy Tale Page	童话撕页
+item	1039	Mango Hardtacks	芒果风味压缩饼干
+item	1040	Fair Judgment	公正裁决
+item	1041	Weeping Scale	哀涕虚鳞
+item	1042	Dodecahedron Dice	十二面骰
+item	1043	Honor Medal	荣耀勋章
+item	1044	Heavenly Tile	天官铭文瓦
+item	1045	Enter Key	回车键
+item	1046	Snow Orchid	雪影兰花
+item	1047	Songs of Yesteryears	遗时余音
+item	1048	Coupling Set	共耦集成组
+item	1049	Sleepless Star	失眠远星
+item	1050	New Year Present Test 1	年禧红封测试1
+item	1051	New Year Present Test 2	年禧红封测试2
+item	1052	New Year Present Test 3	年禧红封测试3
+item	1053	Dream's Amber	寄梦琥珀
+item	1054	Deduction Data	推演数据
+item	1055	Misono Badge	御园徽
+item	1056	Star Cookie	星星饼干
+item	1057	Lopsided Self	片面自我
+item	1058	Darkwick I	燃夜烛芯Ⅰ
+item	1059	Darkwick II	燃夜烛芯Ⅱ
+item	1060	Darkwick III	燃夜烛芯Ⅲ
+item	1061	Darkwick IV	燃夜烛芯Ⅳ
+item	1062	Darkwick V	燃夜烛芯Ⅴ
+item	1063	Sand Bishop	毒砂主教
+item	1064	Timeless Longing	慕绪凝时
+item	1065	Poker Guessing Preview Stage	新枝
+item	1066	Abnormal Sample UNK-9	异常样本UNK-9
+item	1068	Red Orb	红魔魂石
+item	1070	Tidal Tear I	弥潮之泪Ⅰ
+item	1071	Tidal Tear II	弥潮之泪Ⅱ
+item	1072	Tidal Tear III	弥潮之泪Ⅲ
+item	1073	Tidal Tear IV	弥潮之泪Ⅳ
+item	1074	Tidal Tear V	弥潮之泪Ⅴ
+item	1075	Adhesive Bandage	OK绷一绷
+item	1076	Battleforged Module	战铸模组
+item	1077	Dreamcatcher	捕梦网
+item	1078	Black Gold Bear Card	黑金熊卡
+item	1079	Whalesound Memory	鲸音存储器
+item	1080	Crimson Chip	红酣筹码
+item	1081	Beacon	引航灯
+item	1082	Crystallized Memory I	“凝固记忆”Ⅰ
+item	1083	Crystallized Memory II	“凝固记忆”Ⅱ
+item	1084	Crystallized Memory III	“凝固记忆”Ⅲ
+item	1085	Crystallized Memory IV	“凝固记忆”Ⅳ
+item	1086	Crystallized Memory V	“凝固记忆”Ⅴ
+item	1087	Topology Pick	拓扑拨片
+item	1088	Brass Pocket Watch	铜质怀表
+item	1089	F.O.S. Badge	法奥斯校徽
+item	1090	Egret	“清庭白鹭”
+item	1101	Return Invitation	回归邀请函
+item	1102	Merit Thank-You Note	功勋感谢函
+item	1103	Mini Frog Pendant	迷你阿呆蛙挂件
+item	1104	Sweet Fruit Pie	甜蜜水果馅饼
+item	1105	Sidekick	“小帮手”
+item	1106	Meritorious Points	勋业值
+item	1201	Display Pose - Nightblade	看板动作-夜刃
+item	1202	Display Pose - Crimson Abyss	看板动作-深红之渊
+item	1203	Display Pose - Starfarer	看板动作-遥星之座
+item	1204	Display Pose - Scire	看板动作-辉晓
+item	1205	Display Pose - Arca	看板动作-逆旅
+item	1206	Display Pose - Garnet	看板动作-绯耀
+item	1207	Fortune's Cast	颠扑几文
+item	2000	Light Colored Ceiling Blueprint	浅色天花板图纸
+item	2001	Metal Wall Blueprint	金属墙图纸
+item	2002	Metal Floor Blueprint	金属地板图纸
+item	2003	Incubator Blueprint	培育装置图纸
+item	2004	Coffee Table Blueprint	宿舍茶几图纸
+item	2005	Storage Box Blueprint	收纳箱图纸
+item	2006	Electric Cable Blueprint	电缆图纸
+item	2007	Thermostat Blueprint	温度调节器图纸
+item	2008	Window Blueprint	宿舍窗户图纸
+item	2009	Stool Blueprint	沙发凳图纸
+item	2010	Sofa Blueprint	长沙发图纸
+item	2011	Computer Chair Blueprint	电脑椅图纸
+item	2012	Computer Desk Blueprint	电脑桌图纸
+item	2013	Bed Blueprint	宿舍床图纸
+item	2014	Access Terminal Blueprint	数据终端图纸
+item	2015	Closet Blueprint	更衣柜图纸
+item	2016	Central Processor Blueprint	中央处理器图纸
+item	2017	Coffee Counter Blueprint	咖啡柜台图纸
+item	2018	Landscape Blueprint	风景画框图纸
+item	2019	Dark Leather Sofa Blueprint	深色皮沙发图纸
+item	2020	Wall Lamp Blueprint	挂壁灯图纸
+item	2021	Patio Window Blueprint	落地窗图纸
+item	2022	Menu Board Blueprint	菜单黑板图纸
+item	2023	Round Table Blueprint	浪漫圆桌图纸
+item	2024	Potted Plant Blueprint	盆栽植物图纸
+item	2025	Storage Rack Blueprint	置物柜图纸
+item	2026	Long Table Blueprint	长桌图纸
+item	2027	Tall Chair Blueprint	高脚凳图纸
+item	2028	Coffee Table Blueprint	咖啡茶几图纸
+item	2029	Table Set Blueprint	桌椅组合图纸
+item	2030	Cafe Floor Blueprint	咖啡厅地板图纸
+item	2031	Cafe Ceiling Blueprint	咖啡厅天花板图纸
+item	2032	Cafe Wall Blueprint	咖啡厅白墙图纸
+item	2033	Locker Blueprint	储物柜图纸
+item	2034	Fluorescent Light Blueprint	灯管图纸
+item	2035	Office Desk Blueprint	办公桌图纸
+item	2036	Blinds Blueprint	百叶窗图纸
+item	2037	Box of Parts Blueprint	设备箱图纸
+item	2038	Vending Machine Blueprint	自动贩卖机图纸
+item	2039	Control Terminal Blueprint	控制终端图纸
+item	2040	Messy Storage Rack Blueprint	杂乱置物架图纸
+item	2041	Toilet Blueprint	马桶图纸
+item	2042	Worktable Blueprint	维修台图纸
+item	2043	Bar Stool Blueprint	吧椅图纸
+item	2044	Bar Counter Blueprint	吧台图纸
+item	2045	Cloth Sofa Blueprint	布艺沙发图纸
+item	2046	Sofa Set Blueprint	拼接沙发图纸
+item	2047	Poster α Blueprint	海报α图纸
+item	2048	Poster β Blueprint	海报β图纸
+item	2049	Poster γ Blueprint	海报γ图纸
+item	2050	Neon Logo Blueprint	霓虹灯Logo图纸
+item	2051	Rack Blueprint	置物架图纸
+item	2052	Punk Floor Blueprint	朋克地板图纸
+item	2053	Punk Ceiling Blueprint	朋克天花板图纸
+item	2054	Punk Logo Wall Blueprint	朋克Logo墙图纸
+item	2055	Paper Window Blueprint	纸窗图纸
+item	2056	Cushion Chair Blueprint	坐垫椅图纸
+item	2057	Potted Bamboo Blueprint	盆栽竹图纸
+item	2058	Sakura Fan Blueprint	樱花和扇图纸
+item	2059	Hanging Painting Blueprint	挂画墙图纸
+item	2060	Japanese Shelf Blueprint	和风立柜图纸
+item	2061	Futon Blueprint	地铺图纸
+item	2062	Sakura Screen Blueprint	樱花折屏图纸
+item	2063	Katana Stand Blueprint	刀架矮柜图纸
+item	2064	Kotatsu Blueprint	被炉图纸
+item	2065	Drinking Table Blueprint	饮酒茶几图纸
+item	2066	Wooden Tub Blueprint	浴桶图纸
+item	2067	Japanese Lantern Blueprint	和风纸吊灯图纸
+item	2068	Japanese Floor Blueprint	和风地板图纸
+item	2069	Beam Ceiling Blueprint	木梁吊顶图纸
+item	2070	Sakura Wall Blueprint	樱花墙图纸
+item	2071	bilibili TV Blueprint	bilibili电视图纸
+item	2072	OPPO reno2 Blueprint	OPPOreno2图纸
+item	2073	taptap Console Blueprint	游戏机taptap图纸
+item	2074	vivoNEX Blueprint	vivoNEX图纸
+item	2075	Quick Pop Blueprint	好游快爆爆米花图纸
+item	2076	Huawei 5G Covered Blueprint	华为5G Covered图纸
+item	2077	4399 Game Cartridge Blueprint	4399游戏盒图纸
+item	2078	Black Shark Gaming Console Blueprint	黑鲨游戏机图纸
+item	2079	Mi Sign Blueprint	小米游戏招牌图纸
+item	2080	MyApp Claw Machine Blueprint	应用宝娃娃机图纸
+item	2081	Cyber Egg Blueprint	赛博蛋图纸
+item	2082	9game TV Blueprint	九游挂壁电视图纸
+item	2083	Retro Floor Lamp Blueprint	复古落地灯图纸
+item	2084	Double Bed Blueprint	欧式大床图纸
+item	2085	Mistletoe Wreath Blueprint	槲寄生花环图纸
+item	2086	Christmas Gift Pile Blueprint	圣诞礼物堆图纸
+item	2087	Nightstand Blueprint	烛台矮柜图纸
+item	2088	European Closet Blueprint	欧式大衣柜图纸
+item	2089	Wall Chandelier Blueprint	挂壁烛台灯图纸
+item	2090	Wall Clock Blueprint	挂壁摆钟图纸
+item	2091	Fireplace Blueprint	欧式暖炉图纸
+item	2092	Lattice Window With Curtain Blueprint	挂帘格子窗图纸
+item	2093	Christmas Tree Blueprint	圣诞树图纸
+item	2094	European Sofa Blueprint	欧式简约沙发图纸
+item	2095	Dawn (Oil on Canvas) Blueprint	油画《日出》图纸
+item	2096	European Bookshelf Blueprint	欧式书柜图纸
+item	2097	Christmas Table Blueprint	圣诞长餐桌图纸
+item	2098	European Chair Blueprint	欧式高背椅图纸
+item	2099	Cushion Stool Blueprint	坐垫矮凳图纸
+item	2100	Tile Floor Blueprint	瓷砖地板图纸
+item	2101	Christmas Wall Blueprint	圣诞装饰墙图纸
+item	2102	Chandelier Beam Blueprint	吊灯横梁图纸
+item	2103	bilibili Sofa Blueprint	哔哩哔哩沙发图纸
+item	2104	bilibili Home Theater Blueprint	哔哩哔哩影院图纸
+item	2105	bilibili Floor Lamp Blueprint	哔哩哔哩落地灯图纸
+item	2106	bilibili Cushion Blueprint	哔哩哔哩软凳图纸
+item	2107	bilibili Table Blueprint	哔哩哔哩小桌图纸
+item	2108	Floating Kuroro Blueprint	悬浮库洛洛图纸
+item	2109	Nubia Game Box Blueprint	努比亚百宝箱图纸
+item	2110	Trash Cans Blueprint	分类垃圾箱图纸
+item	2111	Triple Toilet Blueprint	三联装马桶图纸
+item	2112	Recharge Station Blueprint	临时充电站图纸
+item	2113	Camera Blueprint	摄影机图纸
+item	2114	Motorcycle Blueprint	标准制式摩托图纸
+item	2115	Sakura Screen Blueprint	樱花折屏图纸
+item	2116	Lantern Pole Blueprint	挂柱灯笼图纸
+item	2117	Chinese Tea Table Blueprint	中式茶几图纸
+item	2118	Chinese Armchair Blueprint	中式官帽椅图纸
+item	2119	Chinese Desk Blueprint	中式案台图纸
+item	2120	Chinese Bench Blueprint	中式长凳图纸
+item	2121	Chinese Chest of Drawers Blueprint	中式五斗柜图纸
+item	2122	Chinese Cupboard Blueprint	中式橱柜图纸
+item	2123	Earthenware Jar Blueprint	土陶酒坛图纸
+item	2124	Chinese Plant Stand Blueprint	中式花几图纸
+item	2125	Spring Couplet Blueprint	春联图纸
+item	2126	Teahouse's Flag Blueprint	茶馆挂旗图纸
+item	2127	Teahouse's Window Pane Blueprint	茶馆窗棂图纸
+item	2128	Teahouse's Counter Blueprint	茶馆柜台图纸
+item	2129	Chinese Floor Lamp Blueprint	中式落地灯图纸
+item	2130	Chinese Screen Blueprint	中式屏风图纸
+item	2131	Chinese Bed Blueprint	中式卧榻图纸
+item	2132	Teahouse's Door Blueprint	茶馆大门图纸
+item	2133	Hanging Lantern Blueprint	挂檐灯笼图纸
+item	2134	Chinese Carpet Blueprint	中式地毯图纸
+item	2135	Church Dome Blueprint	故所穹顶图纸
+item	2136	Church Floor Blueprint	教堂地砖图纸
+item	2137	Church Wall Blueprint	故所墙壁图纸
+item	2138	Church Pew Blueprint	教堂长椅图纸
+item	2139	Holy Coffin Blueprint	圣柩图纸
+item	2140	Church Niche Blueprint	教堂壁龛图纸
+item	2141	Church Chair Blueprint	教堂木椅图纸
+item	2142	Church Piano Bench Blueprint	教堂钢琴椅图纸
+item	2143	Church Pulpit Blueprint	教堂讲台图纸
+item	2144	Globe Blueprint	地球仪图纸
+item	2145	Holy Cross Blueprint	圣十字架图纸
+item	2146	Church Piano Blueprint	教堂钢琴图纸
+item	2147	Church Fence Blueprint	教堂护栏图纸
+item	2148	Church Flower Bed Blueprint	教堂花坛图纸
+item	2149	Stained Glass Window Blueprint	教堂彩窗图纸
+item	2150	Painting of Snow Blueprint	斯诺画像图纸
+item	2151	Holy Banner Blueprint	圣旗图纸
+item	2152	Church Secret Wall Blueprint	教堂暗墙图纸
+item	2153	Kowloong Banner Blueprint	九龙横幅图纸
+item	2154	Chessboard Floor Blueprint	棋盘地板图纸
+item	2155	Kowloong Cabin Wall Blueprint	九龙舱壁图纸
+item	2156	Kowloong Bench Blueprint	九龙长椅图纸
+item	2157	Kowloong Folding Bed Blueprint	九龙折叠床图纸
+item	2158	Kowloong Rack Blueprint	九龙置物架图纸
+item	2159	Kowloong Cauldron Blueprint	九龙方鼎图纸
+item	2160	Chess - Soldier (Red) Blueprint	棋子—兵(红)图纸
+item	2161	Chess - Pawn (Black) Blueprint	棋子—卒(黑)图纸
+item	2162	Chess - Advisor (Black) Blueprint	棋子—士(黑)图纸
+item	2163	Chess - Elephant (Black) Blueprint	棋子—象(黑)图纸
+item	2164	Chess - Chariot (Black) Blueprint	棋子—车(黑)图纸
+item	2165	Chess - Catapult (Black) Blueprint	棋子—炮(黑)图纸
+item	2166	Chess - General (Black) Blueprint	棋子—将(黑)图纸
+item	2167	Chess - Horse (Black) Blueprint	棋子—马(黑)图纸
+item	2168	Chess - Cannon (Red) Blueprint	棋子—炮(红)图纸
+item	2169	Chess - Marshal (Red) Blueprint	棋子—帅(红)图纸
+item	2170	Chess - Minister (Red) Blueprint	棋子—相(红)图纸
+item	2171	Chess - Horse (Red) Blueprint	棋子—马(红)图纸
+item	2172	Chess - Advisor (Red) Blueprint	棋子—仕(红)图纸
+item	2173	Chess - Chariot (Red) Blueprint	棋子—车(红)图纸
+item	2174	Kowloong Round Window	九龙圆窗图纸
+item	2175	Trading Panel Blueprint	交易面板图纸
+item	2176	Shallow Fish Tank Blueprint	浅滩鱼缸图纸
+item	2177	Island Beam Blueprint	海岛房梁图纸
+item	2178	Island Floor Blueprint	海岛地砖图纸
+item	2179	Coastal Wooden Wall Blueprint	海滨木墙图纸
+item	2180	Coastal Wine Cabinet Blueprint	海滨酒柜图纸
+item	2181	Island Entertainment Table Blueprint	海岛娱乐桌图纸
+item	2182	Island Patio Window Blueprint	海岛落地窗图纸
+item	2183	Island Window Blueprint	海岛窗台图纸
+item	2184	Island Long Table Blueprint	海岛长桌图纸
+item	2185	Island Sofa Blueprint	海岛沙发图纸
+item	2186	Island Mural Blueprint	海岛壁画图纸
+item	2187	Island Swim Ring Blueprint	海岛泳圈图纸
+item	2188	Island Chair Blueprint	海岛小椅图纸
+item	2189	Island Wall Lamp Blueprint	海滨壁灯图纸
+item	2190	Coastal Bed Blueprint	海滨床铺图纸
+item	2191	KFC Price List Blueprint	肯德基价目表图纸
+item	2192	KFC Cashier Counter Blueprint	肯德基收银台图纸
+item	2193	KFC Poster Blueprint	肯德基海报图纸
+item	2194	KFC Display Shelf Blueprint	肯德基展示架图纸
+item	2195	Snow Grill Blueprint	融雪烤炉图纸
+item	2196	Winter Ceiling Blueprint	凛冬天穹图纸
+item	2197	Snow Floor Blueprint	雪纹地板图纸
+item	2198	Winter Wall Blueprint	凛冬坚壁图纸
+item	2199	Winter Shelf Blueprint	凛冬立柜图纸
+item	2200	Winter Desk Blueprint	凛冬木桌图纸
+item	2201	Winter Window Blueprint	永冬之窗图纸
+item	2202	Icy Impressions Blueprint	冰裂印象图纸
+item	2203	Snow Table Blueprint	融雪圆桌图纸
+item	2204	Snow Sofa Blueprint	融雪沙发图纸
+item	2205	Snowy Night Cabinet Blueprint	夜雪木柜图纸
+item	2206	Snow Folding Chair Blueprint	雪纹折叠凳图纸
+item	2207	Winter Wall Lamp Blueprint	凛冬壁灯图纸
+item	2208	Winter Bed Blueprint	融雪木床图纸
+item	2209	Snowy Night Window Blueprint	夜雪之窗图纸
+item	2210	Winter Hunting Blueprint	凛冬狩猎图纸
+item	2211	Throne of Redemption Blueprint	赎罪高台图纸
+item	2212	Laughing Attic Blueprint	阁楼笑语图纸
+item	2213	Astrology Tiles Blueprint	卜星地砖图纸
+item	2214	Astrology Curtain Blueprint	卜星帷幕图纸
+item	2215	Sweet Shelf Blueprint	甜蜜柜子图纸
+item	2216	Astrology Table Blueprint	卜星圆桌图纸
+item	2217	Astrology Coffee Table Blueprint	卜星茶几图纸
+item	2218	Astrology Sofa Blueprint	卜星长沙发图纸
+item	2219	Astrology Chair Blueprint	卜星软凳图纸
+item	2220	Bed Curtain Blueprint	薄纱幕帘图纸
+item	2221	Mysterious Pot Blueprint	神秘煮锅图纸
+item	2222	Astrology Screen Blueprint	神秘纱帐图纸
+item	2223	Astrology Carpet Blueprint	卜星地毯图纸
+item	2224	Astrology Candlestick Blueprint	卜星烛台图纸
+item	2225	Carnival Stand Blueprint	狂欢立牌图纸
+item	2226	Candy Wallpaper Blueprint	糖彩壁纸图纸
+item	2227	Candy Floor Blueprint	糖彩地板图纸
+item	2228	Candy Flag Blueprint	糖彩旗帜图纸
+item	2229	Bakery Booth Blueprint	烘焙小铺图纸
+item	2230	Mousse Table Blueprint	慕斯角桌图纸
+item	2231	Macaron Stools Blueprint	马卡龙连凳图纸
+item	2232	Dreamy Narwhal Blueprint	甜梦角鲸图纸
+item	2233	Dreamy Projector Blueprint	甜梦放映机图纸
+item	2234	Pocky Divider Blueprint	波奇隔断图纸
+item	2235	Candy Pot Blueprint	糖彩盆栽图纸
+item	2236	Dark Choco Blueprint	彩奇黑巧图纸
+item	2237	Sweet Production Blueprint	甜蜜制造图纸
+item	2238	Twirling Donut Blueprint	旋转彩圈图纸
+item	2239	Dreamy Crystal Blueprint	甜梦水晶图纸
+item	2240	Candy Window Blueprint	糖彩橱窗图纸
+item	2241	Candy Board Blueprint	糖彩镖盘图纸
+item	2242	Macaron Stool (Green) Blueprint	马卡龙凳(绿)图纸
+item	2243	Macaron Stool (Purple) Blueprint	马卡龙凳(紫)图纸
+item	2244	Macaron Stool (Yellow) Blueprint	马卡龙凳(黄)图纸
+item	2245	Theater Wall Blueprint	戏园幕墙图纸
+item	2246	Theater Carpet Blueprint	戏园地毯图纸
+item	2247	Theater Crossbeam Blueprint	垂伞横梁图纸
+item	2248	Theater Bed Blueprint	戏园寝榻图纸
+item	2249	Floor Lamp Blueprint	席地明灯图纸
+item	2250	Bamboo Screen Blueprint	竹香屏风图纸
+item	2251	Theater Lamp Blueprint	戏园立灯图纸
+item	2252	Theater Drum Blueprint	戏园惊鼓图纸
+item	2253	Theater Stage Blueprint	青曲戏台图纸
+item	2254	Cloud Stand Blueprint	仙云饰架图纸
+item	2255	Snowy Blossoms Blueprint	踏雪寻梅图纸
+item	2256	Theater Bookshelf Blueprint	戏园书柜图纸
+item	2257	Theater Window Blueprint	戏园糙窗图纸
+item	2258	Theater Lounge Blueprint	戏园卧椅图纸
+item	2259	Theater Chair Blueprint	戏园板凳图纸
+item	2260	Theater Desk Blueprint	书台案牍图纸
+item	2261	Timber Block Blueprint	原木方格图纸
+item	2262	Stone Castle Blueprint	幽深石堡图纸
+item	2263	Skylight Ceiling Blueprint	天光穹顶图纸
+item	2264	Greenery Swing Blueprint	绿植摇椅图纸
+item	2265	Sugary Dream Blueprint	糖果美梦图纸
+item	2266	Magical Cabinet Blueprint	巧手魔橱图纸
+item	2267	Tea Table Blueprint	茶歇圆桌图纸
+item	2268	Cocoa Chair Blueprint	可可靠椅图纸
+item	2269	Tree Stump Blueprint	经年树桩图纸
+item	2270	Afternoon Leisure Blueprint	悠闲午后图纸
+item	2271	Forest Path Blueprint	林间小径图纸
+item	2272	Fondant Fence Blueprint	翻糖园篱图纸
+item	2273	Sweet Fragrance Blueprint	甜蜜芬芳图纸
+item	2274	Flower Stand Blueprint	绿植花架图纸
+item	2275	White Pillar Blueprint	白石立柱图纸
+item	2276	Wall Planter Blueprint	壁挂花池图纸
+item	2277	Stained Glass Blueprint	碎花拼彩图纸
+item	2278	Falling Star Ceiling Blueprint	坠星吊顶图纸
+item	2279	Starry Night Sleeping Pod Blueprint	星夜休眠舱图纸
+item	2280	Star Patterned Bed Blueprint	银河之怀图纸
+item	2281	Weapon Locker Blueprint	武器柜图纸
+item	2282	Multipurpose Tactics Table Blueprint	多功能战术桌图纸
+item	2283	Cleaning Expert Blueprint	清洁能手图纸
+item	2284	Night Telescope Blueprint	星夜望远镜图纸
+item	2285	Starry Wall Lamp Blueprint	繁星挂灯图纸
+item	2286	Moonlit Window Blueprint	星月夜窗图纸
+item	2287	Tactics Wall Blueprint	战术幕墙图纸
+item	2288	Lab White Wall Blueprint	实验室白墙图纸
+item	2289	Kowloong Bed Blueprint	九龙卧榻图纸
+item	2290	Simulated Military Sleeping Pod Blueprint	仿军用休眠舱图纸
+item	2291	Standard Military Sleeping Pod Blueprint	制式军用休眠舱图纸
+item	2292	Sofa Bed	沙发床图纸
+item	2293	Akdilek's Tool Cabinet Blueprint	阿迪莱工具柜图纸
+item	2294	Drawing Desk Blueprint	绘画桌图纸
+item	2295	Maintenance Station Type-X68 Blueprint	维修台X68式图纸
+item	2296	Maintenance Station Type-X69 Blueprint	维修台X69式图纸
+item	2297	Simple Cooking Bench Blueprint	简易料理台图纸
+item	2298	Standard Cooking Bench Blueprint	精致料理台图纸
+item	2299	Advanced Cooking Bench Blueprint	高级料理台图纸
+item	2300	Wooden Dummy Blueprint	木人桩图纸
+item	2301	Ordinary Dress Blueprint	礼服基本款图纸
+item	2302	Haute Couture Dress Blueprint	礼服高定款图纸
+item	2303	Jellyfish Bowl Blueprint	悬浮水母缸图纸
+item	2304	Holographic Galaxy Model Blueprint	全息星系模型图纸
+item	2305	Racing Moto Blueprint	电掣摩托图纸
+item	2306	Polar Deadwood Blueprint	极地枯木图纸
+item	2307	Drinking Dispenser: Basic Blueprint	畅饮机·基本型图纸
+item	2308	Drinking Dispenser: With Tray Table Blueprint	畅饮机·供餐型图纸
+item	2309	Basic-type Video Game Machine Blueprint	基础式电玩组机图纸
+item	2310	Home-type Video Game Machine Blueprint	家用式电玩组机图纸
+item	2311	STAR Drum Set	STAR架子鼓图纸
+item	2312	Snack Shelf Blueprint	零食架图纸
+item	2313	Portable Phonograph Blueprint	随行留声机图纸
+item	2314	Purple Feathered Bow Rest Blueprint	紫羽弓架图纸
+item	2315	White Feathered Bow Rest Blueprint	白羽弓架图纸
+item	2316	Holographic Fireworks Blueprint	全息烟火图纸
+item	2317	Holographic FC Fireworks Blueprint	全息控频烟火图纸
+item	2318	Route Display Panel Blueprint	行程表图纸
+item	2319	Strike Hawk's Dispatching Display Panel Blueprint	突击鹰调度表图纸
+item	2320	Movie Poster Blueprint	电影海报图纸
+item	2321	Daily Practice Blueprint	每日练习图纸
+item	2322	Classroom Blackboard Blueprint	书写青春图纸
+item	2323	Air Purifier Blueprint	清新空气图纸
+item	2324	Cardboard Boxes Blueprint	纸箱堆砌图纸
+item	2325	Spare Supplies Blueprint	后备物资图纸
+item	2326	Bunting Banners Blueprint	手工彩旗图纸
+item	2327	Classroom Chair Blueprint	教室课椅图纸
+item	2328	Classroom Table Blueprint	教室课桌图纸
+item	2329	Wooden Floor Blueprint	实木地板图纸
+item	2330	Janitor's Lockers Blueprint	光荣劳动图纸
+item	2331	Basketball Hoop Blueprint	扣篮高手图纸
+item	2332	Running Track Blueprint	最后冲刺图纸
+item	2333	Scoreboard Blueprint	逆转时刻图纸
+item	2334	Snack Table Blueprint	零食满载图纸
+item	2335	Summerfest Stage Blueprint	夏祭舞台图纸
+item	2336	Vault Sofa Blueprint	跳马沙发图纸
+item	2337	Colorful Wallpaper Blueprint	缤纷墙纸图纸
+item	2338	Water Cooler Blueprint	水分补给图纸
+item	2339	Classroom Window Blueprint	耀眼阳光图纸
+item	2340	Milky Way Bridge Blueprint	银汉迢渡图纸
+item	2341	Cloud Beam blueprint	弄巧纤云图纸
+item	2342	Moondew Lantern Blueprint	玉露缘照图纸
+item	2343	Magpie Window Blueprint	金风鹊窗图纸
+item	2344	Lotus Cake Stool Blueprint	莲蓉月饼凳图纸
+item	2345	Cream Cake Stool Blueprint	奶油月饼凳图纸
+item	2346	Ice-cream Cake Stool Blueprint	冰淇淋月饼凳图纸
+item	2347	Green Bean Cake Stool Blueprint	绿豆月饼凳图纸
+item	2348	Five Nuts Cake Stool Blueprint	五仁月饼凳图纸
+item	2349	Cake Table Blueprint	皎月圆桌图纸
+item	2350	Simple Medical Trolley Blueprint	简易护理推车图纸
+item	2351	Common Physiotherapy Bed Blueprint	通用理疗床图纸
+item	2352	Medic Sleeping Chamber Blueprint	医疗睡舱图纸
+item	2354	Cellular Structure Rings Blueprint	胞体连环图纸
+item	2355	Star Tower of Life Blueprint	命之星塔图纸
+item	2356	Surgical Record Screen Blueprint	手术用记录屏图纸
+item	2357	Doctor's Office Desk Blueprint	医生办公台图纸
+item	2358	Cultivation Square Blueprint	维育方土图纸
+item	2359	Beehive Table Blueprint	蜂巢矮桌图纸
+item	2360	Indicator Screen Blueprint	指示屏幕图纸
+item	2361	Robotic Arm with Screen Blueprint	屏幕化机械臂图纸
+item	2362	Beehive Stand Blueprint	蜂巢饰架图纸
+item	2363	Double-Deck Cart Blueprint	双层推车图纸
+item	2364	Star of Life Sofa Bed Blueprint	生命之星沙发床图纸
+item	2365	Case History Terminal Blueprint	病历终端图纸
+item	2366	Wall of Prayers Blueprint	祈祷灰墙图纸
+item	2367	Winged Snake Scepter Blueprint	翼蛇杖图纸
+item	2368	Physiotherapy Chair Blueprint	理疗椅图纸
+item	2369	Stained Glass Window Blueprint	彩窗图纸
+item	2370	STAR Rock Drum Set Blueprint	STAR摇滚鼓组图纸
+item	2371	Pigeon Cage Globe Blueprint	笼球仪图纸
+item	2372	Whale Song Phonograph Blueprint	鲸歌留声机图纸
+item	2373	Confessional Blueprint	告解室图纸
+item	2374	White Dress Blueprint	纯白礼服图纸
+item	2375	Kuroro Bar Counter Blueprint	库洛洛吧台图纸
+item	2376	Disco Ball Blueprint	迪斯科球图纸
+item	2377	Kuroro Sticker Blueprint	库洛洛贴纸图纸
+item	2378	DJ Booth Blueprint	DJ台图纸
+item	2380	Clang-Clang Electronic Drum Set Blueprint	咚咚锵电子鼓图纸
+item	2381	Super High Dancing Floor Blueprint	嗨翻舞池图纸
+item	2382	Tuner Electric Guitar Blueprint	调音电吉他图纸
+item	2383	Distortion Microphone Blueprint	变音麦克风图纸
+item	2384	Disco Sofa Blueprint	迪厅沙发图纸
+item	2385	Shining Stage Blueprint	闪亮舞台图纸
+item	2386	Stereo Speaker Blueprint	环式音箱图纸
+item	2387	Disco Stool Blueprint	迪厅矮凳图纸
+item	2388	Volume Table Blueprint	音律圆桌图纸
+item	2389	Music Wave Wall Blueprint	音浪示墙图纸
+item	2390	Kuroro Display Case Blueprint	库洛洛展示柜图纸
+item	2391	Score Monster Blueprint	得分怪兽图纸
+item	2392	Throne Blueprint	Throne图纸
+item	2393	Godfather's Coat Rack Blueprint	教父衣架图纸
+item	2394	Areca Palm Blueprint	暗室青葵图纸
+item	2395	Kingpin's Round Table Blueprint	话事圆桌图纸
+item	2396	Spring Scenery Window Blueprint	春色窥窗图纸
+item	2397	Marble Stool Blueprint	坐石听雪图纸
+item	2398	Rockery Ornament Blueprint	倚壁观山图纸
+item	2399	Stone Go Board Blueprint	闲饮执棋图纸
+item	2400	Greeting Pine Blueprint	迎客松图纸
+item	2401	Neon Lion Blueprint	瑞狮衔霓图纸
+item	2402	Mosaic Floor Blueprint	马赛克地板图纸
+item	2403	Green Grating Blueprint	青翠格栅图纸
+item	2404	Colorful Ceiling Blueprint	琳琅满目图纸
+item	2405	Moment of Respite Blueprint	小憩片刻图纸
+item	2406	Good Sleep Rocking Chair Blueprint	渐入佳境图纸
+item	2407	Vending Machine Closet Blueprint	任君挑选图纸
+item	2408	Square Restaurant Table Blueprint	有劳餐牌图纸
+item	2409	Round Restaurant Table Blueprint	有劳下单图纸
+item	2410	Restaurant Folding Chair Blueprint	万用好手图纸
+item	2411	Beverage Box Blueprint	饮料补给图纸
+item	2412	Dining Car Blueprint	冲锋餐车图纸
+item	2413	Chinese Lantern Blueprint	老巷街灯图纸
+item	2414	Plastic Stool Blueprint	噔噔噔凳图纸
+item	2415	Traffic Light Blueprint	地标建筑图纸
+item	2416	Red Envelope Citrus Tree Blueprint	大桔利是图纸
+item	2417	Firecrackers Decoration Blueprint	鞭炮挂饰图纸
+item	2418	Chinese Character Decoration Blueprint	老字号图纸
+item	2419	Nostalgic Screen Blueprint	岁月间距图纸
+item	2420	Retro Screens Blueprint	旧时风格图纸
+item	2421	Full of Power Blueprint	充满帕瓦图纸
+item	2422	Knight's Dream Blueprint	骑士梦境图纸
+item	2423	Precious Collection Blueprint	珍贵典藏图纸
+item	2424	Smart Brain Blueprint	武装头脑图纸
+item	2425	Symbol of Lordship Blueprint	领主象征图纸
+item	2426	Weapons of Glory Blueprint	荣耀武具图纸
+item	2427	Nature's Embrace Blueprint	拥抱自然图纸
+item	2428	Fruits and Veggies Blueprint	果蔬来喽图纸
+item	2429	Minimalism Blueprint	超简主义图纸
+item	2430	Lawn Stool Blueprint	草坪矮凳图纸
+item	2431	Fruit and Veggie Pool Blueprint	果蔬泳池图纸
+item	2432	Fluffy Haicma Blueprint	蓬松哈卡玛图纸
+item	2433	Album Decoration Blueprint	专辑挂饰图纸
+item	2434	Tea Party Table Blueprint	茶话长桌图纸
+item	2435	Dessert Party Blueprint	甜品派对图纸
+item	2436	Tea Time Blueprint	茶歇时光图纸
+item	2437	Mr. Bunny Blueprint	白兔先生图纸
+item	2438	Wonderland Invitation Blueprint	仙境邀约图纸
+item	2439	Fantasy World Blueprint	幻想边界图纸
+item	2440	Truther Seeker Sofa Blueprint	求真沙发图纸
+item	2441	Thinking Chair Blueprint	沉思之座图纸
+item	2442	Unveiling Desk Blueprints	揭秘之台图纸
+item	2443	Deduction Table Blueprint	演绎圆桌图纸
+item	2444	Inspiration Fireplace Blueprint	灵感炉焰图纸
+item	2445	Detective Board Blueprint	追迹拼图图纸
+item	2446	Audiophile Cabinet Blueprint	爱乐之柜图纸
+item	2447	Ruins of the End Blueprint	终焉之墟图纸
+item	2448	Sea of Books Bookshelf Blueprint	书海木柜图纸
+item	2449	Warm Tea Blueprint	暖灯茶话图纸
+item	2450	Cotton Cushion Chair Blueprint	温棉轻语图纸
+item	2451	Trolley Blueprint	运载推车图纸
+item	2452	Universe Gaze Blueprint	遥望宇宙图纸
+item	2453	Tea Cabinet Blueprint	蒲茶窑柜图纸
+item	2454	Flowing Stream Blueprint	曲水碧流图纸
+item	2455	Hollyhock Chair Blueprint	葵蒿短椅图纸
+item	2456	Rice's Aroma Stove Blueprint	糯香炉灶图纸
+item	2457	Pouring Greenness Blueprint	结高坠绿图纸
+item	2458	Grass Ornament Blueprint	芳草华段图纸
+item	2459	Firefly Memory Blueprint	梦萤时忆图纸
+item	2460	Classic Style Blueprint	经典格调图纸
+item	2461	Sunset Electric Wave Blueprint	残阳电波图纸
+item	2462	Neon Sky Blueprint	天上霓虹图纸
+item	2463	Locomotive Sofa Blueprint	车头沙发图纸
+item	2464	Car Back Sofa Blueprint	车尾沙发图纸
+item	2465	Car Bed Blueprint	汽车床图纸
+item	2466	Old Style Freezer Blueprint	老派冰柜图纸
+item	2467	Vendor Machine GOGO Blueprint	售卖机GOGO图纸
+item	2468	Nostalgia Blueprint	怀旧时光图纸
+item	2469	Restaurant Chair Blueprint	餐厅椅图纸
+item	2470	Hit Song Blueprint	流行金曲图纸
+item	2471	Four-Stroke Bar Counter Blueprint	四冲程吧台图纸
+item	2472	Dusk Blueprint	黄昏图纸
+item	2473	This Way Please Blueprint	请往此处图纸
+item	2474	Sunset Light Board Blueprint	灯牌·日落图纸
+item	2475	Golden Age Blueprint	黄金时代图纸
+item	2476	Starless Night Blueprint	无星夜图纸
+item	2477	Great View Blueprint	曜景图纸
+item	2478	Dream of Ginkgos Blueprint	银杏入梦图纸
+item	2479	Feast Under the Moon Blueprint	飨月宴席图纸
+item	2480	Moon Drumstool Blueprint	飨月鼓凳图纸
+item	2481	Grape Arbor Blueprint	醉卧葡萄架低香图纸
+item	2482	Moonlit Basket Blueprint	桂影芳图纸
+item	2483	Crystal Fantasy Blueprint	晶莹幻想图纸
+item	2484	Candy Workbench Blueprint	糖果工作台图纸
+item	2485	Sewing Dreams Blueprint	缝合梦境图纸
+item	2486	Candy Workchair Blueprint	糖果工作椅图纸
+item	2487	Circular Showcase Blueprint	独立展柜图纸
+item	2488	Dreamy White Blossoms Blueprint	梦境白花图纸
+item	2489	Design Toolboard Blueprint	设计工具板图纸
+item	2490	Tranquil Toy Box Blueprint	镜寂玩具箱图纸
+item	2491	Levi-Gun Repair Bench Blueprint	浮游炮整备台图纸
+item	2492	Shadow Tiles Blueprint	本影地砖图纸
+item	2493	Shadow Wall Blueprint	本影幕墙图纸
+item	2494	Ceiling Lamps Blueprint	灯箱吊顶图纸
+item	2495	Modern Lounge Chair Blueprint	简约沙发椅图纸
+item	2496	Smart Bed Blueprint	智能睡床图纸
+item	2497	Photo Showcase Blueprint	摄影展柜图纸
+item	2498	Optic Workbench Blueprint	光学工具台图纸
+item	2499	Photo Studio Counter Blueprint	摄影室柜台图纸
+item	2500	Post-editing Workbench Blueprint	后期工作台图纸
+item	2501	Exposure Center Blueprint	曝光台图纸
+item	2502	Printing Center Blueprint	冲印台图纸
+item	2503	OMP-2 Camera Blueprint	OMP-2相机图纸
+item	2504	Automatized Studio Blueprint	自动化影棚图纸
+item	2505	Old Days' Photography Blueprint	旧日影踪图纸
+item	2506	Darkroom's Diffuser Blueprint	暗房散光灯图纸
+item	2507	Studio Glass Window Blueprint	影棚玻璃窗图纸
+item	2508	Drying Board Blueprint	成片风干墙图纸
+item	2509	Blackout Partition Wall (L) Blueprint	滤光隔断(左)图纸
+item	2510	Blackout Partition Wall (R) Blueprint	滤光隔断(右)图纸
+item	2511	Lorenz Hourglass Blueprint	洛伦兹沙漏图纸
+item	2512	Vintage Tiles Blueprint	古典地砖图纸
+item	2513	Vintage Wallpaper Blueprint	古典墙纸图纸
+item	2514	Barrel Vault Blueprint	工棚拱顶图纸
+item	2515	Vintage Armchair Blueprint	古典沙发图纸
+item	2516	Nap Time Blueprint	即时小憩图纸
+item	2517	Shelf for Reference Books Blueprint	工具书陈列柜图纸
+item	2518	Temporary Rack Blueprint	临时置物架图纸
+item	2519	Vintage Coffee Table Blueprint	古典茶几图纸
+item	2520	Conference Table Blueprint	研讨会议桌图纸
+item	2521	Inspection Workbench Blueprint	测定工作台图纸
+item	2522	Vintage Workchair Blueprint	古典工作椅图纸
+item	2523	Celadon Fluted Vase Blueprint	青瓷玉壶春图纸
+item	2524	Collectible 2001 Blueprint	“藏品2001”图纸
+item	2525	Echo Blueprint	“回响”图纸
+item	2526	Vintage Wall Lamp Blueprint	古典壁灯图纸
+item	2527	Specimen 8543 Blueprint	“标本8543”图纸
+item	2528	The Watcher Blueprint	“守望者”图纸
+item	2529	Vintage Arch Window Blueprint	古典拱窗图纸
+item	2530	Atelier Blueprint	绘画工作站图纸
+item	2531	Watermelon Dojo Blueprint	西瓜武道场图纸
+item	2532	M&M's Dispenser Blueprint	M&M'S豆机图纸
+item	2533	Gold-Inlaid Tiles Blueprint	金镶地砖图纸
+item	2534	Lacquered Woodcarving Wall Blueprint	漆木雕墙图纸
+item	2535	Decorative Lanterns Blueprint	阑珊灯火图纸
+item	2536	Arhat Couch Blueprint	罗汉榻图纸
+item	2537	Silken Wooden Bed Blueprint	锦绣木床图纸
+item	2538	Cypress Bookcase Blueprint	青柏书柜图纸
+item	2539	New Year's Eve Feast Blueprint	新春年夜图纸
+item	2540	Solid Wooden Stool Blueprint	实木圆凳图纸
+item	2541	Lion Dance Costume Rack Blueprint	舞狮套装图纸
+item	2542	Embroidered Satin Banner Blueprint	锦绣缎旗图纸
+item	2543	Light of Renewal Blueprint	除旧新光图纸
+item	2544	Evergreen Vitality Blueprint	常青之绿图纸
+item	2545	Lion Awakening Stage Blueprint	醒狮舞台图纸
+item	2546	Cloud of Good Fortune Blueprint	如意云纹图纸
+item	2547	Happy Lunar New Year Blueprint	新春快乐图纸
+item	2548	Lion Painting Blueprint	雄狮挂画图纸
+item	2549	Window of Dawn Blueprint	朝霞之窗图纸
+item	2550	Window of Dusk Blueprint	晚霞之窗图纸
+item	2551	Patterned Screen Blueprint	印花屏风图纸
+item	2552	Red Cherry Blossoms Blueprint	绯樱落雪图纸
+item	2553	Kuroro Vending Machine Blueprint	库洛洛贩卖机图纸
+item	2554	Outdoor Radio Rack Blueprint	户外电台置物架图纸
+item	2555	Radio Workbench Blueprint	无线电工作台图纸
+item	2556	Radio Workchair Blueprint	无线电工作椅图纸
+item	2557	Leisure Coffee Table Blueprint	消闲小茶几图纸
+item	2558	QSL Card Wall Blueprint	QSL卡墙图纸
+item	2559	Antique Bed Blueprint	古韵闲榻图纸
+item	2560	Flowers in the Mirror Blueprint	明眸镜花图纸
+item	2561	Antique Round Chair Blueprint	古典圈椅图纸
+item	2562	Orchid Lamp Blueprint	兰画提灯图纸
+item	2563	Orchid Screen Blueprint	兰画屏风图纸
+item	2564	Viridescent Harp Blueprint	繁弦清桐图纸
+item	2565	Wisteria Nap Blueprint	藤萝小憩图纸
+item	2566	Scents of Spring Blueprint	仲春绿意图纸
+item	2567	Leafy Mails Blueprint	寄叶游笺图纸
+item	2568	Dawn's Guide Blueprint	微曦指路图纸
+item	2569	Flower Whispers Blueprint	纷繁低语图纸
+item	2570	Tea Mat Blueprint	红垫茶憩图纸
+item	2571	Wolf Pup's Bed Blueprint	狼印软床图纸
+item	2572	Fairy Tale Bookshelf Blueprint	童话书架图纸
+item	2573	Bedside Candle Blueprint	枕边烛光图纸
+item	2574	Rose Box Blueprint	玫瑰花箱图纸
+item	2575	Mossy Dream Blueprint	绿苔幼眠图纸
+item	2576	Laidback Sofa Blueprint	恣意沙发图纸
+item	2577	Freestyle Baseball Blueprint	自由棒球图纸
+item	2578	Spray Art Blueprint	喷涂艺术图纸
+item	2579	Skateboard Rack Blueprint	无限板架图纸
+item	2580	Pump Track Blueprint	飞跃者滑道图纸
+item	2581	Street Graffiti Blueprint	街墙涂鸦图纸
+item	2582	Western Table Blueprint	西部圆桌图纸
+item	2583	Dusty Stool Blueprint	尘风木凳图纸
+item	2584	Spirits Bar Blueprint	烈饮吧台图纸
+item	2585	Hat Hook Blueprint	毡帽挂钩图纸
+item	2586	Saloon Door Blueprint	木制沙龙门图纸
+item	2587	Wooden Fence Blueprint	木制栅栏图纸
+item	2588	Boxing Champion Blueprint	“拳王专属”图纸
+item	2589	Nona Ouroboros Blueprint	九龙夜航图纸
+item	2590	Watermelon Dojo Blueprint	西瓜武道场图纸
+item	2591	Kuroro Totem Blueprint	库洛洛图腾柱图纸
+item	2592	Celica's Smile Blueprint	赛利卡的微笑图纸
+item	2593	Reporter's Table Blueprint	正理记叙图纸
+item	2594	Jury Box Blueprint	廉诚之席图纸
+item	2595	Seat of Truth Blueprint	真理席位图纸
+item	2596	Judgment Bench Blueprint	审判台图纸
+item	2597	Banner of Justice Blueprint	天秤旗帜图纸
+item	2598	Vine-wrapped Bench Blueprint	藤绕茶座图纸
+item	2599	Vined Mattress Blueprint	漪蔓软席图纸
+item	2600	Refreshing Wardrobe Blueprint	凉意衣橱图纸
+item	2601	Dreamy Lamp Blueprint	酣梦萤灯图纸
+item	2602	Summer Tea Blueprint	逸夏茶点图纸
+item	2603	Chirping Clock Blueprint	蝉鸣晚钟图纸
+item	2604	Scales of Justice Blueprint	至理天平图纸
+item	2605	Lawson Store Blueprint	罗森小站图纸
+item	2606	Lady Justice Blueprint	正义女神图纸
+item	2607	Summer Tile Blueprint	清夏洋岚图纸
+item	2608	Verdant Vibe Blueprint	苍澜翠意图纸
+item	2609	Summer Breeze Blueprint	夏风骀荡图纸
+item	2610	Summer Night Blueprint	夏夜如碧图纸
+item	2611	Ice Shaver Bar Blueprint	刨刨冰吧台图纸
+item	2612	Fresh Kiwifruit Blueprint	清爽猕猴桃图纸
+item	2613	Chilling Dew Blueprint	沁心冰露图纸
+item	2614	Vibrant Avocado Blueprint	活力牛油果图纸
+item	2615	Bar Stool Blueprint	吧台椅子图纸
+item	2616	Dessert Galore Blueprint	甜点随心享图纸
+item	2617	Bedside Summer Blueprint	枕边夏梦图纸
+item	2618	Mr. Frog Laundry Basket Blueprint	蛙先生衣篮图纸
+item	2619	Mr. Duck Bathtub Blueprint	鸭先生浴缸图纸
+item	2620	Cool Hanger Blueprint	清凉衣架图纸
+item	2621	Mr. Bear Floor Mirror Blueprint	熊先生试衣镜图纸
+item	2622	Incensed Windowsill Blueprint	香薰窗台图纸
+item	2623	Lush Green Blueprint	夏意盎然图纸
+item	2624	Shape of Glass Blueprint	玻璃之形图纸
+item	2625	Starry Sail Blueprint	星涟谣船图纸
+item	2626	Frozen World Blueprint	雪窖冰天图纸
+item	2627	Cold Beverage Cabinet Blueprint	开放式冷饮柜图纸
+item	2628	Mixed Fruit Blueprint	缤纷水果台图纸
+item	2629	Cashier Machine Blueprint	餐厅收银台图纸
+item	2630	Cold Beverage Cart Blueprint	冷饮餐车图纸
+item	2631	Bamboo Bookshelf Blueprint	书卷竹柜图纸
+item	2632	Curved Desk Blueprint	翘头书案图纸
+item	2633	Soft-cushioned Chair Blueprint	软垫杌凳图纸
+item	2634	Autumn Maple Blueprint	迎秋丹枫图纸
+item	2635	Lantern Bridge Blueprint	笼灯回桥图纸
+item	2636	Wood Lantern Blueprint	圆木挂灯图纸
+item	2637	Sleepy Leaves Blueprint	秋叶眠眠图纸
+item	2638	Clothes Hanger with Plants Blueprint	茶植衣架图纸
+item	2639	Three-Leafed Table Blueprint	三叶茶桌图纸
+item	2640	Leafy Chair Blueprint	软叶座椅图纸
+item	2641	Autumn Fish Tank Blueprint	秋缀鱼缸图纸
+item	2642	Autumn Rain Blueprint	秋雨小窗图纸
+item	2643	Army Bed Blueprint	行军床铺图纸
+item	2644	Standing Closet Blueprint	立式衣柜图纸
+item	2645	Portable Table Blueprint	便携小桌图纸
+item	2646	Folding Stool Blueprint	折叠小凳图纸
+item	2647	Diesel Barrel Blueprint	柴油桶图纸
+item	2648	Route Board Blueprint	路线板图纸
+item	2649	Dog Paw Sofa	狗爪沙发
+item	2650	Puppy Selection Sale Counter	小狗精选售货柜
+item	2651	Puppy Selection Display Rack	小狗精选陈列架
+item	2652	Puppy Cashier	小狗收款台
+item	2653	Dog Paw Table	狗爪餐桌
+item	2654	Puppy Calendar	小狗日历
+item	2655	Puppy Special Menu	小狗特选菜单
+item	2656	Shotgun Cabinet Blueprint	霰弹枪藏柜图纸
+item	2657	Swallow Floor Blueprint	雀吟地板图纸
+item	2658	Plain-colored Wall Cloth Blueprint	素色墙布图纸
+item	2659	Swallow Ceiling Blueprint	雀吟天花板图纸
+item	2660	Swallow Sofa Blueprint	雀吟长沙发图纸
+item	2661	Swallow Soft Bed Blueprint	栖雀软塌图纸
+item	2662	Swallow Bookcase Blueprint	雀吟书柜图纸
+item	2663	Swallow Dressing Table Blueprint	雀吟梳妆台图纸
+item	2664	Swallow Snack Table Blueprint	雀吟点心桌图纸
+item	2665	Swallow Tea Table Blueprint	雀吟茶桌图纸
+item	2666	Night Desk Blueprint	夜读书案图纸
+item	2667	Swallow Chair Blueprint	雀吟小椅图纸
+item	2668	Swallow Stool Blueprint	雀吟圆凳图纸
+item	2669	Candle Lamp Blueprint	烛满立灯图纸
+item	2670	Tea Stove Blueprint	会客茶炉图纸
+item	2671	Incense Table Blueprint	书房香案图纸
+item	2672	Plum Round Window Blueprint	梅枝圆窗图纸
+item	2673	Plain-colored Window Blueprint	泉鸣素窗图纸
+item	2674	Silk Painting Blueprint	绢布挂画图纸
+item	2675	Swallow Partition Blueprint	雀吟立架图纸
+item	2676	Swallow Screen (L) Blueprint	展雀屏风(左)图纸
+item	2677	Swallow Screen (R) Blueprint	展雀屏风(右)图纸
+item	2678	Splendid Sundial Blueprint	鸣华日晷图纸
+item	2679	Special Phonograph Blueprint	特典唱片机图纸
+item	2680	Fireside Chair Blueprint	暮冬暖椅图纸
+item	2681	Late Winter Ottoman Blueprint	深冬脚凳图纸
+item	2682	Early Winter Side Table Blueprint	初冬茶歇图纸
+item	2683	Frosty Sun Blueprint	冬时暖阳图纸
+item	2684	Wintertime Recess Blueprint	季冬憩息图纸
+item	2685	Snowy Night Blueprint	凛冬飘雪图纸
+item	2686	Bear Cafe Blueprint	熊熊贩售图纸
+item	2687	Fluffy Range Blueprint	绵绵制作图纸
+item	2688	Sugary Fridge Blueprint	甜甜冷藏图纸
+item	2689	Bouncy Pudding Blueprint	弹弹布丁图纸
+item	2690	Soft Toast Blueprint	绵绵吐司图纸
+item	2691	Dessert Display Blueprint	甜蜜陈列图纸
+item	2692	Bear Planner Blueprint	熊熊企划图纸
+item	2693	Space Hacker Blueprint	漫游“侵入”者图纸
+item	2694	Gleaming Sky Blueprint	波光粼粼图纸
+item	2695	Gentle Waves Blueprint	柔浪徜徉图纸
+item	2696	Sandy Seabed Blueprint	流沙海床图纸
+item	2697	Sharky Welcome Blueprint	迎宾鲨鲨图纸
+item	2698	Shell Bed Blueprint	贝壳软床图纸
+item	2699	Dreamy Whale Blueprint	鲸梦涛涛图纸
+item	2700	Sandy Sauna Blueprint	沙地桑拿图纸
+item	2701	Tidal Cradle Blueprint	潮浪摇篮图纸
+item	2702	Jelly Sponge Blueprint	果冻海绵图纸
+item	2703	Wave Seeker Blueprint	寻浪石桌图纸
+item	2704	Ocean Friend Blueprint	海梦挚友图纸
+item	2705	Tourist Fish Blueprint	鱼鱼旅游团图纸
+item	2706	Fish Wanderer Blueprint	鱼鱼自由行图纸
+item	2707	Glowing Sea Lamp Blueprint	荧光海灯图纸
+item	2708	Swaying Seaweed Blueprint	飘曳海草图纸
+item	2709	Coral Forest Blueprint	珊瑚森林图纸
+item	2710	Azure Chest Blueprint	湛蓝宝箱图纸
+item	2711	Cunning Nightsprite Blueprint	黠意夜魇图纸
+item	2712	Wobbly Paradise Blueprint	晃悠悠乐园图纸
+item	2713	Warm Nap Blueprint	暖呼呼午觉图纸
+item	2714	Kitty Paws Blueprint	猫爪爪卖乖图纸
+item	2715	Cloud Walk Blueprint	云端轻步图纸
+item	2716	Sweet Wall Blueprint	如蜜暖墙图纸
+item	2717	Warm Paws Blueprint	格间凉暖图纸
+item	2718	Cozy Corner Blueprint	一隅偷闲图纸
+item	2719	Shy Stool Blueprint	腼腆圆凳图纸
+item	2720	Cheeky Cart Blueprint	淘气餐车图纸
+item	2721	Green Shade Blueprint	悠悠绿意图纸
+item	2722	Mark of Harmony Blueprint	和心印记图纸
+item	2723	Table Companion Blueprint	敦厚桌伴图纸
+item	2724	Furball Party Blueprint	毛球聚会图纸
+item	2725	Sweet Jar Blueprint	罐中甘甜图纸
+item	2726	Kitty Phonograph Blueprint	喵咪留声图纸
+item	2727	Refreshing Rack Blueprint	清爽壁架图纸
+item	2728	Reinforced Shelter Blueprint	工程掩体图纸
+item	2729	Lonely Tropical Fish Blueprint	寂寞的热带鱼图纸
+item	2730	Whispers of Roof Blueprint	清诉檐语图纸
+item	2731	Painting of Notes Blueprint	音绘山峦图纸
+item	2732	Lotus Pool Blueprint	画上莲池图纸
+item	2733	Bamboo Table Blueprint	翠竹物台图纸
+item	2734	Handcraft Table Blueprint	凝心造趣图纸
+item	2735	Panda Counter Blueprint	悠哉钱台图纸
+item	2736	Trend Melody Blueprint	潮音韵流图纸
+item	2737	Shelf Not Available Blueprint	“此柜暂无”图纸
+item	2738	Moon and Brook Blueprint	溪山隐月图纸
+item	2739	Morning Sun Blueprint	晨曦朝阳图纸
+item	2740	Crystal Lantern Puzzle Blueprint	晶荧灯谜图纸
+item	2741	Pipa Night Light Blueprint	琵琶夜灯图纸
+item	2742	Porcelain Bonsai Blueprint	瓷言青苔图纸
+item	2743	Sakura Dream Blueprint	樱梦轩息图纸
+item	2744	Lotus Leaf Stool Blueprint	碧叶轻坐图纸
+item	2745	Lotus in Blossom Blueprint	莲趣盛开图纸
+item	2746	Crafted Wings Blueprint	巧匠展翼图纸
+item	2747	Homeward Tag Blueprint	归途小牌图纸
+item	2748	Melody of Pipa Blueprint	和弦檐下图纸
+item	2749	Sidus Dreams Blueprint	繁星佑护图纸
+item	2750	Tranquil Times Blueprint	静息时光图纸
+item	2751	Faintly Lit Desk Blueprint	遥光桌语图纸
+item	2752	Starry Dreams Blueprint	童想星柜图纸
+item	2753	Follow Your Heart Blueprint	心愿启航图纸
+item	2754	Cascade of Light and Shadows Blueprint	轻影光帘图纸
+item	2755	Hopping Field Blueprint	跳格田园图纸
+item	2756	Fresh Stock Blueprint	时鲜入库图纸
+item	2757	Spinning Vitamin Blueprint	旋转维他命图纸
+item	2758	Nutritious Dreams Blueprint	营养梦乡图纸
+item	2759	Carrot Cabinet Blueprint	暖橘展柜图纸
+item	2760	This is not a Carrot Blueprint	这不是萝卜图纸
+item	2761	Mr Owl Blueprint	猫头鹰先生图纸
+item	2762	Poker Crossbeam Blueprint	绮牌横梁图纸
+item	2763	Dream Chamber Blueprint	梦寝宫墙图纸
+item	2764	Spade Heart Tiles Blueprint	桃心地砖图纸
+item	2765	Tender Scarlet Dream Blueprint	缱绻绯梦图纸
+item	2766	Spade Heart Throne Blueprint	桃心御座图纸
+item	2767	Dreamweaver Couch Blueprint	梦织软椅图纸
+item	2768	Fairyland Cabinet Blueprint	奇境柜阁图纸
+item	2769	Magical Melody Desk Blueprint	梦韵宴台图纸
+item	2770	Afternoon Tea Blueprint	午后茶憩图纸
+item	2771	Cloudstone Cabinet Blueprint	云石柜桌图纸
+item	2772	Dreamy Sweetness Blueprint	梦幻甜意图纸
+item	2773	Spades Palace Guard Blueprint	黑桃殿卫图纸
+item	2774	Diamond Screen Blueprint	丽钻隔屏图纸
+item	2775	Poker Divider Blueprint	绮牌隔断图纸
+item	2776	Sleepless Pendulum Clock Blueprint	不眠摆钟图纸
+item	2777	Iridescent Panel Blueprint	幻彩方绘图纸
+item	2778	Iridescent Ellipse Blueprint	幻彩圆绘图纸
+item	2779	Vibrant Dreamgate Blueprint	启梦彩扉图纸
+item	2780	Dream Dormer Blueprint	梦寝阁窗图纸
+item	2781	Froggie Sofa Blueprint	阿呆蛙沙发图纸
+item	2782	Solitary Devourer Blueprint	孤寂吞食者图纸
+item	2783	Hetero Injection Blueprint	异类注射图纸
+item	2784	The Declaration of Lost Paths Blueprint	迷途宣告图纸
+item	2785	Crimson Omen Blueprint	殷红噩兆图纸
+item	2786	Shadowed Quiet Blueprint	暗晦静处图纸
+item	2787	Silent Watcher Blueprint	森然窥测图纸
+item	2788	Orange Flame Knight Blueprint	橙焰骑士图纸
+item	2789	Swift Warrior Blueprint	疾驰武士图纸
+item	2790	Iron-Armed Fighter Blueprint	铁臂勇士图纸
+item	2791	Rhythmic Fighter Blueprint	律动斗士图纸
+item	2792	Spine Warrior Blueprint	脊线战士图纸
+item	2793	Fountain of Vitality Blueprint	活力源泉图纸
+item	2794	Sixfold Drive Blueprint	六重激励图纸
+item	2795	Fun Crispy Chip Sofa Blueprint	乐事·脆薯沙发图纸
+item	2796	Luminous Star Voyage Blueprint	荧星梦航图纸
+item	2797	Starforge Locker Blueprint	星铸舱柜图纸
+item	2798	Throne of the Mechanized Blueprint	御机之座图纸
+item	2799	Radiant Wings Blueprint	流羽光饰图纸
+item	2800	Silent Sentinel Blueprint	沉默守卫图纸
+item	2801	Star Chronometer Blueprint	耀环星钟图纸
+item	2802	Cherry Dream Blueprint	沁樱绯梦图纸
+item	2803	Fruit Chest Blueprint	醇香果橱图纸
+item	2804	Berry Seat Blueprint	绒果绵座图纸
+item	2805	Cherry Vanity Blueprint	绛樱镜台图纸
+item	2806	Freshberry Cabinet Blueprint	鲜莓储柜图纸
+item	2807	Nourishment Galore Blueprint	养料多多图纸
+item	2808	Heart of the Cosmos Blueprint	宇宙之心图纸
+item	2809	Vines in Clouds Blueprint	海岛云幕图纸
+item	2810	Occult Temple Blueprint	传奇神庙图纸
+item	2811	Gentle Tides Blueprint	轻涛沙地图纸
+item	2812	Ship of Glory Blueprint	荣耀木艇图纸
+item	2813	Berry Thicket Blueprint	浆果灌丛图纸
+item	2814	Saltfish Grill Blueprint	咸鱼烤架图纸
+item	2815	Coconut Tree Blueprint	丰收椰树图纸
+item	2816	Serene Hammock Blueprint	悠憩吊床图纸
+item	2817	Enchanted Dining Table Blueprint	魔愿餐桌图纸
+item	2818	Coconut Guardian Blueprint	吱吱鲜储间图纸
+item	2819	Coco Crafter Blueprint	椰椰加工坊图纸
+item	2820	Moonlit Spring Blueprint	月光清泉图纸
+item	2821	Next Chapter Blueprint	“下一篇章”图纸
+item	2822	Gambler's Whispers Blueprint	浮筹梦语图纸
+item	2823	Crate of Dark Secrets Blueprint	幕隐密匣图纸
+item	2824	The Winner Blueprint	“赢家”图纸
+item	2825	The Magician's Hat Stand Blueprint	仿饰帽架图纸
+item	2826	Dice of Fate Blueprint	命运之骰图纸
+item	2827	Poker Riddle Blueprint	扑克灯谜图纸
+item	2828	Clear Dream Blueprint	澄澈眠梦图纸
+item	2829	Cabinet of Light Blueprint	光隙柜阁图纸
+item	2830	Sofa of Radiance Blueprint	清辉绵座图纸
+item	2831	Flying Sparks Blueprint	流烁暖炉图纸
+item	2832	Pouring Radiance Blueprint	落荧悠芒图纸
+item	2833	Flawless Mirror Blueprint	无瑕之镜图纸
+item	2834	Party Night Blueprint	“狂欢之夜”图纸
+item	2835	Feather Ceiling Blueprint	碧羽天穹图纸
+item	2836	Mirage Painting Wall Blueprint	浮梦绘墙图纸
+item	2837	Sea of Clouds Blueprint	沫蓝云海图纸
+item	2838	Romantic Symphony Blueprint	浪漫交响图纸
+item	2839	Cello Bed Blueprint	沐枕琴安图纸
+item	2840	Ethereal Melody Blueprint	柔羽诗谱图纸
+item	2841	Outside Traveler Blueprint	异乡旅人图纸
+item	2842	Forest Song Blueprint	森泉牧歌图纸
+item	2843	Melodic Resonance Blueprint	和鸣语奏图纸
+item	2844	Warm Song Blueprint	安歌暖调图纸
+item	2845	Otherworld Melody Blueprint	彼岸鲸音图纸
+item	2846	Sleepless Fragrance Blueprint	未眠浅香图纸
+item	2847	Dream Collector Blueprint	捡拾梦境图纸
+item	2848	Whispers of Wind Blueprint	风的呓语图纸
+item	2849	Deep Slumber Blueprint	漆幕深眠图纸
+item	2850	Darkwing Throne Blueprint	黯翼权座图纸
+item	2851	Obsidian Coffin Blueprint	黑曜木棺图纸
+item	2852	Ember Prayer Blueprint	余烬祈火图纸
+item	2853	Blood Moon Blueprint	血月穹影图纸
+item	2854	Emblem of Eternal Night Blueprint	永夜之徽图纸
+item	2855	Silent Cedar Blueprint	寂杉眠榻图纸
+item	2856	Coiled Chair Blueprint	伺息盘座图纸
+item	2857	Grove Desk Blueprint	密森隐案图纸
+item	2858	Darkwood Tray Blueprint	幽檀沉盏图纸
+item	2859	Scaled Rack Blueprint	缀鳞悬架图纸
+item	2860	Twilight Breeze Blueprint	曦风暮垂图纸
+item	2861	Crimson Pact Blueprint	绯影契言图纸
+item	2862	Dynamic Duo Blueprint	拍拍搭档图纸
+item	2863	Mystery Box Blueprint	拆拆盲盒图纸
+item	2864	Flashy Studio Blueprint	闪闪相棚图纸
+item	2865	Velvet Oath Blueprint	苍誓绒榻图纸
+item	2866	Frosting Shelter Blueprint	霜裔安所图纸
+item	2867	Dusk Verdict Blueprint	黄昏裁决图纸
+item	2868	Crimson Cast Bookshelf Blueprint	铸符卷枢图纸
+item	2869	Patterned Treasure Crate Blueprint	卢纹珍匣图纸
+item	2870	Howling Flames Blueprint	嗥语烛焰图纸
+item	2871	Fiery Lair Blueprint	赤砧龙渊图纸
+item	2872	Throne of Lava Blueprint	狩王岩座图纸
+item	2873	Crying Bone Stand Blueprint	骨鸣刃脊图纸
+item	2874	Soul-Forger Platform Blueprint	锻魂台基图纸
+item	2875	Flame Halberd Blueprint	赫炎戟图纸
+item	2876	Quenched Shield Blueprint	磐淬盾图纸
+item	2877	Sacred Fire Blueprint	鎏焰圣临图纸
+item	2878	Lightning Vanquisher Blueprint	伏雷镇厄图纸
+item	2879	Glowy Whale Bathtub Blueprint	亮鲸鲸浴缸图纸
+item	2880	Plastic Bed Blueprint	塑料龙床图纸
+item	2881	Plastic Sofa Blueprint	塑料瘫瘫乐图纸
+item	2882	The Throne? Blueprint	王座？图纸
+item	2883	Bingsutt Cabinet Blueprint	冰室专用柜图纸
+item	2884	Plastic Workstation Blueprint	办事处图纸
+item	2885	Notice Board Blueprint	公务展示板图纸
+item	2886	AFK Blueprint	“暂离游戏”图纸
+item	2887	Throne of Esports Blueprint	电竞王座图纸
+item	2888	Save Keeper Blueprint	存档收容机图纸
+item	2889	Gacha Machine Blueprint	代哥扭蛋图纸
+item	2890	Vintage Arcade Blueprint	月光宝盒图纸
+item	2891	Trophy Display Blueprint	成就展示架图纸
+item	2892	Sacred Thorns Ceiling Blueprint	圣荆织穹图纸
+item	2893	Hanging Stars Blueprint	垂星浮影图纸
+item	2894	Land of Metamorphosis Blueprint	灵蜕之地图纸
+item	2895	White Thorn Sanctuary Blueprint	光栖白荆图纸
+item	2896	Stellar Clouds Blueprint	星憩层云图纸
+item	2897	Seat of Vitality Blueprint	生息盈座图纸
+item	2898	Withered Manuscript Desk Blueprint	枯笔稿台图纸
+item	2899	Spring of Rebirth Blueprint	蜕生流泉图纸
+item	2900	Thorned Light Railing I Blueprint	棘光栏（一）图纸
+item	2901	Thorned Light Railing II Blueprint	棘光栏（二）图纸
+item	2902	Glory Vanity Blueprint	簪光妆吾图纸
+item	2903	Radiance of Thorns Blueprint	荆隙流光图纸
+item	2904	Morning Star Blueprint	启日新辰图纸
+item	2905	Serpent Bearer Blueprint	持蛇者图纸
+item	2906	Sweet Expedition Blueprint	甜野考察图纸
+item	2907	Quilt Isle Repose Blueprint	绒屿归憩图纸
+item	2908	Coincidental Reunion Blueprint	巧晤圆叙图纸
+item	2909	Pale Echo Blueprint	淡音巡迹图纸
+item	2910	Welcoming Door Blueprint	扉语邀伴图纸
+item	2911	Wordless Ribbon Blueprint	默执绶风图纸
+item	2912	Lace Wall Display Blueprint	蕾垣缀珍图纸
+item	2913	Sacred Eye Bench Blueprint	圣目长椅图纸
+item	2914	Bastet's Nap Blueprint	巴斯特慵眠图纸
+item	2915	Underkey Collection Blueprint	冥钥典藏图纸
+item	2916	Order Weaver Blueprint	织界之序图纸
+item	2917	Lion Torch Altar Blueprint	狮兽炬坛图纸
+item	2918	Soul Ferry Platform Blueprint	渡灵台图纸
+item	2919	Heaventhread Sewing Machine Blueprint	弦穹缝纫机图纸
+item	2920	Unarmed Repose Blueprint	敛锋憩翼图纸
+item	2921	Ops Planner Blueprint	笼械布战图纸
+item	2922	Horned Glory Blueprint	角岚赫耀图纸
+item	2923	Armored Wyrmling Blueprint	稚龙胄辉图纸
+item	2924	Martial Curios Blueprint	战煌奇珍图纸
+item	2925	Embers Contained Blueprint	烇竞龙囚图纸
+item	2926	Velvet Dusk Blueprint	绛夜丝绒图纸
+item	2927	Evil's Slumber Blueprint	诸恶永眠图纸
+item	2928	Unveiled Insight Blueprint	假匿真视图纸
+item	2929	Sanguine Carapace Blueprint	血烬塑装图纸
+item	2930	Gilded Shedding Blueprint	贪欲蜕华图纸
+item	2931	The Hermitage Blueprint	幽栖与伴图纸
+item	2932	Vermillion Drake Blueprint	赤翼龙灯图纸
+item	2933	Serene Luminary Blueprint	谧时轻华图纸
+item	2934	Absolute Velocity Blueprint	极速漂移图纸
+item	2935	I'm a Bear Plush Blueprint	“我是熊布偶”图纸
+item	2936	Paw Print Nest Blueprint	爪印软窝图纸
+item	2937	Sweet Embrace Blueprint	甜睡怀抱图纸
+item	2938	Beanbrow's Wisdom Blueprint	豆豆眉的智慧图纸
+item	2939	Fruit Drawer Blueprint	珍果小屉图纸
+item	2940	Disguise Master Blueprint	乔装大师图纸
+item	2941	Forest Gift Blueprint	林间馈赠图纸
+item	2942	Stolen Moment Blueprint	忙里偷闲图纸
+item	2943	Chill Out Blueprint	闲时躺平图纸
+item	2944	Cool Supply Depot Blueprint	冰爽补给库图纸
+item	2945	Snack Station Blueprint	零食随手达图纸
+item	2946	Intermission Blueprint	“中场休息”图纸
+item	2947	Whimsical Reflection Blueprint	黠思映趣图纸
+item	2948	Pegasus Figurine Blueprint	小马摆件图纸
+item	2949	Frostpeak Reverie Blueprint	寒山引梦图纸
+item	2950	Timeless Dragonroar Blueprint	却岁龙吟图纸
+item	2951	First Spring Blueprint	一线春图纸
+item	2952	Court of Honor Blueprint	满床笏图纸
+item	2953	Serene Cache Blueprint	清平一匮图纸
+item	2954	Landbound Riches Blueprint	舍棹多宝图纸
+item	2955	Drifting Moonbeam Blueprint	浮光流月图纸
+item	2956	Black Kitten Blueprint	狸奴大黑图纸
+item	2957	White Kitten Blueprint	狸奴小白图纸
+item	2958	Gilded Vault Blueprint	金满笼图纸
+item	2959	Phoenix's Grace Blueprint	有凤来仪图纸
+item	2960	Lamplight Caw Blueprint	轻灯鸦啼图纸
+item	2961	Ashen Gleam Blueprint	冷辉着地图纸
+item	2962	Moongazing Window Blueprint	邀月之窗图纸
+item	2963	Starfall Sofa Blueprint	垂星沙发图纸
+item	2964	Lunar Crucible Blueprint	濯月坩埚图纸
+item	2965	Nightfall Beacon Blueprint	夜往辉标图纸
+item	2966	Lunar Reliquary Blueprint	沐月陈藏图纸
+item	2967	Rising Sunward Blueprint	向阳而升图纸
+item	2968	Jupiter Surface Blueprint	木星表层图纸
+item	2969	Sunflower Pendant Light Blueprint	向日葵垂灯图纸
+item	2970	Galactic Rest Stop Blueprint	星系休泊处图纸
+item	2971	Eaglet No. 2 Blueprint	小鹰二号图纸
+item	2972	Survey Record Table Blueprint	勘察记录桌图纸
+item	2973	Amber Campglow Blueprint	橙火营光图纸
+item	2974	Redhorn Kitty Blueprint	红角喵图纸
+item	2975	Stellar Cruise Blueprint	星轨巡航图纸
+item	2976	The Watching Eye Blueprint	眺望之眼图纸
+item	2977	Twin-Horn Constellation Blueprint	双角星座图纸
+item	2978	Beacon Command Table Blueprint	信标指挥桌图纸
+item	2979	Red-Eyed Star Blueprint	赤瞳星痕图纸
+item	2980	Vanguard Signal Tower Blueprint	先锋信号塔图纸
+item	2981	Shadow Spider Lamp Blueprint	照影蛛灯图纸
+item	2982	Marine Canopy Blueprint	游鳞穹幕图纸
+item	2983	Sunny Island Blueprint	晴屿长空图纸
+item	2984	Ripple Bay Blueprint	澄湾水纹图纸
+item	2985	Koi Cruise Blueprint	锦潮巡游图纸
+item	2986	White Shore Lounge Chair Blueprint	白岸闲椅图纸
+item	2987	Ocean Noodle House Blueprint	潮鲜面屋图纸
+item	2988	Floating Summer Bar Blueprint	浮暑饮站图纸
+item	2989	Skewer Food Stall Blueprint	烧丸食堂图纸
+item	2990	Parasol Dessert Parlor Blueprint	阳伞冰铺图纸
+item	2991	Summer Tide Station Blueprint	夏汐车站图纸
+item	2992	Sunny Cove Flora Blueprint	晴湾绿意图纸
+item	2993	Anchor of the Heart Blueprint	心旅引锚图纸
+item	2994	Party Starter Blueprint	“派对制造者”图纸
+item	2995	Mini Neon Night Blueprint	微型霓虹夜图纸
+item	2996	Path to Stardom Blueprint	逐梦之路图纸
+item	2997	Under Spotlight Blueprint	全场焦点图纸
+item	2998	Reverb Overdrive Bass Blueprint	超混响贝斯图纸
+item	2999	Electro Sax Blueprint	电音萨克斯图纸
+item	3000	Soundwave Synth Blueprint	音浪合成器图纸
+item	3001	5★ Weapon Resonance Material	5星武器共鸣材料
+item	3002	6★ Weapon Resonance Material	6星武器共鸣材料
+item	3003	5★ Memory Resonance Material	5星意识共鸣材料
+item	3004	6★ Memory Resonance Material	6星意识共鸣材料
+item	3005	6★ Memory Resonance Material Pick	6星意识自选共鸣材料
+item	3006	Blast Drum Kit Blueprint	爆裂架子鼓图纸
+item	3007	Hi-Fi Speaker (Right) Blueprint	高保真音响·右图纸
+item	3008	Hi-Fi Speaker (Left) Blueprint	高保真音响·左图纸
+item	3009	Froggie's Dream Blueprint	阿呆蛙之梦图纸
+item	3010	Her Oath Blueprint	“她的誓言”图纸
+item	3011	Years of Discipline Blueprint	砺行岁月图纸
+item	3012	Highlighted Supplies Blueprint	高亮补给图纸
+item	3013	Star Instructor Blueprint	金牌教师图纸
+item	3014	Energy Depot Blueprint	能量暂存点图纸
+item	3015	Silent Bullseye Blueprint	默守靶心图纸
+item	3016	Limited Stock Blueprint	“先到先得”图纸
+item	3017	Butterfly Dream Blueprint	梦蝶时刻图纸
+item	3018	Blues Gravity Blueprint	蓝调引力图纸
+item	3019	Starlit Interlude Blueprint	幕间聆星图纸
+item	3020	Zero-G Beat Blueprint	失重节拍图纸
+item	3021	Wandering Trinkets Blueprint	绮物随行图纸
+item	3022	Pocket World Blueprint	掌上星球图纸
+item	3023	Tales of Captured Light Blueprint	拾光物语图纸
+item	3024	Starsea Echoes Blueprint	星海回音图纸
+item	3025	Fluttering Wings Blueprint	振风蝶翼图纸
+item	3026	Unknown Pact Blueprint	未识之契图纸
+item	3027	Diamond Starlight Blueprint	菱星夜图纸
+item	3028	Pastoral Dreams Blueprint	明日栖野图纸
+item	3029	Plume of Time Blueprint	鸦羽衔时图纸
+item	3030	Butterfly Nightlight Blueprint	悬蝶晚灯图纸
+item	3031	Chair of Joy Blueprint	一椅欢乐图纸
+item	3032	Unfinished Tea Party Blueprint	未竟茶会图纸
+item	3033	Dreamlight Blueprint	梦的光点图纸
+item	3035	Midnight Rush Blueprint	白夜飞驰图纸
+item	4001	Raven Feather	鸦羽
+item	4002	Spare Key For Motorbike	机车备用钥匙
+item	4003	Palm Pistol	转轮手枪
+item	4004	Invitation And Keys	邀请函与钥匙
+item	4005	Painting Of The Stars	心景星空
+item	4006	Photo Attachment_0810	通讯附件照片_0810
+item	4007	Pulao's Candy	蒲牢糖糖
+item	4008	Bloom Of An Eon	千万年的盛放
+item	4009	Chac-Chac	“沙沙哒哒”
+item	4010	Warrior's Greatsword	剑与勇士
+item	4011	Takeaway	饭盒
+item	4012	Moon Rock	月海长石
+item	4013	Ticket To "Don Giovanni"	《乔万尼先生》歌剧票
+item	4014	Camera	照相机
+item	4015	A Container That Won't Forget	不惧忘却的容器
+item	4016	Masterpiece	《杰作》
+item	4017	Whispers Of Valley Pines	《万壑松风》
+item	4018	Beats & Beach Record: First Edition	喧嚣派对刻录·初回版
+item	4019	Yesterday's Catch	海钓丰收
+item	4020	The Fool	“愚者”
+item	4021	Church Visit	《教会访谈》
+item	10000	EX Weapon Drop	超越武器掉落
+item	10001	Special Weapon Drop	特制武器掉落
+item	10002	Awakening Black Box	觉醒黑盒
+item	10003	Overclock Black Box	突破黑盒
+item	10004	5★ Weapon Drop	5星武器掉落
+item	10005	4★ Weapon Drop	4星武器掉落
+item	10006	3★ Weapon Drop	3星武器掉落
+item	10007	2★ Weapon Drop	2星武器掉落
+item	10008	1★ Equipment Drop	1星装备掉落
+item	10009	5★ Memory Drop	5星意识掉落
+item	10010	4★ Memory Drop	4星意识掉落
+item	10011	3★ Memory Drop	3星意识掉落
+item	10012	2★ Memory Drop	2星意识掉落
+item	10013	5★ Equipment Drop	5星装备掉落
+item	10014	4★ Equipment Drop	4星装备掉落
+item	10015	3★ Equipment Drop	3星装备掉落
+item	10016	2★ Equipment Drop	2星装备掉落
+item	10017	1★ Equipment Drop	1星装备掉落
+item	10018	2-4★ Equipment Drop	2-4星装备掉落
+item	10034	Major Overclock material	高级突破材料
+item	10035	Overclock Material I	低级突破材料
+item	10036	5★ HQ Facility	橙色基地装备
+item	10037	4★ HQ Facility	紫色基地装备
+item	10038	3★ HQ Facility	蓝色基地装备
+item	10039	3-6★ Equipment Drop	3-6星装备掉落
+item	10040	3-5★ Equipment Drop	3-5星装备掉落
+item	10041	Voltaire Set Drop	伏尔泰套装掉落
+item	10042	Gloria Set Drop	歌罗达套装掉落
+item	10043	Richelieu Set Drop	黎塞留套装掉落
+item	10044	Samantha Set Drop	萨曼达套装掉落
+item	10045	Ike Set Drop	艾克套装掉落
+item	10046	Mozart Set Drop	莫扎特套装掉落
+item	10047	Carrielynn set drop	嘉莉埃妮套装掉落
+item	10048	Aife Set Drop	爱芙套装掉落
+item	10049	6★ Equipment Drop	6星装备掉落
+item	10050	6★ Weapon Drop	6星武器掉落
+item	10051	6★ Memory Drop	6星意识掉落
+item	10052	Memory Enhancer	意识强化素材
+item	10053	Memory Enhancer	意识强化素材
+item	10054	Memory Enhancer	意识强化素材
+item	10055	Memory Enhancer	意识强化素材
+item	10056	Memory Enhancer	意识强化素材
+item	10057	Border Certificate	边境突破证书
+item	10058	Processing Unit	算力单元
+item	10059	False Words Certificate	虚妄讬言证书
+item	10060	Honor Medal	荣誉纪念章
+item	10061	Heterosoil Grown Certificate	异壤培蓄证书
+item	10062	Memorial Photo Album	纪念相册
+item	10063	Birthday Cake	生日蛋糕
+item	10064	Birthday Bouquet	生日花束
+item	10065	Birthday Card	生日贺卡
+item	10066	Birthday Mystery Box	生日盲盒
+item	10067	Birthday Echo Box	生日留声匣
+item	11001	Cafe Decor	咖啡厅家具
+item	11002	Japanese Decor	和风家具
+item	11003	Cyber Decor	赛博家具
+item	11004	Cafe Blueprint	咖啡厅图纸
+item	11005	Japanese Blueprint	和风图纸
+item	11006	Cyber Blueprint	赛博图纸
+item	30000	Transition Device	升迁仪
+item	30011	EXP Pod (S)	经验仓·小
+item	30012	EXP Pod (M)	经验仓·中
+item	30013	EXP Pod (L)	经验仓·大
+item	30014	EXP Pod (XL)	经验仓·特大
+item	30111	Integrated CUB EXP (S)	支援经验集成·小
+item	30112	CUB EXP CUB (scrapped)	伙伴经验仓（废弃）
+item	30113	Integrated CUB EXP (L)	支援经验集成·大
+item	30114	CUB EXP CUB (scrapped)	伙伴经验仓（废弃）
+item	31101	Weapon Enhancer I	武器强化素材Ⅰ
+item	31102	Weapon Enhancer II	武器强化素材Ⅱ
+item	31103	Weapon Enhancer III	武器强化素材Ⅲ
+item	31104	Weapon Enhancer IV	武器强化素材Ⅳ
+item	31105	Weapon Enhancer V	武器强化素材Ⅴ
+item	31106	Weapon Enhancer VI	武器强化素材Ⅵ
+item	31200	Processor Shard	碎片算力
+item	31201	Memory Enhancer I	意识强化素材Ⅰ
+item	31202	Memory Enhancer II	意识强化素材Ⅱ
+item	31203	Memory Enhancer III	意识强化素材Ⅲ
+item	31204	Memory Enhancer IV	意识强化素材Ⅳ
+item	31205	Memory Enhancer V	意识强化素材Ⅴ
+item	31206	Memory Enhancer VI	意识强化素材Ⅵ
+item	32000	Leap Wafer Chip	跃升晶元
+item	32001	Aura Basic Unit	辉光基元
+item	32002	Leap Wafer: Dawn	跃升晶片·黎明
+item	32003	Leap Wafer: Palefire	跃升晶片·异火
+item	32004	Leap Wafer: Luminance	跃升晶片·仰光
+item	32005	Leap Wafer Chip: Astral	跃升晶片·夙星
+item	32006	Leap Wafer: Rigor	跃升晶片·凛冽
+item	32007	Leap Wafer: Rozen	跃升晶片·瑰丽
+item	32008	Leap Wafer: Pulse	跃升晶片·脉冲
+item	32009	Leap Wafer: Crimson Abyss	跃升晶片·深红之渊
+item	32010	Leap Wafer: Veritas	跃升晶片·真理
+item	32011	Leap Wafer: Garnet	跃升晶片·绯耀
+item	32012	Leap Wafer: Empyrea	跃升晶片·极昼
+item	32013	Leap Wafer: Scire	跃升晶片·辉晓
+item	32014	Leap Wafer Chip: Stigmata	跃升晶片·深痕
+item	32015	Leap Wafer - Crimson Weave	跃升晶片·深红囚影
+item	32016	Leap Wafer: Echo	跃升晶片·回音
+item	32017	Leap Wafer: Epitaph	跃升晶片·尘铭
+item	32018	Leap Wafer: Oblivion	跃升晶片·终焉
+item	32019	Leap Wafer: Solacetune	跃升晶片·檀心
+item	32020	Leap Wafer: Startrail	跃升晶片·芒星之迹
+item	32021	Leap Wafer: Pyroath	跃升晶片·誓焰
+item	32022	Leap Wafer: Parhelion	跃升晶片·幻日
+item	33000	Uniframe Single Crystal	独域单晶
+item	33001	Aura Chip	辉光芯片
+item	33002	Uniframe Crystal: Dragontoll	独域晶体·华钟
+item	33003	Uniframe Crystal: Flambeau	独域晶体·戏炎
+item	33004	Uniframe Crystal: Starveil	独域晶体·隐星
+item	33005	Uniframe Crystal: Crocotta	独域晶体·狂犬
+item	33006	Uniframe Crystal: Arca	独域晶体·逆旅
+item	33007	Uniframe Crystal: Pavo	独域晶体·雀翎
+item	33008	Uniframe Crystal: Tempest	独域晶体·岚音
+item	34000	Harmony Accelerator	谐振加速器
+item	34001	Harmony Amplifier	谐振增幅器
+item	40100	Minor Overclock Alloy	突破合金·初
+item	40101	Minor Overclock Alloy II	初级突破合金·贰
+item	40102	Minor Overclock Alloy III	初级突破合金·叁
+item	40103	Weapon Overclock Core I	武器突破核心·初
+item	40104	Memory Overclock Circuit I	意识突破回路·初
+item	40110	Major Overclock Alloy	突破合金·高
+item	40111	Major Overclock Alloy II	高级突破合金·贰
+item	40112	Major Overclock Alloy III	高级突破合金·叁
+item	40113	Weapon Overclock Core II	武器突破核心·高
+item	40114	Memory Overclock Circuit II	意识突破回路·高
+item	40200	Support Overclock Bundle (S)	支援突破套组·小
+item	40201	Support Overclock Bundle (L)	支援突破套组·大
+item	40301	Support Skill Component	支援技能元件
+item	40601	Frog Accessory	阿呆蛙周边
+item	40602	Biosphere	生态球
+item	40603	Precision Toolkit	精密工具套件
+item	40604	Jack-in-the-box	整人箱
+item	40605	Prototype Engine	试作引擎
+item	40606	Portable Game Console	便携式游戏终端
+item	40607	MRE Rations	MRE军粮
+item	40608	Lily Brooch	百合胸针
+item	40609	Painting Kit	颜料套装
+item	40610	High-Power Batteries	高能电池
+item	40611	R3 Cleaning Robot	R3清洁机械人
+item	40612	Military-Grade Bionic Dog	军用仿生犬
+item	40613	Media Player	播放装置
+item	40614	Weather Glass	天气瓶
+item	40615	Antique Book	古籍
+item	40616	Copper Coin	纪念铜钱
+item	40617	Night Light	小夜灯
+item	40618	Lunar Tear	月之泪
+item	40619	Hugging Pillow	简约抱枕
+item	40620	Iris	鸢尾花
+item	40621	Audiovisual Terminal	视听终端
+item	40622	Marionette	提线木偶
+item	40623	Panda Change Purse	熊猫零钱包
+item	40624	Deluxe Picture Book	典藏绘本
+item	40625	Notebook and Pen	笔记本与笔
+item	40626	Music Box	八音盒
+item	40627	Cloud Comb	澹云梳
+item	40628	Ironclad Boxing Gloves	超韧拳击手套
+item	40629	Gavel	法槌
+item	40630	Coffee Cup	咖啡杯
+item	40631	Star Accessory	星星挂饰
+item	40632	Teddy	“布偶熊”
+item	40633	Tactical Sunglasses	战术护目镜
+item	40634	Hydrangea Bouquet	绣球花束
+item	40635	Copperwood Dice	铜木秘骰
+item	40636	Cardistry Poker	花切扑克
+item	40637	White Box	“白箱”
+item	40638	Poetry Collection	诗集
+item	40639	Pizza Combo	披萨套餐
+item	40640	Scissors	剪刀
+item	40641	Weapon Charm	武器饰带
+item	40642	Morigan Game Console	“摩利甘”游戏机
+item	40643	Vintage Notebook	复古笔记本
+item	40644	Black Forest Cake	黑森林蛋糕
+item	40645	A Testament to Triumph	凯歌的见证
+item	40646	Pearl Hairpin	珍珠发卡
+item	40647	Fruit	“果实”
+item	40681	Best-Seller	畅销小说
+item	40682	Vinyl Record	音乐唱片
+item	40683	Ration Chocolate	特供巧克力
+item	40684	1 Day Tour Tickets x2	一日观光券（一对）
+item	40691	Normal Gift Box	普通礼物盒
+item	40692	Fine Gift Box	精致礼物盒
+item	40693	Precious Gift Box	珍贵礼物盒
+item	40694	Sweet Gift Box	甜蜜馈赠
+item	40695	Beating Heart Gift	心动礼盒
+item	40800	Crimson Love	绯红挚爱
+item	40801	White Affection	纯白恋慕
+item	40802	Voice of Thoughts	刻声恋影
+item	40803	Radiant Comradery	携光眷音
+item	40804	Eternal Bond	永恒眷景
+item	40805	Affectionate Melody	镌慕弥音
+item	40806	Whispers of Love	恋纺心语
+item	40807	Fragrant Whispers	馨絮眷言
+item	40808	Heartwarming Moment	情巡拾光
+item	40809	Heartfelt Letter	信传心漪
+item	40810	Lucent Covenant	栖光契语
+item	40811	Dawning Diary	待曙心稿
+item	40901	S-Rank Character Inver-Shard Pick	自选S级角色逆元碎片
+item	40902	S-Rank Booster Structural Part Pick	自选S级支援架构零件
+item	40903	A-Rank Booster Structural Part Pick	自选A级支援架构零件
+item	40904	Character Upgrade Material Pack	角色养成材料包
+item	40905	Assessment Manual Shard Choice	评定手册碎片自选
+item	40906	Assessment Manual Shard Choice	评定手册碎片自选
+item	40907	Assessment Manual Shard Choice	评定手册碎片自选
+item	40908	Assessment Manual Shard Choice	评定手册碎片自选
+item	40909	Memory Upgrade Material Pack	意识养成材料包
+item	40910	Weapon Upgrade Material Pack	武器养成材料包
+item	40911	CUB Upgrade Material Pack	辅助机养成材料包
+item	40912	Accumulated Top-up Character Coating Choice	累充角色涂装自选
+item	40913	Accumulated Top-up Weapon Coating Choice	累充武器涂装自选
+item	40914	Assessment Manual Shard Choice	评定手册碎片自选
+item	40915	Assessment Manual Shard Choice	评定手册碎片自选
+item	40916	Assessment Manual Shard Choice	评定手册碎片自选
+item	40917	Center's Crate	中枢秘匣
+item	40918	Assessment Manual Shard Choice	评定手册碎片自选
+item	40919	Assessment Manual Shard Choice	评定手册碎片自选
+item	40920	Assessment Manual Shard Choice	评定手册碎片自选
+item	40921	Assessment Manual Shard Choice	评定手册碎片自选
+item	40922	Assessment Manual Shard Choice	评定手册碎片自选
+item	40923	Assessment Manual Shard Choice	评定手册碎片自选
+item	40924	Assessment Manual Shard Choice	评定手册碎片自选
+item	40925	Assessment Manual Shard Choice	评定手册碎片自选
+item	40926	Assessment Manual Shard Choice	评定手册碎片自选
+item	50000	Basic Construct R&D Ticket	基准角色研发券
+item	50001	Basic Weapon R&D Ticket	基准武器研发券
+item	50002	Basic Memory R&D Ticket	基准意识研发券
+item	50003	Target Weapon R&D Ticket	狙击武器研发券
+item	50004	Target Memory R&D Ticket	狙击意识研发券
+item	50005	Event Construct R&D Ticket	活动角色研发券
+item	50006	Event Weapon R&D Ticket	活动武器研发券
+item	50007	Collab Construct R&D Ticket	联动角色研发券
+item	50008	Collab Weapon R&D Ticket	联动武器研发券
+item	50009	CUB R&D Ticket	辅助机研发券
+item	50010	Collab Construct R&D Ticket	联动角色研发券
+item	50011	Collab Weapon R&D Ticket	联动武器研发券
+item	50012	BLACK★ROCK SHOOTER Collab Construct R&D Ticket	BRS联动角色研发券
+item	50013	BLACK★ROCK SHOOTER Collab Weapon R&D Ticket	BRS联动武器研发券
+item	50014	DMC Character R&D Ticket	鬼泣角色研发券
+item	50015	DMC Weapon R&D Ticket	鬼泣武器研发券
+item	50016	Netherworld Arm R&D Ticket	异界装备研发券
+item	50017	Date A Live Character R&D Ticket	约战角色研发券
+item	50018	Date A Live Weapon R&D Ticket	约战武器研发券
+item	50019	Date A Live Armament R&D Ticket	约战装备研发券
+item	50020	Target Weapon R&D Ticket	狙击武器研发券
+item	50021	Date A Live Character R&D Ticket	约战角色研发券
+item	50022	Date A Live Weapon R&D Ticket	约战武器研发券
+item	50023	Date A Live Equipment R&D Ticket	约战装备研发券
+item	50100	Secret Pact Card	年禧密约认证卡
+item	50101	Mermaid's Gift	人鱼赠礼
+item	50102	Departure Supply Card	启程补给卡
+item	50103	Fortune	‘福气’
+item	50104	Fortune Pouch	行运袋
+item	50105	Bright Path R&D Ticket	晓途研发券
+item	50106	Woven Dream's Aurora	织梦灵光
+item	50107	Mermaid's Gift	人鱼赠礼
+item	50108	Snowy Blossom	覆雪繁花
+item	50109	Gallery - Solitary Dream	画册—拾梦白菀
+item	50110	Light Trail R&D Ticket	晖迹研发券
+item	50111	Azure Pact	绀华密约
+item	50112	Concert Ticket	演唱会门票
+item	50113	Gallery - Neon Dynamite ☆	画册—炸裂霓虹☆
+item	50114	Snowy Blossom	覆雪繁花
+item	50115	Gallery — Solitary Dream	画册—拾梦白菀
+item	50116	Heroic Song	英兰令
+item	50117	Gallery - Grandiose Glamor	画册—绮影凛然
+item	50118	Woven Dream's Aurora	织梦灵光
+item	50119	Scale of Ocean	海鳞
+item	50120	Gallery - Solitary Longings	画册—茕心溯愿
+item	50121	Support R&D Ticket	援护研发券
+item	50122	Concert Ticket	演唱会门票
+item	50123	Gallery - Neon Dynamite ☆	画册—炸裂霓虹☆
+item	50124	Scattering Blooms	散椿赤华
+item	50125	Gallery - Tsubaki	画册—赤樗椿
+item	50126	Scale of Ocean	海鳞
+item	50127	Gallery - Solitary Longings	画册—茕心溯愿
+item	50128	Stellar Glow R&D Ticket	灿星研发劵
+item	50129	Snowy Blossom	覆雪繁花
+item	50130	Galaxies R&D Ticket	循星研发券
+item	50131	Heart of Divinity	神明之心
+item	50132	Gallery - Tainted Moonrise	画册—罪妄月华
+item	50133	Insatiable Limited-Time R&D Ticket	妄婪限时研发券
+item	50134	Insatiable Regular R&D Ticket	妄婪常规研发券
+item	50135	Insatiable Chips	妄婪幸运币
+item	50136	Eternal Oath	永恒心誓
+item	50137	Gallery — Love's Dawn	画册—拂晓长誓
+item	50138	Scattering Blooms	散椿赤华
+item	50139	Gallery - Tsubaki	画册—赤樗椿
+item	50140	Scale of Ocean	海鳞
+item	50141	Gallery - Solitary Longings	画册—茕心溯愿
+item	50142	Snowy Blossom	覆雪繁花
+item	50143	Gallery - Solitary Dream	画册—拾梦白菀
+item	50144	Heart of Divinity	神明之心
+item	50145	Heroic Song	英兰令
+item	50146	Concert Ticket	演唱会门票
+item	50147	Woven Dream's Aurora	织梦灵光
+item	50148	Gallery - Tainted Moonrise	画册—罪妄月华
+item	50149	Destiny Bell	结铃守
+item	50150	Gallery - Threads of Destiny	画册—缘纺祈糸
+item	50151	Gallery — Love's Dawn	画册—拂晓长誓
+item	50152	Eternal Oath	永恒心誓
+item	50153	Scattering Blooms	散椿赤华
+item	50154	Scale of Ocean	海鳞
+item	50155	Snowy Blossom	覆雪繁花
+item	50156	Primedge R&D Ticket	决锋研发券
+item	50157	Order and Chaos	“秩序与混乱”
+item	50158	Gallery - Nightfall Finale	画册—夜诏终章
+item	50159	Evenstar's Wish	夜愿浮生
+item	50160	Gallery - Night Sonata	画册—旖夜咏奏
+item	50161	Destiny Bell	结铃守
+item	50162	Eternal Oath	永恒心誓
+item	50163	Scattering Blooms	散椿赤华
+item	50164	Scale of Ocean	海鳞
+item	50165	Eternal Oath	永恒心誓
+item	50166	Scattering Blooms	散椿赤华
+item	50167	Scale of Ocean	海鳞
+item	50168	Snowy Blossom	覆雪繁花
+item	50169	Plume Wish Invitation	翎愿请柬
+item	50170	Gallery - Fluttering Ballet	画册—悠羽倾舞
+item	50171	Heart of Divinity	神明之心
+item	50172	Heroic Song	英兰令
+item	50173	Concert Ticket	演唱会门票
+item	50174	Order and Chaos	“秩序与混乱”
+item	50175	Evenstar's Wish	夜愿浮生
+item	50176	Destiny Bell	结铃守
+item	50177	Eternal Oath	永恒心誓
+item	50178	Scattering Blooms	散椿赤华
+item	50179	Expedition R&D Ticket	伴航研发券
+item	50180	Fleeting Leaf	浮光一掠
+item	60000	Reagent He-4	反应物He-4
+item	60001	Overclock Material Box (α)	低级突破材料黑盒
+item	60002	Overclock Material Box (β)	高级突破材料黑盒
+item	60003	Christmas Decor Blueprint Set	圣诞家具图纸集
+item	60100	Heteromer Sample	异聚样本
+item	60101	Space Station Battlelog	空间作战日志
+item	60102	Heteromer Crystal	异聚晶核
+item	60200	Akdilek Coin	阿迪莱金币
+item	60201	Magnetic Ticket	磁卡车票
+item	60202	Royal Token	皇家信物
+item	60300	Support Point	支援配额
+item	60301	Halloween Candy	万圣节糖果
+item	60302	Toro Coupon	托罗兑换券
+item	60400	Metal Grub	机械青蚨
+item	60401	Holographic Ticket	全息戏票
+item	60402	Electronic Stamp	电子花押
+item	60501	Titanium Token	钛合金币
+item	60600	Crystal Note	微晶交子
+item	60601	Dragon Jade	龙阗玉
+item	60602	Morning Star Cup	晨星杯
+item	60700	Square Chip	方形筹
+item	60701	One-Point Dice	一点骰
+item	60800	Heat Mixture	热源混合液
+item	60801	Summer Snapshots Puzzle Piece 1	盛夏留影拼图碎片1
+item	60802	Summer Snapshots Puzzle Piece 2	盛夏留影拼图碎片2
+item	60803	Summer Snapshots Puzzle Piece 3	盛夏留影拼图碎片3
+item	60804	Summer Snapshots Puzzle Piece 4	盛夏留影拼图碎片4
+item	60805	Summer Snapshots Puzzle Piece 5	盛夏留影拼图碎片5
+item	60806	Summer Snapshots Puzzle Piece 6	盛夏留影拼图碎片6
+item	60807	Summer Snapshots Puzzle Piece 7	盛夏留影拼图碎片7
+item	60808	Summer Snapshots Puzzle Piece 8	盛夏留影拼图碎片8
+item	60810	Dream Shard	梦境碎片
+item	60811	Tranquilizer	镇定剂
+item	60812	Promotion Certificate	晋升许可
+item	60813	Modification Points	改造点数
+item	60814	Glowstick	应援棒
+item	60815	Team Merit	队伍勋功
+item	60816	Charter Panel	章程面板
+item	60817	Buff Chip	增益芯片
+item	60818	Cheering Stick 2023	应援棒2022
+item	60820	Modification Points	改造积分
+item	60821	Modification Points	改造积分
+item	60830	Ultralimit Points	超限积分
+item	60831	Compressed Energy Source	压缩能量源
+item	60832	Leap Blueprint	跃升设计图
+item	60833	Residual Data Carrier	残存数据载体
+item	60834	Leap Blueprint	跃升设计图
+item	60840	Tactical Notes	战术笔记
+item	60841	Mind Unit	心智单元
+item	60842	Battle Notes	作战笔记
+item	60850	Remnant Record	记录余量
+item	60900	Seal of Collectibles	鉴藏章
+item	60901	Bipolar Crystal	双极光晶
+item	60902	Hetero-Creature Sample	异合生物样本
+item	60903	Holy Hymn	圣灵颂歌
+item	61000	Reinforcing Chip	补强芯片
+item	61001	Battle Support Points	战地配额
+item	61002	Exploration EXP	探索EXP
+item	61003	Stamina	耐力值
+item	61101	Cleansing Unit	净化单元
+item	61102	Integrated Cleansing Module	集成净化模组
+item	61103	Powered Suit	动力外装
+item	61104	Powered Suit EX	极限动力外装
+item	61105	Recon Wingman	侦查僚机
+item	61106	Wide-area Recon Wingman	广域侦查僚机
+item	61107	Processing Unit	处理元件
+item	61108	Overclock Processing Unit	超频处理元件
+item	61201	Energy Potion I	机体活性剂Ⅰ
+item	61202	Energy Potion II	机体活性剂Ⅱ
+item	61203	Energy Potion III	机体活性剂Ⅲ
+item	61211	Sensor Enhancing Liquid I	传感强化液Ⅰ
+item	61212	Sensor Enhancing Liquid II	传感强化液Ⅱ
+item	61213	Sensor Enhancing Liquid III	传感强化液Ⅲ
+item	61221	Processor Amplifier I	算力增幅器Ⅰ
+item	61222	Processor Amplifier II	算力增幅器Ⅱ
+item	61223	Processor Amplifier III	算力增幅器Ⅲ
+item	61301	Initialization Module	初始化插件
+item	61302	Re-calculation Order	再推演指令
+item	61501	Data Fragment	数据断片
+item	61502	Security Code	安全编码
+item	61503	Origin of Signals	原始信号源
+item	61504	Lost Mission Record	遗落的任务记录
+item	61505	Electronic Circuit	电子回路
+item	61506	Passcode	通行密钥
+item	61507	Gestalt Surveillance Record	格式塔的监控记录
+item	61508	Comms Record of Scarab Squad	圣甲虫小队通讯记录
+item	61509	Lost Defense Data	遗落的防御数据体
+item	61510	Deserted Waypoint	作废的路点
+item	61511	Bait Processor	诱饵处理器
+item	61512	Binary Jokes Software	二进制笑话软件
+item	61513	Unknown Data Backup	未知的记录备份
+item	61521	Damaged Memory Shell	残缺的电子脑
+item	61522	Mini Storage Terminal	小型储存终端
+item	61523	Data Collection Terminal	数据收集终端
+item	61524	Key Card	钥匙卡
+item	61525	Data Chip	数据芯片
+item	61526	Shopping Street Map	商业街地图
+item	61527	Remaining Clue 1	残留线索1
+item	61528	Remaining Clue 2	残留线索2
+item	61529	Remaining Data	残余数据
+item	61530	Scavenger Woman's Data	拾荒者妇女的数据
+item	61531	District Key Card	园区的钥匙卡
+item	61532	Angel's Data	安洁尔的数据
+item	61533	Contamination Suit	污染防护服
+item	61534	Torn Diary	残页日记
+item	61535	Suit Enhancement Set	防护服强化套装
+item	61536	Authorization Chip	认证芯片
+item	61537	Back Cover Message	封底的赠言
+item	61538	Rooftop Key	天台钥匙
+item	61539	Torn Comic Page	漫画残页
+item	61540	Message Record	留言记录
+item	61541	Area 2 Unlock Item 5	2区解封道具5
+item	61542	Area 2 Unlock Item 6	2区解封道具6
+item	61551	Ruolin's Data	若琳的资料
+item	61552	Short-range Jet	短途喷射器
+item	61553	Lucia's Will	“露西亚的意志”
+item	61554	Ruolin's Video	若琳的录像
+item	61575	Lamia's Location	拉弥亚的所在地
+item	61576	Hetero-Creature Footprints	异合生物的脚印
+item	61577	Body Fluid of Hetero-Creature	异合生物的体液痕迹
+item	61578	Run-away Mermaid	逃跑的人鱼
+item	61579	Facing the Polyphage	直面聚噬体
+item	61580	Split Second Opportunity	一瞬间的破绽
+item	61581	Defense Compromised	防护破坏完毕
+item	61582	Determination	继续前进的决心
+item	61583	Final Stretch	最后的一段路
+item	61584	Scrapped	废弃
+item	61585	Data Fragment - Blasphemy	数据碎片-渎神
+item	61586	Data Fragment - Adverse Impact	数据碎片-池鱼
+item	61587	Recording Fragment N1	断片录音N1
+item	61588	Hidden Video - Engraver	隐藏录像-锲
+item	61589	Scrapped	废弃
+item	61590	Scrapped	废弃
+item	61591	Scrapped	废弃
+item	61592	Recording Fragment N2	断片录音N2
+item	61601	Deep Memory Shard - Ember	深层意识碎片-余烬
+item	61602	Deep Memory Shard - Answers	深层意识碎片-回答
+item	61701	Blank Card	黑咔
+item	61702	Commandant 99★ Exclusive Weapon	指挥官99星专武
+item	61703	Super Special Serum	超特效血清
+item	61704	Pink Letter	粉色的信件
+item	61705	Antacids?	胃药？
+item	61706	Surprise Box	惊喜套盒
+item	61707	Surprise Box	惊喜套盒
+item	61708	Surprise Box	惊喜套盒
+item	61709	Surprise Box	惊喜套盒
+item	62001	Generic Processor	通用算力
+item	62002	Empty Record	空白记录
+item	62006	Modification Part	改造配件
+item	62007	Broken Coin	钱币残骸
+item	62012	Empty Record	空白记录
+item	62016	Modification Part	改造配件
+item	62017	Broken Coin	钱币残骸
+item	62101	Kuroro Cleaner Prototype	试做型库洛洛清洁工
+item	62102	Temp Imbalance Tape	温标失衡录像盘
+item	62103	Temp Imbalance Tape	温标失衡录像盘
+item	62104	Temp Imbalance Tape	温标失衡录像盘
+item	62105	Temp Imbalance Tape	温标失衡录像盘
+item	62106	Coupon	点劵
+item	62201	Incomplete Fragment	断片残章
+item	62301	Yan	“厌”
+item	62302	Rang	“禳”
+item	62303	Ying	“迎”
+item	62304	Sui	“岁”
+item	62305	Tu	“屠”
+item	62306	Su	“苏”
+item	62307	Nuan	“暖”
+item	62308	Chun	“春”
+item	62309	Empty Paper	空白宣纸
+item	62310	Yan Rang Ying Sui	“厌禳迎岁”
+item	62311	Tu Su Nuan Chun	“屠苏暖春”
+item	62312	New Year Box	贺年礼盒
+item	62313	Silver Hammer	银锤子
+item	62314	Golden Hammer	金锤子
+item	62315	Awakened Lion	醒狮护符
+item	62316	Fortune Lion	瑞狮护符
+item	62317	Lock Charm	平安锁
+item	62318	Lucky Money	压岁钱
+item	62319	Fortune Character Bag	祥瑞福袋
+item	62401	Basic Operator	基础算子
+item	62402	Simulated Operator	拟定算子
+item	62403	Simulation Module	拟算模块
+item	62404	Surface Sample	地表采样
+item	62411	Sound Tuner	调声音机
+item	62412	Song Fragment	远歌残片
+item	62501	Festival Stamp	纪典印花
+item	62502	True Love Stamp	真爱印花
+item	62503	Special Stamps	特制印花
+item	62504	Joy	欢愉
+item	62505	Preparation Feedback	筹备回馈
+item	62506	Cheer Supplies	应援补给
+item	62507	Subsequent Implementation Constructs	后续实装构造体
+item	62508	Subsequent Implementation Portrait Frame	后续实装头像框
+item	62509	Subsequent Implementation Communication Video	后续实装通讯视频
+item	62510	Golden Days	金色时光
+item	62511	Festival Stamp (2023)	纪典印花(2022)
+item	62512	True Love Stamp (2023)	真爱印花(2022)
+item	62513	Special Stamp (2023)	特制印花(2022)
+item	62514	Joy (2023)	欢愉（2022）
+item	62601	Puzzle Chromatography Card	弈局层析卡
+item	62602	Puzzle Analysis Card	弈局精析卡
+item	62701	Frequency Response Map	频响拟图
+item	62711	Button Cell	拼拼电币
+item	62712	City Leaflet	城市传单
+item	62713	Cup Noodle	速食杯面
+item	62714	Tainted Name Tag	污损的身份牌
+item	62715	Prayer Spark	祈愿星火
+item	62716	Celestial Bamboo Shoot	仙笋
+item	62717	Star Scar	星痕
+item	62718	Birth Memento	诞生纪念
+item	62719	Condensed Electron Pair	凝聚态电子对
+item	62720	Dream Firefly	梦萤
+item	62721	Crystal Seashell	晶螺
+item	62722	Uniform Bowtie	制式领结
+item	62723	Cooperation Merit	协合勋绩
+item	62724	Time-Frozen Hourglass	时停沙漏
+item	62725	Dream Snare	捕梦花
+item	62726	Fallen Feather	片羽
+item	62727	Fallen Flower	落英
+item	62728	Totem	图腾
+item	62729	Unnamed Medal	无名勋章
+item	62730	Ration	配额
+item	62731	M.I.N.D. Replica	意识复制体
+item	62732	Nameless Fire	无名之焰
+item	62733	Access Terminal	数据终端
+item	62734	Kowloong Voucher	九龙纸筹
+item	62735	Prospect Point	淘金点
+item	62736	Moon Slivers	镜隙碎月
+item	62737	Molten Rock	熔火沸岩
+item	62738	Simulation Score	拟战绩分
+item	62801	Tactical Pouch	战术挂包
+item	62802	Data Track	数据痕迹
+item	62803	Add-on Essence	插件基质
+item	62804	Add-on Fusion Center	插件融聚所
+item	62805	Ultralimit Simulation	模拟超限
+item	62806	SP Character	特典角色
+item	62807	Multi-teams Challenge	多队伍挑战
+item	62808	Special Enhancement	特种增幅
+item	62901	Floating Processor	浮点算力
+item	62902	Trial Prototype	试作原型
+item	62903	Amplification Sequence	增幅序列
+item	62904	Liv: Empyrea	丽芙·极昼
+item	62905	Karenina: Ember	卡列尼娜·烬燃
+item	62906	Nanami: Pulse	七实·脉冲
+item	62907	Roland: Flambeau	罗兰·戏炎
+item	62908	Camu: Crocotta	卡穆·狂犬
+item	62909	Qu: Pavo	曲·雀翎
+item	62910	Selena: Tempest	赛琳娜·岚音
+item	62911	Bianca: Veritas	比安卡·真理
+item	62912	Vera: Garnet	薇拉·绯耀
+item	62913	Lee: Entropy	里·乱数
+item	62914	Rosetta: Rigor	罗塞塔·凛冽
+item	62915	Luna: Laurel	露娜·银冕
+item	62916	Kamui: Tenebrion	神威·暗能
+item	62917	Liv: Luminance	丽芙·仰光
+item	62918	Lucia: Crimson Abyss	露西亚·深红之渊
+item	62919	Lucia: Plume	露西亚·鸦羽
+item	62920	Chrome: Glory	库洛姆·荣光
+item	62921	Alisa: Echo	亚里莎·回音
+item	62922	Bianca: Stigmata	比安卡·深痕
+item	62923	Rosetta: Rigor	罗塞塔·凛冽
+item	62924	Alpha: Crimson Weave	露西亚·深红囚影
+item	62925	No. 21: Feral	21号·森息
+item	62926	Vera: Garnet	薇拉·绯耀
+item	62927	Lee: Hyperreal	里·超刻
+item	62928	Liv: Empyrea	丽芙·极昼
+item	62929	Nanami: Starfarer	七实·遥星之座
+item	62930	Lucia: Plume	露西亚·鸦羽
+item	62931	Chrome: Glory	库洛姆·荣光
+item	62932	Ayla: Kaleido	艾拉·万华
+item	62933	Luna: Laurel	露娜·银冕
+item	62934	Karenina: Scire	卡列尼娜·辉晓
+item	62935	Selena: Capriccio	赛琳娜·幻奏
+item	62936	Merchant Token	行商货币
+item	62937	Teddy: Spectre	布偶熊·骇影
+item	62938	Wanshi: Lucid Dreamer	万事·明晰梦
+item	62939	Qu: Shukra	曲·启明
+item	62940	Liv: Limpidity	丽芙·霁梦
+item	62941	No. 21: Feral	21号·森息
+item	62942	Nanami: Startrail	七实·芒星之迹
+item	62943	Vera: Geiravor	薇拉·灼惘
+item	62944	Watanabe: Epitaph	渡边·尘铭
+item	62945	Lucia: Pyroath	露西亚·誓焰
+item	62946	Lilith: Daemonissa	莉莉丝·谬影
+item	62947	Karenina: Scire	卡列尼娜·辉晓
+item	62948	Bianca: Crepuscule	比安卡·晖暮
+item	62949	Selena: Pianissimo	赛琳娜·希声
+item	62950	Veronica: Aegis	维罗妮卡·铮骨
+item	62951	Hanying: Solacetune	含英·檀心
+item	62952	Ishmael: Parhelion	伊什梅尔·幻日
+item	62953	Luna: Oblivion	露娜·终焉
+item	63001	Gleaming Thread	织光之丝
+item	63002	Primordial Crystal	源质结晶
+item	63100	Set Plank	布景木片
+item	63200	Enhanced Red	强化红
+item	63201	Enhancement Pick	自选强化
+item	63202	Change 1 Orb	改变一个球
+item	63203	Clear One Column	消除一列
+item	63204	Swap Orb	交换球
+item	63205	Clear Same Color	消除同色
+item	63206	Bonus Move	加步数
+item	63207	Random Ping	随机消球
+item	63208	Enhanced Blue	强化蓝
+item	63209	Enhanced Yellow	强化黄
+item	63210	Enhanced Basic Attack	强化普攻
+item	63211	Clear One Row	消除一行
+item	63212	Change 1 Type of Orbs	改变1种球
+item	63213	Energy Boost	增加能量
+item	63214	Energy Boost	增加能量
+item	63215	Temporary Item	临时道具
+item	63216	Temporary Item	临时道具
+item	63217	Temporary Item	临时道具
+item	63218	Temporary Item	临时道具
+item	63219	Temporary Item	临时道具
+item	63250	Lee: Palefire	里·异火
+item	63251	Karenina: Blast	卡列尼娜·爆裂
+item	63252	Ayla: Brilliance	艾拉·溢彩
+item	63253	Lucia: Plume	露西亚·鸦羽
+item	63254	Watanabe: Nightblade	渡边·夜刃
+item	63255	Wanshi: Hypnos	万事·明觉
+item	63256	Vera: Garnet	薇拉·绯耀
+item	63257	Nanami: Pulse	七实·脉冲
+item	63258	Temporary Item	临时道具
+item	63259	Temporary Item	临时道具
+item	63260	Pulao: Dragontoll	蒲牢·华钟
+item	63261	Bianca: Veritas	比安卡·真理
+item	63262	Noan: Arca	诺安·逆旅
+item	63263	Chrome: Glory	库洛姆·荣光
+item	63264	Lucia: Plume	露西亚·鸦羽
+item	63265	Enhanced Red	强化红
+item	63266	Enhanced Blue	强化蓝
+item	63267	Enhanced Yellow	强化黄
+item	63268	Enhanced Basic Attack	强化普攻
+item	63269	Targeted Enhancement	自选强化
+item	63270	Cross Slash	消除一行一列
+item	63271	Color Eliminator	消除同色
+item	63272	Shapeshift	改变一种球
+item	63273	Space Manipulation	交换球
+item	63274	Extra Endeavor	加步数
+item	63275	Pinpoint Shot	消除一个球
+item	63300	Pathfinder Certificate	寻踪凭证
+item	63301	Snowman	雪人朋友
+item	63400	Cosmic Stardust	寰维星屑
+item	63401	Premium Voucher	黑金票劵
+item	63402	Perception Amplification	知觉增幅
+item	63403	Simulacrum Association	映像联想
+item	63404	Fusion Center	聚融所
+item	63405	Diffusing Sense Memories	扩压存条
+item	63406	Augmented Sense Memory	延感存条
+item	63407	Lulu Dragon Coin	露记龙币
+item	63408	Bright Jade Conch	明莹玉螺
+item	63409	Special Sundial	特制日晷
+item	63410	Looking Glass Pass	谜境通行票
+item	63411	Star Ore	星矿
+item	63412	Star Token	星币
+item	63413	Star Dust	原始星屑
+item	63418	Targeted Enhancement	自选强化
+item	63419	Clear Row & Column	消除行列
+item	63420	Color Eliminator	消除同色
+item	63421	Shapeshift	改变一种球
+item	63422	Space Manipulation	交换球
+item	63423	Extra Endeavor	加步数
+item	63424	Single Orb Elimination	消除单球
+item	63454	Mysterious Cookbook	神秘食谱
+item	63455	Mysterious Cookbook	神秘食谱
+item	63456	Mysterious Cookbook	神秘食谱
+item	63457	Mysterious Cookbook	神秘食谱
+item	63458	Mysterious Cookbook	神秘食谱
+item	63459	Mysterious Cookbook	神秘食谱
+item	63460	Mysterious Cookbook	神秘食谱
+item	63501	Targeted Enhancement	自选强化
+item	63502	Clear Row & Column	消除行列
+item	63503	Same-Color Dissolution	同色全消
+item	63504	Single Orb Distortion	单球扭转
+item	63505	Single Orb Swap	单球互换
+item	63506	Action Expansion	时数拓展
+item	63507	Column Swap	全列互换
+item	63601	Tinted Sand	壁染溯砂
+item	63605	Sichuan Brocade	蜀锦
+item	63606	Mud Coo Coo	泥咕咕
+item	63607	Magpie Pendant	喜鹊挂件
+item	63608	Kowloong Seal	九龙篆章
+item	63609	Dual-Ring White Jade Cup	双环白玉杯
+item	63610	Dragon Spring Celadon	龙泉青瓷
+item	63611	Opera Drum	戏鼓
+item	63620	Cafe Stamps	咖啡屋集印戳
+item	63630	Soundwave Coin	音浪乐币
+item	70000	Hypertune Material Pack	超频共振材料包
+item	70001	Hypertune Crystal α	超频晶币·高
+item	70002	Hypertune Crystal β	超频晶币·极
+item	70011	Condelina Hypertune α	康德丽娜超频·高
+item	70012	Condelina Hypertune β	康德丽娜超频·极
+item	70021	Shakespeare Hypertune α	莎士比亚超频·高
+item	70022	Shakespeare Hypertune β	莎士比亚超频·极
+item	70031	Heisen Hypertune α	海森超频·高
+item	70032	Heisen Hypertune β	海森超频·极
+item	70041	Darwin Hypertune α	达尔文超频·高
+item	70042	Darwin Hypertune β	达尔文超频·极
+item	70051	Hanna Hypertune α	汉娜超频·高
+item	70052	Hanna Hypertune β	汉娜超频·极
+item	70061	Cottie Hypertune α	库莉珂超频·高
+item	70062	Cottie Hypertune β	库莉珂超频·极
+item	70071	Da Vinci Hypertune α	达芬奇超频·高
+item	70072	Da Vinci Hypertune β	达芬奇超频·极
+item	70081	Catherine Hypertune α	凯瑟琳超频·高
+item	70082	Catherine Hypertune β	凯瑟琳超频·极
+item	70091	Einsteina Hypertune α	爱因斯坦娜超频·高
+item	70092	Einsteina Hypertune β	爱因斯坦娜超频·极
+item	70101	Philip II Hypertune α	费列特二世超频·高
+item	70102	Philip II Hypertune β	费列特二世超频·极
+item	70111	Guinevere Hypertune α	桂尼超频·高
+item	70112	Guinevere Hypertune β	桂尼超频·极
+item	70121	Frederick Hypertune α	腓特烈超频·高
+item	70122	Frederick Hypertune β	腓特烈超频·极
+item	70131	Bathlon Hypertune α	芭斯隆超频·高
+item	70132	Bathlon Hypertune β	芭斯隆超频·极
+item	70141	Patton Hypertune α	巴顿超频·高
+item	70142	Patton Hypertune β	巴顿超频·极
+item	70151	Chen Jiyuan Hypertune α	辰积原超频·高
+item	70152	Chen Jiyuan Hypertune β	辰积原超频·极
+item	70161	Koya Hypertune α	科亚超频·高
+item	70162	Koya Hypertune β	科亚超频·极
+item	70171	Leeuwenhoek Hypertune α	列文虎克超频·高
+item	70172	Leeuwenhoek Hypertune β	列文虎克超频·极
+item	70181	Wu'an Hypertune α	武安君超频·高
+item	70182	Wu'an Hypertune β	武安君超频·极
+item	70191	Flamel Hypertune α	勒梅超频·高
+item	70192	Flamel Hypertune β	勒梅超频·极
+item	70201	Lucrezia Hypertune α	卢克雷齐娅超频·高
+item	70202	Lucrezia Hypertune β	卢克雷齐娅超频·极
+item	70211	Exupery Hypertune α	埃克苏佩里超频·高
+item	70212	Exupery Hypertune β	埃克苏佩里超频·极
+item	70221	Tifa Hypertune α	提法超频·高
+item	70222	Tifa Hypertune β	提法超频·极
+item	70231	Jack Hypertune α	杰克超频·高
+item	70232	Jack Hypertune β	杰克超频·极
+item	70241	Elizabeth Hypertune α	伊丽莎白超频·高
+item	70242	Elizabeth Hypertune β	伊丽莎白超频·极
+item	70251	Seraphine Hypertune α	萨贺芬超频·高
+item	70252	Seraphine Hypertune β	萨贺芬超频·极
+item	70261	Marco Hypertune α	玛尔珂超频·高
+item	70262	Marco Hypertune β	玛尔珂超频·极
+item	70271	Unimate Hypertune α	尤尼梅特超频·高
+item	70272	Unimate Hypertune β	尤尼梅特超频·极
+item	70281	Isabel Hypertune α	艾夏超频·高
+item	70282	Isabel Hypertune β	艾夏超频·极
+item	70291	Boone Hypertune α	布恩超频·高
+item	70292	Boone Hypertune β	布恩超频·极
+item	70301	Shelley Hypertune α	雪莱超频·高
+item	70302	Shelley Hypertune β	雪莱超频·极
+item	70311	Charlotte Hypertune α	夏洛蒂超频·高
+item	70312	Charlotte Hypertune β	夏洛蒂超频·极
+item	70321	Turing Hypertune α	图灵超频·高
+item	70322	Turing Hypertune β	图灵超频·极
+item	79991	Hypertune Catalyst α	超频催化剂·高
+item	79992	Hypertune Catalyst β	超频催化剂·极
+item	80001	Benizakura	粉樱
+item	80002	Iris	紫鸢
+item	80003	Firecrackers	开门红
+item	80004	Danza Macabra	米斯基之剑
+item	80005	Caldwell - 49	科德韦尔-49
+item	80006	White Acclaim	纯白圣赞
+item	80007	Thorn Aria	荆棘咏叹
+item	80008	Star of Bethlehem	伯利恒之星
+item	80009	Starry Clouds	星瀚云渺
+item	80010	Lupercalia	卢佩卡里亚
+item	80011	Yggdrasil	世界树
+item	80012	Lion Glory	狮魂荣光
+item	80013	Palm Snow	掌心白雪
+item	80014	Shadowforged — Dying Light	影打—残光
+item	80015	Open Annulus	牡刺
+item	80016	Platinum Swan	白金天鹅
+item	80017	Bonescale Blade	骨鳞锋刃
+item	80018	Shark Fang	鲨齿
+item	80019	Moonlight Fantasia	辉月幻想曲
+item	80020	Firmament	瀚空
+item	80021	Giggling Pumpkin	南瓜咧嘴笑
+item	80022	Gray Moon Embrace	灰月初拥
+item	80023	Oceanic Assault	深海突击
+item	80024	Flame Beast	啸火猛兽
+item	80025	Birth at Silent Night	静夜新生
+item	80026	Nightflyer	夤夜惊鸿
+item	80027	Shadow Blade	掠影神锋
+item	80028	Spring's Rising	除旧唤春
+item	80029	Black Sheep	寻途黑羊
+item	80030	Blue Slumber	絮蓝悠梦
+item	80031	Shining Banner	闪耀旗帜
+item	80032	Red Blossom	茜蕾伴生
+item	80033	Dragonboat	龙争竞
+item	80034	Theros' Bloom	夏沫辉绽
+item	80035	Titania	森宇幻翼
+item	80036	Southern Cross	南十字星
+item	80037	Soaker Mk.81 Redux	激浪MK.81改装版
+item	80038	Crimson Banner	赤冕耀旆
+item	80039	Lunar Clouds	云阙清辉
+item	80040	Elpis, Release!	旭日与希望之愿
+item	80041	Leisure Time	逸时
+item	80042	Woe's Wonder	悲怆奇迹
+item	80043	Dawn's Judgment	择晓权愿
+item	80044	Wind Wisher	弥愿风鸣
+item	80045	World Drifter	天坼玄溪
+item	80046	Rabbit Fire	铿霆卯
+item	80047	Snow Oath	誓时雪
+item	80048	Cobalt Soul	青髓
+item	80049	Ankh	冥途挽歌
+item	80050	Budding Wish	荧尘敛愿
+item	80051	Red Sky Ritual	暮色仪典
+item	80052	Cosmic Gamble	天地一掷
+item	80053	Sharks-buster	碧海狂鲨
+item	80054	Somber Arc	巡夜之弧
+item	80055	Summer Waves	永夏激浪
+item	80056	Echoing Ripples	涟游萦奏
+item	80057	Glamorous Star	熠耀绚星
+item	80058	Paper Song	折纸鸥歌
+item	80059	Water Leisure	悠游浅嬉
+item	80060	Terminator Line	晨昏线
+item	80061	Stellar Thunder	星霆
+item	80062	Swan Feather	白羽幻梦
+item	80063	Starry Capriccio	星夜随想曲
+item	80064	Glistening Oath	耀言誓约
+item	80065	Inktrail	走纸生华
+item	80066	Flaming Snow	永夜焚霜
+item	80067	Spear Champion	长缨挂帅
+item	80068	Bloom and Boom	执花斩风
+item	80069	Star Dragon Fist	星龙拳
+item	80070	Party Maker	不羁制造者
+item	80071	Firescale	燃鳞
+item	80072	Cyan Strings	青弦
+item	80073	Nostalgic Isolation	寥光缀忆
+item	80074	Frostdyed	染霜
+item	80075	Awakened Dusk	暮晓
+item	80076	Dancing Delight	湛澈翩跹
+item	80077	Eternal Nightfall: Dreamless Ode	遐夜·罔梦欢颂
+item	80078	Safety Pledge	安全义务
+item	80079	Timeless Tune	乐煌
+item	80080	Obsidian Owl	玄鸱
+item	80081	Neverafter	童梦轻挠
+item	80082	Prismatic Waves	虹浪染彩
+item	80083	Penance Flame	灼魍
+item	80084	Synthetic Waves	澎浪合成器
+item	80085	Resplendence	赫刃
+item	80086	Lotus Melody	绣漪荷韵
+item	80087	Ocean Leap	瀛鲤
+item	80088	Aka Oni	诡蜮赤魇
+item	80089	Thunder Talisman	道法万钧
+item	80090	Full Throttle	变速节阀
+item	80091	Momotaro	桃心勇者
+item	80092	Rebellion Woe	焚祸灾轮
+item	80093	Balletic Innocence	玲珑曼舞
+item	80094	Silken Piercer	锦绣丹锋
+item	80095	Dystopian Verdict	失乐裁断
+item	80096	The All-Seeing Key	权视穹钥
+item	80097	Fallen Plumage	鸾霄羽落
+item	80098	Blatant Flamboyance	浮嚣
+item	80099	Awakening Prunus	游春桃
+item	80100	Wintersweet Flush	胭踏梅
+item	80101	Blossom Aflame	绯羽灼华
+item	80102	Poet of Iris	桂鸢诗律
+item	80103	Stygian Parasol	绫罗冥伞
+item	80104	Whimsical Oracle	灵怪神谕
+item	80105	Blade Skewer	热刃鱼游
+item	80106	Wild Hunt	荒际猎烬
+item	80107	Crimson Dawn	血烁黎明
+item	80108	Wrathvanquish	九黎铭尊
+item	80109	Mistbound Mystique	雾蕴灵犀
+item	80110	Summer Rain-Bow	热夏虹弦
+item	80111	Dusktide Ripples	汐光曳漪
+item	80112	Vernal Blessing	风花齐颂
+item	80113	Seafoam Sparkler	飞沫惹夏
+item	80114	The Ordinance	罚赎诫律
+item	80115	Vermilion Clangs	赤刃鸣金
+item	80116	Argent Requiem	银爵送葬
+item	80117	Scissors of Fate	蓝梭命剪
+item	80118	Moonlit Autumn	秋鉴月心
+item	80119	Flawless Deception	弊盗弥天
+item	80120	Slumbering Sands	万寂恒砂
+item	80121	Everlight Oath	永昼织誓
+item	80122	Nocturnal Edge	凛锋入夜
+item	80123	Neon Midway	狂欢霓虹
+item	80124	Glimpsed Grace	浮光惊鸿
+item	80125	Holy Night's Hymn	圣夜礼赞
+item	80126	Honeyed Pathfinder	蜜径寻踪
+item	80127	Shearing Willow	剪春柳
+item	80128	E Dormivan le Stelle	星眠于绀昼
+item	80129	Iridescent Galaxy	霓染银河
+item	80130	Frost Incineration	霜烬灼灭
+item	80131	Glory's Claim	光荣秘钥
+item	80132	Bluemoon Reaper	蓝夜羽镰
+item	80133	Molten Measure	精密焊灼
+item	80134	Argent Radiance	秘银辉刃
+item	80135	Buttery Chime	黄油犬铃
+item	80136	Nether Shade	幽翼掠影
+item	80137	Crystalline Whimsy	千晶奇谭
+item	80138	Evernight Solitude	长夜孤刃
+item	80139	Summer Strings	夏恋弦舞
+item	80140	Serenading Waves	柔浪环歌
+item	80141	Ripples of Starlight	琉星澜漪
+item	80142	Tropical Lullaby	椰风甜屿
+item	80143	Storm Sonata	怒海狂弦
+item	80144	Scorching Torrent	绯炽灼流
+item	80145	Sacrament of Ruin	涤罪断骨
+item	80146	Pale Pyre	凄白羁火
+item	80147	Silver Lining	银漪曳星
+item	80148	Blush	绯色慕意
+item	80149	Inky Verve	泼墨山河
+item	80150	Lethal Pruner	不止园艺
+item	80151	Gray Plumes of Genesis	终始之灰羽
+item	81001	Light Silk	轻丝俏
+item	90001	Serum Bundle (S)	小型血清组
+item	90002	Serum Bundle (M)	中型血清组
+item	90003	Serum Bundle (L)	大型血清组
+item	90004	Serum Bundle (XL) [abandoned]	特大型血清组【已废弃】
+item	90005	Serum Bundle (XXL) [abandoned]	超大型血清组【已废弃】
+item	90011	Cog Pack (S)	小型螺母包
+item	90012	Cog Pack (M)	中型螺母包
+item	90013	Cog Pack (L)	大型螺母包
+item	90014	Cog Pack (XL)	特大型螺母包
+item	90015	Cog Pack (XXL)	超大型螺母包
+item	90016	Serum Bundle (M)	中型血清组
+item	90020	Serum Bundle (M)	中型血清组
+item	90021	Serum Bundle (M)	中型血清组
+item	90022	Serum Bundle (M)	中型血清组
+item	90023	Serum Bundle (M)	中型血清组
+item	90024	Serum Bundle (M)	中型血清组
+item	90025	Serum Bundle (M)	中型血清组
+item	90026	Serum Bundle (M)	中型血清组
+item	90027	Serum Bundle (M)	中型血清组
+item	90028	Serum Bundle (M)	中型血清组
+item	90029	Serum Bundle (M)	中型血清组
+item	90030	Serum Bundle β (M)	中型血清组β
+item	90031	Serum Bundle β (M)	中型血清组β
+item	90032	Serum Bundle β (S)	小型血清组β
+item	90033	Serum Bundle β (L)	大型血清组
+item	90040	Serum Chocolate	血清巧克力
+item	90101	Equipment Overclock Black Box (S)	初级装备突破黑盒
+item	90104	Minor HQ Black Box	初级基地黑盒
+item	90106	Equipment EXP Set (S)	小型装备经验套组
+item	90107	HQ Black Box (M)	中级基地黑盒
+item	90108	Memory EXP Set (S)	小型意识经验套组
+item	90110	Equipment Overclock Black Box (M)	中级装备突破黑盒
+item	91000	2-4★ Memory Box	2-4星意识箱
+item	91006	6★ Memory Box	6星意识箱
+item	92000	2-4★ Weapon Box	2-4星武器箱
+item	93000	5★ Weapon Box	5星武器箱
+item	94000	Hanna Memory 1	汉娜意识1
+item	94001	Hanna Memory 2	汉娜意识2
+item	94002	Hanna Memory Set of 2	汉娜意识二件套
+item	94003	Condelina Memory Set of 2	康德丽娜意识二件套
+item	94004	6★ Weapon - Sirius	6星武器-天狼星
+item	94005	Skeletal Bride - Luminance	骸骨新娘-仰光
+item	94006	A-Rank Construct Pick	A级构造体任选
+item	94007	[Japanese Sakura] Decor Set	【樱花雪月】家具套装
+item	94008	S-Rank Omniframe Choice	S级构造体任选
+item	94009	Portrait - Special Identity	头像-特殊身份
+item	94010	New Year A-Rank Construct Pick	新春A级构造体任选
+item	94011	New Year B-Rank Construct Pick	新春B级构造体任选
+item	94012	White Knight	白色骑士
+item	94013	Rosy Lover	满花恋人
+item	94014	A-Rank Omniframe Pick	A级泛用机体任选
+item	94015	B-Rank Omniframe Pick	B级泛用机体任选
+item	94016	Candy Gift Pack	糖果礼包
+item	94017	Race Gift	竞渡伴手礼
+item	94018	Sweet Zongzi	香甜糯粽
+item	94019	Meat Zongzi	醇香肉粽
+item	94020	New Commandant Supply Crate	新生指挥官补给箱
+item	94021	Camu Memory Supply	卡穆意识补给
+item	94022	KFC Plume Memory Pack	KFC鸦羽意识礼包
+item	94023	KFC Crimson Abyss Memory Pack	KFC深红之渊意识礼包
+item	94024	A-Rank Omniframe Pick	A级泛用机体任选
+item	94025	Star Cake	星型蛋糕
+item	94026	A-Rank Omniframe Pick	A级泛用机体任选
+item	94027	Chinese Wall	中式墙面
+item	94028	Chinese Underframe	中式底框
+item	94029	Delicious Cake	好吃的蛋糕
+item	94030	S-Rank Omniframe Pick	S级泛用机体任选
+item	94031	S-Rank Omniframe Pick	S级泛用机体任选
+item	94032	Tasty Cake	美味的蛋糕
+item	94033	Construct Research Surprise Fortune Bag	角色研发惊喜福袋
+item	94034	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94035	Kowloong Couplets	九龙楹联
+item	94036	S-Rank Omniframe Choice	S级泛用机体任选
+item	94037	S-Rank CUB Choice	S级辅助机自选
+item	94038	A-Rank CUB Choice	A级辅助机自选
+item	94039	S-Rank CUB Choice	S级辅助机自选
+item	94040	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94041	A-Rank Tank Omniframe Choice Pack	A级泛用装甲型机体自选礼包
+item	94042	A-Rank Support Omniframe Choice Pack	A级泛用辅助型机体自选礼包
+item	94043	6★ Weapon Choice Pack	6星武器自选箱
+item	94044	5★ Weapon Choice Pack β	5星武器自选箱β
+item	94045	5★ Weapon Choice Pack α	5星武器自选箱α
+item	94046	5★ A-Rank Tank Weapon Choice Pack	5星A级装甲型武器自选箱
+item	94047	5★ A-Rank Support Weapon Choice Pack	5星A级辅助型武器自选箱
+item	94048	Aife 2-Piece Set	爱芙二件套
+item	94049	Guinevere 2-Piece Set	桂尼二件套
+item	94050	Da Vinci 4-Piece Set	达芬奇四件套
+item	94051	Fairway Reinforcement Permit	航道增援凭证
+item	94052	Starry Chiffon	星霜戚风
+item	94053	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94054	S-Rank CUB Choice	S级辅助机自选
+item	94055	S-Rank CUB Choice	S级辅助机自选
+item	94056	S-Rank Omniframe Choice	S级泛用机体任选
+item	94057	S-Rank Omniframe Choice	S级泛用机体任选
+item	94058	ChaCha Collab Pack	洽洽联动礼包
+item	94059	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94060	S-Rank CUB Choice	S级辅助机自选
+item	94061	S-Rank CUB Choice	S级辅助机自选
+item	94062	Nabati: Lucia Pack	纳宝帝·露西亚礼包
+item	94063	Nabati: Lee Pack	纳宝帝·里礼包
+item	94064	Nabati: Liv Pack	纳宝帝·丽芙礼包
+item	94065	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94066	S-Rank CUB Choice	S级辅助机自选
+item	94067	S-Rank CUB Choice	S级辅助机自选
+item	94068	Treasure Gem Collab Pack	珍宝珠联动礼包
+item	94069	Lawson Collab Pack	罗森联动礼包
+item	94070	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94071	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94072	6★ Weapon Choice Pack	6星武器自选箱
+item	94073	S-Rank CUB Choice	S级辅助机自选
+item	94074	6★ Weapon Choice Pack	6星武器自选箱
+item	94075	S-Rank CUB Choice	S级辅助机自选
+item	94076	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94077	S-Rank CUB Choice	S级辅助机自选
+item	94078	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	94079	6★ Weapon Choice Pack	6星武器自选箱
+item	95000	Coating Pick Supply Pack	涂装自选补给包
+item	95001	Coating Pick Supply Pack	涂装自选补给包
+item	95002	Coating Pick Supply Pack	涂装自选补给包
+item	95003	Crimson Weave Memory Pack	深红囚影意识包
+item	95004	Feral Memory Pack	森息意识包
+item	95005	Startrail Memory Pack	芒星之迹意识包
+item	95006	Black Card Monthly Pass	黑卡月卡
+item	95007	Pyroath Memory Pack	誓焰意识包
+item	95008	Geiravor Memory Pack	灼惘意识包
+item	95009	Quarterly Special Offer A	季度惠礼
+item	95100	[Teatime] Blueprint Bundle	[得闲饮茶]图纸合集
+item	95101	[Teatime] Set	[得闲饮茶]套装
+item	95102	[Teatime] Blueprint Pick	[得闲饮茶]自选图纸
+item	95120	[Snowy Church] Blueprint Bundle	[雪境故所]图纸合集
+item	95121	[Snowy Church] Set	[雪境故所]套装
+item	95122	[Snowy Church] Blueprint Pick	[雪境故所]自选图纸
+item	95130	[Chess Game] Blueprint Bundle	[波罗塞戏]图纸合集
+item	95131	[Chess Game] Set	[波罗塞戏]套装
+item	95132	[Chess Game] Blueprint Pick	[波罗塞戏]自选图纸
+item	95133	[Island Holiday] Blueprint Bundle	[海岛假日]图纸合集
+item	95134	[Island Holiday] Set	[海岛假日]套装
+item	95135	[Island Holiday] Blueprint Pick	[海岛假日]自选图纸
+item	95136	[KFC-Linked] Decor Set	[KFC联动]家具套装
+item	95137	[Frost Cottage] Blueprint Bundle	[霜雪木屋]图纸合集
+item	95138	[Frost Cottage] Set	[霜雪木屋]套装
+item	95139	[Frost Cottage] Blueprint Pick	[霜雪木屋]自选图纸
+item	95140	[Astrology Night] Blueprint Bundle	[卜星夜话]图纸合集
+item	95141	[Astrology Night] Set	[卜星夜话]套装
+item	95142	[Astrology Night] Blueprint Pick	[卜星夜话]自选图纸
+item	95143	[Dream Workshop] Blueprint Bundle	[甜梦工坊]图纸合集
+item	95144	[Dream Workshop] Set	[甜梦工坊]套装
+item	95145	[Dream Workshop] Blueprint Pick	[甜梦工坊]自选图纸
+item	95146	[Theater Room] Blueprint Bundle	[青曲戏园]图纸合集
+item	95147	[Theater Room] Set	[青曲戏园]套装
+item	95148	[Theater Room] Blueprint Pick	[青曲戏园]自选图纸
+item	95149	[Forest Wonderland] Blueprint Bundle	[绿野仙踪]图纸合集
+item	95150	[Forest Wonderland] Set	[绿野仙踪]套装
+item	95151	[Forest Wonderland] Blueprint Pick	[绿野仙踪]自选图纸
+item	95152	[School Summer Festival] Blueprint Set	[校园夏祭]图纸合集
+item	95153	[School Summer Festival] Set	[校园夏祭]套装
+item	95154	[School Summer Festival] Blueprint Pick	[校园夏祭]自选图纸
+item	95155	[Life's Luminance] Blueprint Bundle	[生命星光]图纸合集
+item	95156	[Life's Luminance] Set	[生命星光]套装
+item	95157	[Life's Luminance] Blueprint Pick	[生命星光]自选图纸
+item	95158	[Kuroro Disco] Blueprint Bundle	[库洛洛迪厅]图纸合集
+item	95159	[Kuroro Disco] Set	[库洛洛迪厅]套装
+item	95160	[Kuroro Disco] Blueprint Pick	[库洛洛迪厅]自选图纸
+item	95161	[Memory Lane] Blueprint Bundle	[深巷记忆]图纸合集
+item	95162	[Memory Lane] Set	[深巷记忆]套装
+item	95163	[Memory Lane] Blueprint Pick	[深巷记忆]自选图纸
+item	95164	[Vapor Tide] Blueprint Bundle	[蒸汽浪潮]图纸合集
+item	95165	[Vapor Tide] Set	[蒸汽浪潮]套装
+item	95166	[Vapor Tide] Blueprint Pick	[蒸汽浪潮]自选图纸
+item	95167	[Snap Imaging] Blueprint Bundle	[掠影成像]图纸合集
+item	95168	[Snap Imaging] Set	[掠影成像]套装
+item	95169	[Snap Imaging] Blueprint Choice	[掠影成像]自选图纸
+item	95170	[Archeology Base] Blueprint Bundle	[探遗循迹]图纸合集
+item	95171	[Archeology Base] Set	[探遗循迹]套装
+item	95172	[Archeology Base] Blueprint Choice	[探遗循迹]自选图纸
+item	95173	[Phoenix and Dragon] Blueprint Bundle	[凤舞龙蟠]图纸合集
+item	95174	[Phoenix and Dragon] Set	[凤舞龙蟠]套装
+item	95175	[Phoenix and Dragon] Blueprint Choice	[凤舞龙蟠]自选图纸
+item	95176	[Summer Moss] Blueprint Bundle	[凝夏青萃]图纸合集
+item	95177	[Summer Moss] Set	[凝夏青萃]套装
+item	95178	[Summer Moss] Blueprint Choice	[凝夏青萃]自选图纸
+item	95179	[Swallow Garden] Blueprint Bundle	[泉鸣雀吟]图纸合集
+item	95180	[Swallow Garden] Set	[泉鸣雀吟]套装
+item	95181	[Swallow Garden] Blueprint Choice	[泉鸣雀吟]自选图纸
+item	95182	[Oceanic Dreamscape] Blueprint Bundle	[曼海娱梦]图纸合集
+item	95183	[Oceanic Dreamscape] Set	[曼海娱梦]套装
+item	95184	[Oceanic Dreamscape] Blueprint Choice	[曼海娱梦]自选图纸
+item	95185	[Shuffled Whispers] Blueprint Bundle	[牌语梦庭]图纸合集
+item	95186	[Shuffled Whispers] Set	[牌语梦庭]套装
+item	95187	[Shuffled Whispers] Blueprint Choice	[牌语梦庭]自选图纸
+item	95188	[Cocoland Tribe] Blueprint Bundle	[椰岛部落]图纸合集
+item	95189	[Cocoland Tribe] Set	[椰岛部落]套装
+item	95190	[Cocoland Tribe] Blueprint Choice	[椰岛部落]自选图纸
+item	95191	[Dawnlight Flower] Blueprint Bundle	[昼间之花]图纸合集
+item	95192	[Dawnlight Flower] Set	[昼间之花]套装
+item	95193	[Dawnlight Flower] Blueprint Choice	[昼间之花]自选图纸
+item	95194	[Caduceus Rebirth] Blueprint Bundle	[溯光蜕生]图纸合集
+item	95195	[Caduceus Rebirth] Set	[溯光蜕生]套装
+item	95196	[Caduceus Rebirth] Blueprint Choice	[溯光蜕生]自选图纸
+item	95197	[Awakening Spring] Blueprint Bundle	[春笙万物]图纸合集
+item	95198	[Awakening Spring] Set	[春笙万物]套装
+item	95199	[Awakening Spring] Blueprint Choice	[春笙万物]自选图纸
+item	95200	[Summer Archipelago] Blueprint Bundle	[浮屿潮夏]图纸合集
+item	95201	[Summer Archipelago] Set	[浮屿潮夏]套装
+item	95202	[Summer Archipelago] Blueprint Choice	[浮屿潮夏]自选图纸
+item	95501	[Preparation Room] Bundle	[战备部署]组合包
+item	95502	[Peaceful Courtyard] Bundle	[闲庭疏影]组合包
+item	95503	[Silver Light Church] Bundle	[银光教堂]组合包
+item	95504	[Brilliant Seaside] Bundle	[耀阳映画]组合包
+item	95505	[Lost in Whitebloom] Bundle	[白梦游弋]组合包
+item	95506	[Homeland] Bundle	[家园]组合包
+item	95507	[Sinking Mermaid] Bundle	[溺梦游歌]组合包
+item	95508	[Shape of Thunder] Bundle	[鸣神叹妙]组合包
+item	95509	[Floral Serenity] Bundle	[花溪憩乡]组合包
+item	95510	[Ruins of Adieu] Bundle	[离诗遗城]组合包
+item	95511	[A Love Story Across Time] Bundle	[恋屿千年歌]组合包
+item	95512	[Dreams at Twilight] Bundle	[梦栖宵暮]组合包
+item	95513	[Golden Holiday] Bundle	[黄金假日]组合包
+item	95514	[Her Merciful Gaze] Bundle	[慈悲至观]组合包
+item	95515	[Behind the Curtain] Bundle	[寐影帷声]组合包
+item	95516	[Path of Unclouded Hearts] Bundle	[澄愿眷旅]组合包
+item	95517	[Neon Flash] Bundle	[霓虹快闪]组合包
+item	95518	[The Sword Within] Bundle	[一剑祇心]组合包
+item	95519	[The First Spark] Bundle	[星火如初]组合包
+item	96000	Lucky Chest	年禧红封
+item	96001	F.O.S. Instructor Medal	法奥斯教官奖章
+item	96002	Tantalum Ore	钽铁合矿
+item	96003	Autonomous Miner	自律矿工
+item	96004	6★ Weapon Resonance Shard	6星武器共鸣碎片
+item	96005	Electricity	电能
+item	96006	Gift for Instructor - Memory	指导教官赠礼-意识
+item	96101	Marg	玛格
+item	96102	Inspiration	灵感
+item	96103	Cadenza	华彩段
+item	96104	Neume	纽姆乐谱
+item	96105	Sacred Sword	圣剑
+item	96106	Playwright's Notebook	剧作家的笔记本
+item	96107	Portrait of the Princess	公主的画像
+item	96108	Prayer	《祈祷》
+item	96109	Silver Bell	银铃
+item	96110	Gem	宝石
+item	96111	Magic Pipe	魔笛
+item	96112	Thank You Gift	答谢品
+item	96113	Music Score of The Song of Siren	塞壬之歌的曲谱
+item	96114	Expedition Supplies	驻扎物资
+item	96115	Expedition Loot	行征战利品
+item	96116	Computing Power	算力
+item	96117	Downfall Crystal	注厄结晶
+item	96118	Curse-Dispelling Chapter	解咒残章
+item	96119	Tinbread Cookie	锡制姜饼
+item	96120	Biomimetic Blood	仿生秘血
+item	96121	Expedition Loot II	行征战利品Ⅱ
+item	96122	Achievement Points	绩点
+item	96123	Astro-Mystery Box	星语盲盒
+item	96124	City Art Badge	城市艺术徽章
+item	96125	5★ Main Unit	5星主控单元
+item	96126	4★ Main Unit	4星主控单元
+item	96127	Control Board Fragment I	主控碎片Ⅰ
+item	96128	5★ Secondary Unit	5星从属单元
+item	96129	4★ Secondary Unit	4星从属单元
+item	96130	Subsidiary Fragment I	从属碎片Ⅰ
+item	96140	Port	接口
+item	96141	Focus Logic	聚焦逻辑
+item	96142	Parallel Logic	并行逻辑
+item	96143	Starfall	落地星陨
+item	96144	Fist Barrage	巨拳弹幕
+item	96145	Wide-Area Strike	广域打击
+item	96146	Star Slasher	斩星光刃
+item	96147	Fistblade Weapon	拳刃武装
+item	96148	Energy Weapon	能量武装
+item	96149	Exergonic Weapon	释能武装
+item	96150	Energy Search	能源搜寻
+item	96151	Weapon Restructuring	武装重组
+item	96152	Energy Search	能源搜寻
+item	96153	Block	格挡
+item	96154	Bullet Punch	子弹拳
+item	96155	Rising Punch	扬升拳
+item	96156	Spinning Lightblade	光刃旋突
+item	96157	Lightblade Sprint	光刃疾走
+item	96158	Cluster Missiles	集束导弹
+item	96159	Focus Level	聚焦能级
+item	96160	Efficient Focus	高效集聚
+item	96161	Heated Plunder	高热掠夺
+item	96162	Rotating Combustion	更替引燃
+item	96163	Weapon Engine	武装引擎
+item	96164	Aerial Execution	悬空处决
+item	96165	Overheat	过热
+item	96166	Evocation	星标唤起
+item	96167	Blast Reaction	爆裂反震
+item	96168	Veteran	游刃有余
+item	96169	Hand of Annihilation	湮灭之手
+item	96170	Penetrating Punch	贯通拳
+item	96171	Evading Stance	闪身架势
+item	96172	Suction Punch	吸力拳
+item	96173	Rising Power	超力扬升
+item	96174	Rising Slam	扬升降坠
+item	96175	Consecutive Punches	拳上加拳
+item	96176	Hover Shield	浮游护盾
+item	96177	Quick Charge	快速充能
+item	96178	Helium Flash	瞬时氦闪
+item	96179	Hover Field	浮游力场
+item	96180	Energy Recycling	能源回收
+item	96181	Extended Lightblade	光刃延展
+item	96182	Hover Supply	浮游补给
+item	96183	Guided Missile	追踪弹
+item	96184	Heat Unleashed	热能释放
+item	96185	Second Sight Placeholder	灵视占位
+item	96186	Expedition Loot III	行征战利品Ⅲ
+item	96187	Modem	调制解调器
+item	96188	Data Storage Unit	数据储存器
+item	96189	Processing Unit	算力单元
+item	96190	Expedition Loot IV	行征战利品Ⅳ
+item	96191	Node Data	节点数据
+item	96192	Additional Data	额外数据
+item	96193	Coin	钱币
+item	96194	Node Data II	节点数据Ⅱ
+item	96195	Additional Data II	额外数据Ⅱ
+item	96196	Expedition Loot V	行征战利品Ⅴ
+item	96197	Node Data II	节点数据Ⅱ
+item	96198	Supply Coupon	补给券
+item	96199	Zero Catalyst	零号触媒
+item	96200	Supply Coupon	补给券
+item	96201	Assessment Score	考核点数
+item	96202	Expedition Loot VI	行征战利品Ⅵ
+item	96203	Lamp Oil	灯油
+item	96204	Expedition Loot VII	行征战利品Ⅶ
+item	96205	Expedition Loot VIII	行征战利品Ⅷ
+item	96206	Expedition Loot IX	行征战利品Ⅸ
+item	96207	Expedition Loot X	行征战利品X
+item	97000	Main Chip Black Box	主控芯片黑盒
+item	97001	Secondary Chip Black Box	从属芯片黑盒
+item	97002	Cloud Unit	云端单元
+item	97003	5★ Main Chip Drop	5星主控芯片掉落
+item	97004	4★ Main Chip Drop	4星主控芯片掉落
+item	97005	5★ Secondary Chip Drop	5星从属芯片掉落
+item	97006	4★ Secondary Chip Drop	4星从属芯片掉落
+item	97007	Special "Honey Cake"	特制“蜜饼”
+item	97008	Movie Film: Cerberus	电影胶卷·三头犬
+item	97009	Button Battery	纽扣电池
+item	97010	Celica Lottery Ticket	赛利卡特供奖券
+item	97011	Nocturnal Watch Box	长夜瞭望礼盒
+item	97012	Moonlit Coin	兰夜纪念币
+item	97013	Thought Memetics	思维模因
+item	97014	Sequence: Shift	时序·迭代
+item	97015	Sequence: Shift	时序·迭代
+item	97016	Sequence: Shift	时序·迭代
+item	97017	Sequence: Shift	时序·迭代
+item	97018	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97019	6★ Weapon Choice Pack	6星武器自选箱
+item	97020	Fight for Cheese	“为奶酪而战”
+item	97021	Operation Disk	行动录盘
+item	97022	Simulation Disk	拟战录盘
+item	97023	Scheduling Request	调度申请
+item	97024	Wanshi: Lucid Dreamer	万事·明晰梦
+item	97025	Qu: Shukra	曲·启明
+item	97026	Watanabe: Epitaph	渡边·尘铭
+item	97027	Hanying: Solacetune	含英·檀心
+item	97028	Lamia: Lost Lullaby	拉弥亚·深谣
+item	97029	6★Weapon Choice Pack	6星武器自选箱
+item	97030	Water Park Pass	浴场乐游券
+item	97031	Tidal Shells	潮汐贝片
+item	97032	Magpie Tokens	鹊梁偕守
+item	97033	Soda Bottle Cap	汽水瓶盖
+item	97034	Misono Commemorative Coin	御园纪念币
+item	97035	Dream Velvet	梦绒
+item	97036	6★Weapon Choice Pack	6星武器自选箱
+item	97037	Luminous Cascade Coating Choice	凝微衍光涂装自选
+item	97038	Magazine	弹匣
+item	97039	Rusty Shell	锈痕遗壳
+item	97040	Babel Tower: Cataclysmic Remnants	巴别塔·湮维残厄
+item	97041	Babel Tower: Cataclysmic Remnants	巴别塔·湮维残厄
+item	97042	Babel Tower: Cataclysmic Remnants	巴别塔·湮维残厄
+item	97043	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97044	Socon SSV-1 - Pioneer	索康SSV-1-试行者
+item	97045	Prestige	声望
+item	97046	EXP Material Pack	经验材料包
+item	97047	Hypertune Material Pack	超频共振材料包
+item	97048	6★Weapon Choice Pack	6星武器自选箱
+item	97049	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97050	5★ Weapon Shard Gift Box	五星武器碎片礼盒
+item	97052	Dante	但丁
+item	97053	Chess Queen	皇后棋子
+item	97054	Mammon Platinum Coin	玛门铂金币
+item	97055	Pristine Crystal	素白晶棱
+item	97056	Dessert Coupon	甜点兑换券
+item	97057	Treasure Hunt Voucher	遗珍寻宝奖券
+item	97058	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97059	6★ Weapon Choice Pack	6星武器自选箱
+item	97060	Authority of Rebirth	蜕愈的权柄
+item	97061	Authority of Rebirth	蜕愈的权柄
+item	97062	Authority of Rebirth	蜕愈的权柄
+item	97064	Carnage Crystal	血战原晶
+item	97065	Winner's Core	胜者核心
+item	97066	6★ Weapon Choice Pack	6星武器自选箱
+item	97067	Stellar Crankshaft	星驰曲轴
+item	97070	Simulation Quantum	拟算量子
+item	97072	Data Storage Box	数据储集盒
+item	97073	Nighttime Radiance Coating Choice	夜华流素涂装自选
+item	97074	Service Certificate	勤务证明
+item	97075	Scheduling Request	调度申请
+item	97076	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97078	Chime Talisman	磬纹岁符
+item	97079	Nirvatia: Dirge	涅缇娅·亡歌
+item	97080	Consciousness Tide Dossier (Analyzing)	意识潮汐档案（解析中）
+item	97081	Summer Radiance Voucher	夏光曳辉奖券
+item	97082	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97083	Mystery Medal	疑云秘勋
+item	97084	Sealed Writs	缄封文书
+item	97085	Discernment	明察心证
+item	97086	Retro Module	旧梦模元
+item	97087	Classified Medal	缄秘勋章
+item	97088	Coating Pick Supply Pack	涂装自选补给包
+item	97089	6★ Weapon Choice Pack	6星武器自选箱
+item	97090	Enigma Silver Seal	迷匣银章
+item	97091	Leisure Voucher	悠乐凭券
+item	97092	Exclusive Voucher	专属凭券
+item	97097	S-Rank Omniframe Choice Pack	S级泛用机体自选礼包
+item	97098	Fledged Perfection Coating Choice	逐翼成章涂装自选
+character	1011002	Lee	里
+character	1011003	Lee	里
+character	1011004	Lee	里
+character	1021001	Lucia	露西亚
+character	1021002	Lucia	露西亚
+character	1021003	Lucia	露西亚
+character	1021004	Lucia	露西亚
+character	1021005	Lucia	露西亚
+character	1021006	Lucia	露西亚
+character	1021007	Lucia	露西亚
+character	1031001	Liv	丽芙
+character	1031002	Liv	丽芙
+character	1031003	Liv	丽芙
+character	1031004	Liv	丽芙
+character	1031005	Liv	丽芙
+character	1041002	Bianca	比安卡
+character	1041003	Bianca	比安卡
+character	1041004	Bianca	比安卡
+character	1041005	Bianca	比安卡
+character	1051001	Nanami	七实
+character	1051003	Nanami	七实
+character	1051004	Nanami	七实
+character	1051005	Nanami	七实
+character	1061002	Kamui	神威
+character	1061003	Kamui	神威
+character	1061004	Kamui	神威
+character	1071002	Karenina	卡列尼娜
+character	1071003	Karenina	卡列尼娜
+character	1071004	Karenina	卡列尼娜
+character	1071005	Karenina	卡列尼娜
+character	1081002	Watanabe	渡边
+character	1081003	Watanabe	渡边
+character	1081004	Watanabe	渡边
+character	1091002	Ayla	艾拉
+character	1091003	Ayla	艾拉
+character	1111002	Sophia	苏菲亚
+character	1121002	Chrome	库洛姆
+character	1121003	Chrome	库洛姆
+character	1131002	Vera	薇拉
+character	1131003	Vera	薇拉
+character	1131004	Vera	薇拉
+character	1141003	Rosetta	罗塞塔
+character	1141004	Rosetta	罗塞塔
+character	1161002	Changyu	常羽
+character	1171003	Luna	露娜
+character	1171004	Luna	露娜
+character	1211002	Wanshi	万事
+character	1211003	Wanshi	万事
+character	1221002	No. 21	21号
+character	1221003	No. 21	21号
+character	1231002	Bambinata	邦比娜塔
+character	1241002	Hanying	含英
+character	1241003	Hanying	含英
+character	1251002	Noctis	诺克提
+character	1261003	Alisa	亚里莎
+character	1271003	Lamia	拉弥亚
+character	1281002	BLACK★ROCK SHOOTER	BRS
+character	1291002	Teddy	布偶熊
+character	1291003	Teddy	布偶熊
+character	1301002	Bridget	布丽姬特
+character	1311002	Yata	八咫
+character	1321003	Ishmael	伊什梅尔
+character	1331003	Lilith	莉莉丝
+character	1341002	Jetavie	洁塔薇
+character	1351003	Vergil	维吉尔
+character	1361003	Dante	但丁
+character	1371002	Discord	斜奏
+character	1381003	Veronica	维罗妮卡
+character	1391003	Nirvatia	涅缇娅
+character	1401003	Helentine	海伦汀
+character	1411003	Kurumi Tokisaki	时崎狂三
+character	1421003	Adelyde	阿德莱德
+character	1431003	Leia	莱亚
+character	1441003	Chaos	卡俄斯
+character	1511003	Camu	卡穆
+character	1521003	Qu	曲
+character	1521004	Qu	曲
+character	1531003	Selena	赛琳娜
+character	1531004	Selena	赛琳娜
+character	1531005	Selena	赛琳娜
+character	1541003	Roland	罗兰
+character	1551003	Pulao	蒲牢
+character	1561003	Haicma	哈卡玛
+character	1571003	Noan	诺安
+equip	2013001	Standard Pistol	制式枪
+equip	2014001	Tokarev	黑星
+equip	2015001	Gloomlight	暗影紫光
+equip	2016001	Wolf Fang	噬狼枪
+equip	2016002	Zero Scale	零度定标
+equip	2016003	Scion	赛因
+equip	2022001	Standard Knife	制式刀
+equip	2023001	Combat Knife	护身刀
+equip	2024001	Unbranded Blade	无铭
+equip	2024002	Unbranded Blade	无铭
+equip	2025001	Kuji no Sada	九字之定
+equip	2026001	Lotus Berserker	红莲狂士
+equip	2026002	Inverse - Shadow	影打—逆断
+equip	2026003	Sirius	天狼星
+equip	2026004	Sakura	红樱
+equip	2026005	Crimson Birch	朱桦
+equip	2026006	Sariel	沙利叶
+equip	2032001	Levitator	浮游装置
+equip	2033001	Semi-Auto Turret	半自律攻击炮
+equip	2034001	Fish Mount	型鱼挂载
+equip	2035001	Guardian Mount	卫士挂载
+equip	2036001	Type Zero	零式
+equip	2036002	Benediction	神赐者
+equip	2036003	Dragon Wind	天龙之风
+equip	2043001	Practice Bow	练习用复合弓
+equip	2044001	Pulley Bow	滑轮复合弓
+equip	2045001	Falcon E-3320	猎隼E-3320
+equip	2046001	Ramiel	雷米尔
+equip	2046002	Tonitrus	莱特宁
+equip	2046003	Astraea	阿斯特莉亚
+equip	2053001	Chainsaw	作业用链锯
+equip	2054001	Noise	噪音
+equip	2055001	Lightning Spark	电光石火
+equip	2056001	Inverse - Chimera	奇美拉-逆断
+equip	2056002	Hydro Heat	机韵
+equip	2063001	Greatsword	大剑
+equip	2064001	Suppressor	压乱者
+equip	2065001	Dynamo Greatsword	动轮大剑
+equip	2065050	Star of Bethlehem	伯利恒之星
+equip	2066001	Big Kamui	大神威
+equip	2066002	Darkness	漆黑
+equip	2073001	Bazooka	火箭筒
+equip	2074001	Rifled Gun	螺旋炮
+equip	2075001	Magma Pillar	熔岩之柱
+equip	2075002	Firecrackers	开门红
+equip	2076001	Berserk Fusion	狂乱融合炮
+equip	2076002	Fusion Dragon	核基红龙
+equip	2083001	Machete	双手刀
+equip	2084001	Hunter Knife	切割猎手
+equip	2085001	Stone Heart	石之心
+equip	2085002	Yuan Night	元夜
+equip	2086001	Soul Ripper	斩魂者
+equip	2086002	Peacemaker	镇命者
+equip	2093001	Standard Scythe	制式镰刀
+equip	2094001	Bleak Scythe	黯淡
+equip	2095001	Faded Color	褪色
+equip	2096001	Purple Peony	魏紫
+equip	2096002	St. Elmo	圣艾尔摩
+equip	2096003	Galatea	伽拉忒亚
+equip	2104001	Photophage	噬光
+equip	2105001	Glimpse	掠影
+equip	2106001	Thanatos	塔纳托斯
+equip	2114001	Astray Explorer	异端开拓者
+equip	2115001	RL-03C Black Spike	RL-03C 黑刺
+equip	2116001	Gungnir	冈格尼尔
+equip	2125001	Virtuous Contract	纯白契约
+equip	2126001	Virtuous Contract - Mod	纯白契约·改
+equip	2134001	Iron Star Type VI	黑铁寒星 陆式
+equip	2135001	Guiyun	归云
+equip	2136001	Qinghe	青赫
+equip	2144001	Armor Break Type IX	崩甲 玖式
+equip	2145001	White Qilin	白麟出涧
+equip	2146001	Baji	八极
+equip	2155001	Type-4O Lance	四零式战术长枪
+equip	2156001	Type-4O Lance - Mod	四零式战术长枪·改
+equip	2165001	Cruel Oath	漆黑誓约
+equip	2166001	Cruel Oath - Mod	漆黑誓约·改
+equip	2174001	Genesis	始
+equip	2175001	Solar Ring	冕饵
+equip	2176001	Ozma	奥兹玛
+equip	2184001	Bullet Ant	子弹蚁
+equip	2186001	Scale	天平
+equip	2194001	Overture	序曲
+equip	2195001	Odette	奥黛特
+equip	2196001	Waldmeister	林中主人
+equip	2204001	Standard Gunblade	制式铳刃
+equip	2205001	Kara Type I Gunblade	卡拉一型铳刃
+equip	2206001	Apollo	阿波罗
+equip	2214001	Collaborator	协作者
+equip	2215001	Animus	阿尼姆斯
+equip	2216001	Snore	呼噜
+equip	2224001	Pioneer	拓荒
+equip	2225001	Blooming Rose	纷繁玫瑰
+equip	2226001	Durendal	杜兰德尔
+equip	2234001	Oriflamme	长旒旗枪
+equip	2235001	Glorious Knight	绯煌骑士
+equip	2236001	Phoenix	不死鸟
+equip	2244001	Apocalypse	天启
+equip	2245001	Bipolar Star Rift	双极星间
+equip	2246001	Hestia	赫斯提亚
+equip	2254001	Standard Mode	基准调式
+equip	2255001	Neapolitan Solo	那不勒斯的独奏
+equip	2256001	Sarastro	萨拉斯特罗
+equip	2264001	Gray Iron	灰钢
+equip	2265001	Whitefrost Ruler	霜尺
+equip	2266001	Infinity	无隅
+equip	2274001	Rage	怒飙
+equip	2275001	Red Shift	红移
+equip	2276001	Implosion	聚爆
+equip	2284001	Blast Hammer Prototype	试作型重破锤
+equip	2285001	Despair Breaker	绝境破碎者
+equip	2286001	Illuminare	暗寂闪光
+equip	2294001	Hope of the Village	全村的希望
+equip	2295001	Progressive Knife	高频粒子刀
+equip	2296001	Prometheus	普罗米修斯
+equip	2304001	Dusk Mirage	薄暮幻象
+equip	2305001	Polar Night	极夜
+equip	2306001	Hecate	赫卡忒
+equip	2314001	Heartless Blades	无心利刃
+equip	2315001	Comet's Edge	彗星之锋
+equip	2316001	Sound of Silence	静谧人形之声
+equip	2324001	Composite Armaments Prototype	试作型复合兵装
+equip	2325001	Nuclear Meltdown δ	核子熔断·δ
+equip	2326001	Key of Tempus Gate - Stokes	时隧之钥-斯托克斯
+equip	2334001	Paintbrush Prototype	试作型“画笔”
+equip	2335001	Dual Rainbows	二重虹光
+equip	2336001	Star Voyager	星海漫游者
+equip	2344001	Swiftplume	迅羽
+equip	2345001	Red Sprite	绯霆
+equip	2346001	Nightblaze	夜煌
+equip	2354001	Severed Rain	雨断
+equip	2355001	Returning Wind	风回
+equip	2356001	Perpetuity	今古
+equip	2364001	Lightning Devourer	噬雷
+equip	2365001	Trio-Claws	三重奏
+equip	2366001	Managarm	玛纳加尔姆
+equip	2374001	Golden Heart	黄金之心
+equip	2375001	FPT-II - Mod	FPT-II改
+equip	2376001	Crimson Howl	赤红咆哮
+equip	2384001	Atoll	环礁
+equip	2385001	Reversal Node	逆行交点
+equip	2386001	Metis	墨提斯
+equip	2395001	Rock Cannon	黑岩巨炮
+equip	2396001	★Rock Cannon	★黑岩巨炮
+equip	2404001	Black Raven	漆色渡鸦
+equip	2405001	Pale Plume	苍白羽赫
+equip	2406001	Dark Falcon	暗夜猎隼
+equip	2414001	Emerald Quill	翠墨雀凌
+equip	2415001	Phoenix Edge	鸿浩锋羽
+equip	2416001	Akasha Keyblade	铭钥阙影
+equip	2424001	PESW-II - Mod	PESW-II改
+equip	2425001	White Night's Noise	白夜噪点
+equip	2426001	Hacker's Tune	骇客锐音
+equip	2434001	Reappearance	再临
+equip	2435001	Dark Moon	黯月摧朽
+equip	2436001	Reconstruction of Law	律条重塑
+equip	2444001	Standard Tactical Tonfas	标准型战术旋棍
+equip	2445001	Everburning Ray	不毁玓光
+equip	2446001	Cestus	塞斯特斯
+equip	2454001	Frontier Foliage	塞上秋
+equip	2455001	Moonside Petal	月上海棠
+equip	2456001	Dream Roamer	鹏游蝶梦
+equip	2464001	Load & Rest	落膛之时
+equip	2465001	Eternal Peace	故魂永息
+equip	2466001	Renewed Dawn	明瞳续昼
+equip	2474001	LB - Flash Prototype	试作型LB-疾光
+equip	2475001	Mist Netherlight	雾隐冥光
+equip	2476001	Flamewing of Dawn	拂晓炎翎
+equip	2484001	Rasetsu	夜行罗刹
+equip	2485001	Raijin	祓世御雷
+equip	2486001	Fudo Myo-o	擎殛明王
+equip	2494001	Shield Axe ZL-07 Prototype	试作型盾斧 ZL-07
+equip	2495001	Sparkle ZL-09 - Mod	ZL-09改 辉扬
+equip	2496001	Starlight Glare	隧星盛耀
+equip	2504001	The Last Answer	未元探钥
+equip	2505001	Celestial Reflection	寰映星键
+equip	2506001	Alpha-Omega	伊始与终焉之权
+equip	2514001	Rosy Silhouette	瑰夜绮影
+equip	2515001	Glazed Enigma	璃昼谜魇
+equip	2516001	Sorrow of Fata Morgana	繁宵蜃景之哀
+equip	2524001	Verse Abiding	凝诗
+equip	2525001	Crowned Laurel	月桂之冠
+equip	2526001	Orpheus' Lullaby	奥菲厄斯的摇篮
+equip	2534001	Standard MK II	泛用型MK-2
+equip	2535001	Lethal Shadow	翩行潜夜
+equip	2536001	Final Arbiter	终局裁决者
+equip	2544001	Firecrash	炽陨
+equip	2545001	Fiery Twilight	灼夜
+equip	2546001	Deathless Flame	烬劫归墟
+equip	2555001	Yamato - Kageuchi	阎魔刀·影打
+equip	2556001	Yamato	阎魔刀
+equip	2565001	Devil Hunter Sword	猎魔大剑
+equip	2566001	Devil Sword Dante	魔剑但丁
+equip	2574001	Smiter	殛罪
+equip	2575001	Night Sunderer	涤光裂夜
+equip	2576001	Aurora	奥罗拉
+equip	2584001	Laceration	离裂
+equip	2585001	Spinebreaker	断脊
+equip	2586001	Osseous Guillotine	噬铰骨殇
+equip	2594001	Flamethorn	刺烬
+equip	2595001	Skyradiance	辉穹
+equip	2596001	Empyrean Wrath	怒霆敕天
+equip	2604001	Lotus Wheel MW-03 Prototype	试作型镜轮MW-03
+equip	2605001	Cyan Blossom	苍染之莲
+equip	2606001	Ripples of the Aloft Sea	空境悬海的涟漪
+equip	2614001	Lunar Stride	月壤踏步
+equip	2615001	Skybound Beats	空岛电音
+equip	2616001	Neon Wayfarer	霓虹穿梭机
+equip	2624001	Aftershock Halberd	余震战戟
+equip	2625001	Mirage Halberd	幻象型光戟
+equip	2626001	Mirage Halberd: Amalga	幻象戟·统合
+equip	2634001	Grief's End	止殇
+equip	2635001	Death's Plume	黯羽
+equip	2636001	Obituary for Yesterday	旧日讣告
+equip	2644001	Folded Edge	折锋
+equip	2645001	Ray Slasher	斩光
+equip	2646001	Solar Flare	朗日耀斑
+equip	2654001	Ratchet Blade AX-01 Prototype	试作型枪刃组AX-01
+equip	2655001	BX-02M Fellfrost	BX-02M 寒渊
+equip	2656001	Lightless Dusk	无光暮途
+equip	2664001	Flange	法兰
+equip	2665001	Base Fog	片基灰雾
+equip	2666001	Hear the Bell	遥听归乡的晚钟
+equip	2674001	White Crest	曦刃尺浪
+equip	2675001	Spindrift Shimmer	附浪辉砂
+equip	2676001	Star of Niflheim	尼弗尔海姆的辰星
+equip	2685001	Clock Hands	指针
+equip	2686001	Hour & Minute	时针&分针
+equip	2694001	Iron Vow	铁誓
+equip	2695001	Abyss Forgefire	渊下锻火
+equip	2696001	Unforsaken Beacon	不孤航炬
+equip	2704001	Wind, Sand and Stars	风沙星辰
+equip	2705001	Marrow's Glimmer	嘒嘒星髓
+equip	2706001	Edges of the Twisted Ribbon	扭曲缎带的边陲
+equip	2714001	Creta Weave	白垩天杼
+equip	2715001	Scarlet Shuttle	绯迹星梭
+equip	2716001	Atropos' Verdict	阿特洛波斯之裁
+equip	2980201	Sariel	沙利叶
+equip	2980202	Lupercalia	卢佩卡里亚
+equip	2980301	Lux weapon costume	流光武器时装
+equip	2980401	Bianca weapon costume	比安卡武器时装
+equip	2981101	Gungnir	冈格尼尔
+equip	2981102	Howling Crown	旌风雪冠
+equip	2981301	Starry Clouds	星瀚云渺
+equip	2981401	Baji	八极
+equip	2981701	Luna weapon costume	露娜武器时装
+equip	2982001	Crimson Birch	朱桦
+equip	2984001	Benizakura	粉樱
+equip	2984002	Iris	紫鸢
+equip	2984003	Wolf Fang	噬狼枪
+equip	2991001	Weapon Enhancer	武器强化素材
+equip	2992001	Weapon Enhancer	武器强化素材
+equip	2993001	Weapon Enhancer	武器强化素材
+equip	2994001	Weapon Enhancer	武器强化素材
+equip	3012001	Merli	梅尔妮
+equip	3013001	Pinoff	彼诺芙
+equip	3013002	Pavrey	帕芙莉
+equip	3014001	Archimedes	阿基米德
+equip	3014002	Edison	爱迪生
+equip	3014003	Alice	爱丽丝
+equip	3014004	Cunningham	坎宁安
+equip	3014005	Cottie	库莉珂-永恒
+equip	3014006	Nimitz	尼米兹
+equip	3015001	Carrielynn	嘉莉埃妮
+equip	3015002	Aife	爱芙
+equip	3015003	Ike	艾克
+equip	3015004	Voltaire	伏尔泰
+equip	3015005	Gloria	歌罗达
+equip	3015006	Richelieu	黎塞留
+equip	3015007	Samantha	萨曼达
+equip	3015008	Mozart	莫扎特
+equip	3015009	Boudica	布狄卡
+equip	3015050	Liv: Reindeer	丽芙·驯鹿
+equip	3015051	New Year Fireworks	年禧焰火
+equip	3015052	Lantern Festival: Reunion	元宵·重聚
+equip	3015053	Lee—Celebration under the Moon	里·月下庆典
+equip	3015057	Liv: United	丽芙·团聚一宵
+equip	3015058	Chrome: Banquet	库洛姆·夜宴
+equip	3015059	Bianca: Tipsy Night	比安卡·微醺之夜
+equip	3015060	Luna: Fullmoon Laurel	露娜·满月桂冠
+equip	3015061	Cerberus - Rave Party	三头犬.热音派对
+equip	3015062	ChaCha: Qu	洽洽·曲
+equip	3015063	ChaCha: Hanying	洽洽·含英
+equip	3015064	Nabati: Lucia	纳宝帝·露西亚
+equip	3015065	Nabati: Lee	纳宝帝·里
+equip	3015066	Nabati: Liv	纳宝帝·丽芙
+equip	3015067	Treasure Gem: Bianca	珍宝珠·比安卡
+equip	3015068	Treasure Gem: Nanami	珍宝珠·七实
+equip	3015069	Nanami: Holoverse	七实·全息宇宙
+equip	3015070	Lawson: Mind Station	罗森·心灵驿站
+equip	3015071	Grand Feast of Light	盛筵拾光
+equip	3015072	Liv: Travel Notes	丽芙·漫游小记
+equip	3015073	Gray Raven	灰鸦小队
+equip	3016001	Condelina	康德丽娜
+equip	3016002	Shakespeare	莎士比亚
+equip	3016003	Heisen	海森
+equip	3016004	Darwin	达尔文
+equip	3016005	Hanna	汉娜
+equip	3016006	Cottie	库莉珂
+equip	3016007	Da Vinci	达芬奇
+equip	3016008	Catherine	凯瑟琳
+equip	3016009	Einsteina	爱因斯坦娜
+equip	3016010	Philip II	费列特二世
+equip	3016011	Guinevere	桂尼
+equip	3016012	Frederick	腓特烈
+equip	3016013	Bathlon	芭斯隆
+equip	3016014	Patton	巴顿
+equip	3016015	Chen Jiyuan	辰积原
+equip	3016016	Koya	科亚
+equip	3016017	Leeuwenhoek	列文虎克
+equip	3016018	Wu'an	武安君
+equip	3016019	Flamel	勒梅
+equip	3016020	Lucrezia	卢克雷齐娅
+equip	3016021	Exupery	埃克苏佩里
+equip	3016022	Tifa	提法
+equip	3016023	Jack	杰克
+equip	3016024	Elizabeth	伊丽莎白
+equip	3016025	Seraphine	萨贺芬
+equip	3016026	Marco	玛尔珂
+equip	3016027	Unimate	尤尼梅特
+equip	3016028	Isabel	艾夏
+equip	3016029	Boone	布恩
+equip	3016030	Shelley	雪莱
+equip	3016031	Charlotte	夏洛蒂
+equip	3016032	Turing	图灵
+equip	3016033	Aline	艾琳
+equip	3016034	Diesel	狄瑟尔
+equip	3016035	Fran	弗兰
+equip	3016036	Signa	希格娜
+equip	3016037	Derketo	德珂朵
+equip	3016038	Alphonse	阿尔冯斯
+equip	3016039	Liliana	莉莉安娜
+equip	3016040	Ji Bo'an	姬伯安
+equip	3016041	Cleopatra	克娄帕特拉
+equip	3016042	Chang Wuzi	长梧子
+equip	3016043	Liston	利斯顿
+equip	3016044	Heraclitus	赫拉克利特
+equip	3016045	Wilde	王尔德
+equip	3016046	Herschell	赫尔舍尔
+equip	3016047	Sothoth	索托斯
+equip	3016048	Barcelo	巴塞罗
+equip	3016049	Burana	布兰
+equip	3016050	Klenova	克涅诺娃
+equip	3016051	Hervor	赫尔薇
+equip	3016052	Jeanne	让娜
+equip	3016053	Keats	济慈
+equip	3016054	Natasha	娜塔莎
+equip	3016055	Poincare	庞加莱
+equip	3016056	Joanna	乔安娜
+equip	3016057	Nimue	妮缪
+equip	3016058	Bunsen	本笙
+equip	3016059	Bulgakov	布尔加科夫
+equip	3016060	Feynman	费曼
+equip	3016061	Pavlichenko	帕夫利琴科
+equip	3016062	Clusius	克卢修丝
+equip	3016063	Cogito	柯绮朵
+equip	3016064	Santiago	圣地亚哥
+equip	3016065	Pesanteur	裴桑朵
+equip	3016066	Mousme	莫斯梅
+equip	3016067	Chaos	卡俄斯
+equip	3018053	Ceremony - Liv	礼装·丽芙
+equip	3019050	Vera - Scarlet Summers	薇拉·绯红夏日
+equip	3022001	Merli	梅尔妮
+equip	3023001	Pinoff	彼诺芙
+equip	3023002	Pavrey	帕芙莉
+equip	3024001	Archimedes	阿基米德
+equip	3024002	Edison	爱迪生
+equip	3024003	Alice	爱丽丝
+equip	3024004	Cunningham	坎宁安
+equip	3024006	Nimitz	尼米兹
+equip	3025001	Carrielynn	嘉莉埃妮
+equip	3025002	Aife	爱芙
+equip	3025003	Ike	艾克
+equip	3025004	Voltaire	伏尔泰
+equip	3025005	Gloria	歌罗达
+equip	3025006	Richelieu	黎塞留
+equip	3025007	Samantha	萨曼达
+equip	3025008	Mozart	莫扎特
+equip	3025009	Boudica	布狄卡
+equip	3025050	Liv: Reindeer	丽芙·驯鹿
+equip	3025051	New Year Fireworks	年禧焰火
+equip	3025052	Lantern Festival: Reunion	元宵·重聚
+equip	3025053	Lee—Celebration under the Moon	里·月下庆典
+equip	3025057	Liv: United	丽芙·团聚一宵
+equip	3025058	Chrome: Banquet	库洛姆·夜宴
+equip	3025059	Bianca: Tipsy Night	比安卡·微醺之夜
+equip	3025060	Luna: Fullmoon Laurel	露娜·满月桂冠
+equip	3025061	Cerberus - Rave Party	三头犬.热音派对
+equip	3025062	ChaCha: Qu	洽洽·曲
+equip	3025063	ChaCha: Hanying	洽洽·含英
+equip	3025064	Nabati: Lucia	纳宝帝·露西亚
+equip	3025065	Nabati: Lee	纳宝帝·里
+equip	3025066	Nabati: Liv	纳宝帝·丽芙
+equip	3025067	Treasure Gem: Bianca	珍宝珠·比安卡
+equip	3025068	Treasure Gem: Nanami	珍宝珠·七实
+equip	3025069	Nanami: Holoverse	七实·全息宇宙
+equip	3025070	Lawson: Mind Station	罗森·心灵驿站
+equip	3025071	Grand Feast of Light	盛筵拾光
+equip	3025072	Liv: Travel Notes	丽芙·漫游小记
+equip	3025073	Gray Raven	灰鸦小队
+equip	3026001	Condelina	康德丽娜
+equip	3026002	Shakespeare	莎士比亚
+equip	3026003	Heisen	海森
+equip	3026004	Darwin	达尔文
+equip	3026005	Hanna	汉娜
+equip	3026006	Cottie	库莉珂
+equip	3026007	Da Vinci	达芬奇
+equip	3026008	Catherine	凯瑟琳
+equip	3026009	Einsteina	爱因斯坦娜
+equip	3026010	Philip II	费列特二世
+equip	3026011	Guinevere	桂尼
+equip	3026012	Frederick	腓特烈
+equip	3026013	Bathlon	芭斯隆
+equip	3026014	Patton	巴顿
+equip	3026015	Chen Jiyuan	辰积原
+equip	3026016	Koya	科亚
+equip	3026017	Leeuwenhoek	列文虎克
+equip	3026018	Wu'an	武安君
+equip	3026019	Flamel	勒梅
+equip	3026020	Lucrezia	卢克雷齐娅
+equip	3026021	Exupery	埃克苏佩里
+equip	3026022	Tifa	提法
+equip	3026023	Jack	杰克
+equip	3026024	Elizabeth	伊丽莎白
+equip	3026025	Seraphine	萨贺芬
+equip	3026026	Marco	玛尔珂
+equip	3026027	Unimate	尤尼梅特
+equip	3026028	Isabel	艾夏
+equip	3026029	Boone	布恩
+equip	3026030	Shelley	雪莱
+equip	3026031	Charlotte	夏洛蒂
+equip	3026032	Turing	图灵
+equip	3026033	Aline	艾琳
+equip	3026034	Diesel	狄瑟尔
+equip	3026035	Fran	弗兰
+equip	3026036	Signa	希格娜
+equip	3026037	Derketo	德珂朵
+equip	3026038	Alphonse	阿尔冯斯
+equip	3026039	Liliana	莉莉安娜
+equip	3026040	Ji Bo'an	姬伯安
+equip	3026041	Cleopatra	克娄帕特拉
+equip	3026042	Chang Wuzi	长梧子
+equip	3026043	Liston	利斯顿
+equip	3026044	Heraclitus	赫拉克利特
+equip	3026045	Wilde	王尔德
+equip	3026046	Herschell	赫尔舍尔
+equip	3026047	Sothoth	索托斯
+equip	3026048	Barcelo	巴塞罗
+equip	3026049	Burana	布兰
+equip	3026050	Klenova	克涅诺娃
+equip	3026051	Hervor	赫尔薇
+equip	3026052	Jeanne	让娜
+equip	3026053	Keats	济慈
+equip	3026054	Natasha	娜塔莎
+equip	3026055	Poincare	庞加莱
+equip	3026056	Joanna	乔安娜
+equip	3026057	Nimue	妮缪
+equip	3026058	Bunsen	本笙
+equip	3026059	Bulgakov	布尔加科夫
+equip	3026060	Feynman	费曼
+equip	3026061	Pavlichenko	帕夫利琴科
+equip	3026062	Clusius	克卢修丝
+equip	3026063	Cogito	柯绮朵
+equip	3026064	Santiago	圣地亚哥
+equip	3026065	Pesanteur	裴桑朵
+equip	3026066	Mousme	莫斯梅
+equip	3026067	Chaos	卡俄斯
+equip	3028053	Ceremony - Liv	礼装·丽芙
+equip	3029050	Vera - Scarlet Summers	薇拉·绯红夏日
+equip	3032001	Merli	梅尔妮
+equip	3033001	Pinoff	彼诺芙
+equip	3033002	Pavrey	帕芙莉
+equip	3034001	Archimedes	阿基米德
+equip	3034002	Edison	爱迪生
+equip	3034003	Alice	爱丽丝
+equip	3034004	Cunningham	坎宁安
+equip	3034006	Nimitz	尼米兹
+equip	3035001	Carrielynn	嘉莉埃妮
+equip	3035002	Aife	爱芙
+equip	3035003	Ike	艾克
+equip	3035004	Voltaire	伏尔泰
+equip	3035005	Gloria	歌罗达
+equip	3035006	Richelieu	黎塞留
+equip	3035007	Samantha	萨曼达
+equip	3035008	Mozart	莫扎特
+equip	3035009	Boudica	布狄卡
+equip	3035050	Liv: Reindeer	丽芙·驯鹿
+equip	3035051	New Year Fireworks	年禧焰火
+equip	3035052	Lantern Festival: Reunion	元宵·重聚
+equip	3035053	Lee—Celebration under the Moon	里·月下庆典
+equip	3035057	Liv: United	丽芙·团聚一宵
+equip	3035058	Chrome: Banquet	库洛姆·夜宴
+equip	3035059	Bianca: Tipsy Night	比安卡·微醺之夜
+equip	3035060	Luna: Fullmoon Laurel	露娜·满月桂冠
+equip	3035061	Cerberus - Rave Party	三头犬.热音派对
+equip	3035062	ChaCha: Qu	洽洽·曲
+equip	3035063	ChaCha: Hanying	洽洽·含英
+equip	3035064	Nabati: Lucia	纳宝帝·露西亚
+equip	3035065	Nabati: Lee	纳宝帝·里
+equip	3035066	Nabati: Liv	纳宝帝·丽芙
+equip	3035067	Treasure Gem: Bianca	珍宝珠·比安卡
+equip	3035068	Treasure Gem: Nanami	珍宝珠·七实
+equip	3035069	Nanami: Holoverse	七实·全息宇宙
+equip	3035070	Lawson: Mind Station	罗森·心灵驿站
+equip	3035071	Grand Feast of Light	盛筵拾光
+equip	3035072	Liv: Travel Notes	丽芙·漫游小记
+equip	3035073	Gray Raven	灰鸦小队
+equip	3036001	Condelina	康德丽娜
+equip	3036002	Shakespeare	莎士比亚
+equip	3036003	Heisen	海森
+equip	3036004	Darwin	达尔文
+equip	3036005	Hanna	汉娜
+equip	3036006	Cottie	库莉珂
+equip	3036007	Da Vinci	达芬奇
+equip	3036008	Catherine	凯瑟琳
+equip	3036009	Einsteina	爱因斯坦娜
+equip	3036010	Philip II	费列特二世
+equip	3036011	Guinevere	桂尼
+equip	3036012	Frederick	腓特烈
+equip	3036013	Bathlon	芭斯隆
+equip	3036014	Patton	巴顿
+equip	3036015	Chen Jiyuan	辰积原
+equip	3036016	Koya	科亚
+equip	3036017	Leeuwenhoek	列文虎克
+equip	3036018	Wu'an	武安君
+equip	3036019	Flamel	勒梅
+equip	3036020	Lucrezia	卢克雷齐娅
+equip	3036021	Exupery	埃克苏佩里
+equip	3036022	Tifa	提法
+equip	3036023	Jack	杰克
+equip	3036024	Elizabeth	伊丽莎白
+equip	3036025	Seraphine	萨贺芬
+equip	3036026	Marco	玛尔珂
+equip	3036027	Unimate	尤尼梅特
+equip	3036028	Isabel	艾夏
+equip	3036029	Boone	布恩
+equip	3036030	Shelley	雪莱
+equip	3036031	Charlotte	夏洛蒂
+equip	3036032	Turing	图灵
+equip	3036033	Aline	艾琳
+equip	3036034	Diesel	狄瑟尔
+equip	3036035	Fran	弗兰
+equip	3036036	Signa	希格娜
+equip	3036037	Derketo	德珂朵
+equip	3036038	Alphonse	阿尔冯斯
+equip	3036039	Liliana	莉莉安娜
+equip	3036040	Ji Bo'an	姬伯安
+equip	3036041	Cleopatra	克娄帕特拉
+equip	3036042	Chang Wuzi	长梧子
+equip	3036043	Liston	利斯顿
+equip	3036044	Heraclitus	赫拉克利特
+equip	3036045	Wilde	王尔德
+equip	3036046	Herschell	赫尔舍尔
+equip	3036047	Sothoth	索托斯
+equip	3036048	Barcelo	巴塞罗
+equip	3036049	Burana	布兰
+equip	3036050	Klenova	克涅诺娃
+equip	3036051	Hervor	赫尔薇
+equip	3036052	Jeanne	让娜
+equip	3036053	Keats	济慈
+equip	3036054	Natasha	娜塔莎
+equip	3036055	Poincare	庞加莱
+equip	3036056	Joanna	乔安娜
+equip	3036057	Nimue	妮缪
+equip	3036058	Bunsen	本笙
+equip	3036059	Bulgakov	布尔加科夫
+equip	3036060	Feynman	费曼
+equip	3036061	Pavlichenko	帕夫利琴科
+equip	3036062	Clusius	克卢修丝
+equip	3036063	Cogito	柯绮朵
+equip	3036064	Santiago	圣地亚哥
+equip	3036065	Pesanteur	裴桑朵
+equip	3036066	Mousme	莫斯梅
+equip	3036067	Chaos	卡俄斯
+equip	3038053	Ceremony - Liv	礼装·丽芙
+equip	3039050	Vera - Scarlet Summers	薇拉·绯红夏日
+equip	3042001	Merli	梅尔妮
+equip	3043001	Pinoff	彼诺芙
+equip	3043002	Pavrey	帕芙莉
+equip	3044001	Archimedes	阿基米德
+equip	3044002	Edison	爱迪生
+equip	3044003	Alice	爱丽丝
+equip	3044004	Cunningham	坎宁安
+equip	3044005	Cottie	库莉珂-永恒
+equip	3044006	Nimitz	尼米兹
+equip	3045001	Carrielynn	嘉莉埃妮
+equip	3045002	Aife	爱芙
+equip	3045003	Ike	艾克
+equip	3045004	Voltaire	伏尔泰
+equip	3045005	Gloria	歌罗达
+equip	3045006	Richelieu	黎塞留
+equip	3045007	Samantha	萨曼达
+equip	3045008	Mozart	莫扎特
+equip	3045009	Boudica	布狄卡
+equip	3045050	Liv: Reindeer	丽芙·驯鹿
+equip	3045051	New Year Fireworks	年禧焰火
+equip	3045052	Lantern Festival: Reunion	元宵·重聚
+equip	3045053	Lee—Celebration under the Moon	里·月下庆典
+equip	3045057	Liv: United	丽芙·团聚一宵
+equip	3045058	Chrome: Banquet	库洛姆·夜宴
+equip	3045059	Bianca: Tipsy Night	比安卡·微醺之夜
+equip	3045060	Luna: Fullmoon Laurel	露娜·满月桂冠
+equip	3045061	Cerberus - Rave Party	三头犬.热音派对
+equip	3045062	ChaCha: Qu	洽洽·曲
+equip	3045063	ChaCha: Hanying	洽洽·含英
+equip	3045064	Nabati: Lucia	纳宝帝·露西亚
+equip	3045065	Nabati: Lee	纳宝帝·里
+equip	3045066	Nabati: Liv	纳宝帝·丽芙
+equip	3045067	Treasure Gem: Bianca	珍宝珠·比安卡
+equip	3045068	Treasure Gem: Nanami	珍宝珠·七实
+equip	3045069	Nanami: Holoverse	七实·全息宇宙
+equip	3045070	Lawson: Mind Station	罗森·心灵驿站
+equip	3045071	Grand Feast of Light	盛筵拾光
+equip	3045072	Liv: Travel Notes	丽芙·漫游小记
+equip	3045073	Gray Raven	灰鸦小队
+equip	3046001	Condelina	康德丽娜
+equip	3046002	Shakespeare	莎士比亚
+equip	3046003	Heisen	海森
+equip	3046004	Darwin	达尔文
+equip	3046005	Hanna	汉娜
+equip	3046006	Cottie	库莉珂
+equip	3046007	Da Vinci	达芬奇
+equip	3046008	Catherine	凯瑟琳
+equip	3046009	Einsteina	爱因斯坦娜
+equip	3046010	Philip II	费列特二世
+equip	3046011	Guinevere	桂尼
+equip	3046012	Frederick	腓特烈
+equip	3046013	Bathlon	芭斯隆
+equip	3046014	Patton	巴顿
+equip	3046015	Chen Jiyuan	辰积原
+equip	3046016	Koya	科亚
+equip	3046017	Leeuwenhoek	列文虎克
+equip	3046018	Wu'an	武安君
+equip	3046019	Flamel	勒梅
+equip	3046020	Lucrezia	卢克雷齐娅
+equip	3046021	Exupery	埃克苏佩里
+equip	3046022	Tifa	提法
+equip	3046023	Jack	杰克
+equip	3046024	Elizabeth	伊丽莎白
+equip	3046025	Seraphine	萨贺芬
+equip	3046026	Marco	玛尔珂
+equip	3046027	Unimate	尤尼梅特
+equip	3046028	Isabel	艾夏
+equip	3046029	Boone	布恩
+equip	3046030	Shelley	雪莱
+equip	3046031	Charlotte	夏洛蒂
+equip	3046032	Turing	图灵
+equip	3046033	Aline	艾琳
+equip	3046034	Diesel	狄瑟尔
+equip	3046035	Fran	弗兰
+equip	3046036	Signa	希格娜
+equip	3046037	Derketo	德珂朵
+equip	3046038	Alphonse	阿尔冯斯
+equip	3046039	Liliana	莉莉安娜
+equip	3046040	Ji Bo'an	姬伯安
+equip	3046041	Cleopatra	克娄帕特拉
+equip	3046042	Chang Wuzi	长梧子
+equip	3046043	Liston	利斯顿
+equip	3046044	Heraclitus	赫拉克利特
+equip	3046045	Wilde	王尔德
+equip	3046046	Herschell	赫尔舍尔
+equip	3046047	Sothoth	索托斯
+equip	3046048	Barcelo	巴塞罗
+equip	3046049	Burana	布兰
+equip	3046050	Klenova	克涅诺娃
+equip	3046051	Hervor	赫尔薇
+equip	3046052	Jeanne	让娜
+equip	3046053	Keats	济慈
+equip	3046054	Natasha	娜塔莎
+equip	3046055	Poincare	庞加莱
+equip	3046056	Joanna	乔安娜
+equip	3046057	Nimue	妮缪
+equip	3046058	Bunsen	本笙
+equip	3046059	Bulgakov	布尔加科夫
+equip	3046060	Feynman	费曼
+equip	3046061	Pavlichenko	帕夫利琴科
+equip	3046062	Clusius	克卢修丝
+equip	3046063	Cogito	柯绮朵
+equip	3046064	Santiago	圣地亚哥
+equip	3046065	Pesanteur	裴桑朵
+equip	3046066	Mousme	莫斯梅
+equip	3046067	Chaos	卡俄斯
+equip	3048053	Ceremony - Liv	礼装·丽芙
+equip	3049050	Vera - Scarlet Summers	薇拉·绯红夏日
+equip	3052001	Merli	梅尔妮
+equip	3053001	Pinoff	彼诺芙
+equip	3053002	Pavrey	帕芙莉
+equip	3054001	Archimedes	阿基米德
+equip	3054002	Edison	爱迪生
+equip	3054003	Alice	爱丽丝
+equip	3054004	Cunningham	坎宁安
+equip	3054006	Nimitz	尼米兹
+equip	3055001	Carrielynn	嘉莉埃妮
+equip	3055002	Aife	爱芙
+equip	3055003	Ike	艾克
+equip	3055004	Voltaire	伏尔泰
+equip	3055005	Gloria	歌罗达
+equip	3055006	Richelieu	黎塞留
+equip	3055007	Samantha	萨曼达
+equip	3055008	Mozart	莫扎特
+equip	3055009	Boudica	布狄卡
+equip	3055050	Liv: Reindeer	丽芙·驯鹿
+equip	3055051	New Year Fireworks	年禧焰火
+equip	3055052	Lantern Festival: Reunion	元宵·重聚
+equip	3055053	Lee—Celebration under the Moon	里·月下庆典
+equip	3055057	Liv: United	丽芙·团聚一宵
+equip	3055058	Chrome: Banquet	库洛姆·夜宴
+equip	3055059	Bianca: Tipsy Night	比安卡·微醺之夜
+equip	3055060	Luna: Fullmoon Laurel	露娜·满月桂冠
+equip	3055061	Cerberus - Rave Party	三头犬.热音派对
+equip	3055062	ChaCha: Qu	洽洽·曲
+equip	3055063	ChaCha: Hanying	洽洽·含英
+equip	3055064	Nabati: Lucia	纳宝帝·露西亚
+equip	3055065	Nabati: Lee	纳宝帝·里
+equip	3055066	Nabati: Liv	纳宝帝·丽芙
+equip	3055067	Treasure Gem: Bianca	珍宝珠·比安卡
+equip	3055068	Treasure Gem: Nanami	珍宝珠·七实
+equip	3055069	Nanami: Holoverse	七实·全息宇宙
+equip	3055070	Lawson: Mind Station	罗森·心灵驿站
+equip	3055071	Grand Feast of Light	盛筵拾光
+equip	3055072	Liv: Travel Notes	丽芙·漫游小记
+equip	3055073	Gray Raven	灰鸦小队
+equip	3056001	Condelina	康德丽娜
+equip	3056002	Shakespeare	莎士比亚
+equip	3056003	Heisen	海森
+equip	3056004	Darwin	达尔文
+equip	3056005	Hanna	汉娜
+equip	3056006	Cottie	库莉珂
+equip	3056007	Da Vinci	达芬奇
+equip	3056008	Catherine	凯瑟琳
+equip	3056009	Einsteina	爱因斯坦娜
+equip	3056010	Philip II	费列特二世
+equip	3056011	Guinevere	桂尼
+equip	3056012	Frederick	腓特烈
+equip	3056013	Bathlon	芭斯隆
+equip	3056014	Patton	巴顿
+equip	3056015	Chen Jiyuan	辰积原
+equip	3056016	Koya	科亚
+equip	3056017	Leeuwenhoek	列文虎克
+equip	3056018	Wu'an	武安君
+equip	3056019	Flamel	勒梅
+equip	3056020	Lucrezia	卢克雷齐娅
+equip	3056021	Exupery	埃克苏佩里
+equip	3056022	Tifa	提法
+equip	3056023	Jack	杰克
+equip	3056024	Elizabeth	伊丽莎白
+equip	3056025	Seraphine	萨贺芬
+equip	3056026	Marco	玛尔珂
+equip	3056027	Unimate	尤尼梅特
+equip	3056028	Isabel	艾夏
+equip	3056029	Boone	布恩
+equip	3056030	Shelley	雪莱
+equip	3056031	Charlotte	夏洛蒂
+equip	3056032	Turing	图灵
+equip	3056033	Aline	艾琳
+equip	3056034	Diesel	狄瑟尔
+equip	3056035	Fran	弗兰
+equip	3056036	Signa	希格娜
+equip	3056037	Derketo	德珂朵
+equip	3056038	Alphonse	阿尔冯斯
+equip	3056039	Liliana	莉莉安娜
+equip	3056040	Ji Bo'an	姬伯安
+equip	3056041	Cleopatra	克娄帕特拉
+equip	3056042	Chang Wuzi	长梧子
+equip	3056043	Liston	利斯顿
+equip	3056044	Heraclitus	赫拉克利特
+equip	3056045	Wilde	王尔德
+equip	3056046	Herschell	赫尔舍尔
+equip	3056047	Sothoth	索托斯
+equip	3056048	Barcelo	巴塞罗
+equip	3056049	Burana	布兰
+equip	3056050	Klenova	克涅诺娃
+equip	3056051	Hervor	赫尔薇
+equip	3056052	Jeanne	让娜
+equip	3056053	Keats	济慈
+equip	3056054	Natasha	娜塔莎
+equip	3056055	Poincare	庞加莱
+equip	3056056	Joanna	乔安娜
+equip	3056057	Nimue	妮缪
+equip	3056058	Bunsen	本笙
+equip	3056059	Bulgakov	布尔加科夫
+equip	3056060	Feynman	费曼
+equip	3056061	Pavlichenko	帕夫利琴科
+equip	3056062	Clusius	克卢修丝
+equip	3056063	Cogito	柯绮朵
+equip	3056064	Santiago	圣地亚哥
+equip	3056065	Pesanteur	裴桑朵
+equip	3056066	Mousme	莫斯梅
+equip	3056067	Chaos	卡俄斯
+equip	3058053	Ceremony - Liv	礼装·丽芙
+equip	3059050	Vera - Scarlet Summers	薇拉·绯红夏日
+equip	3062001	Merli	梅尔妮
+equip	3063001	Pinoff	彼诺芙
+equip	3063002	Pavrey	帕芙莉
+equip	3064001	Archimedes	阿基米德
+equip	3064002	Edison	爱迪生
+equip	3064003	Alice	爱丽丝
+equip	3064004	Cunningham	坎宁安
+equip	3064006	Nimitz	尼米兹
+equip	3065001	Carrielynn	嘉莉埃妮
+equip	3065002	Aife	爱芙
+equip	3065003	Ike	艾克
+equip	3065004	Voltaire	伏尔泰
+equip	3065005	Gloria	歌罗达
+equip	3065006	Richelieu	黎塞留
+equip	3065007	Samantha	萨曼达
+equip	3065008	Mozart	莫扎特
+equip	3065009	Boudica	布狄卡
+equip	3065050	Liv: Reindeer	丽芙·驯鹿
+equip	3065051	New Year Fireworks	年禧焰火
+equip	3065052	Lantern Festival: Reunion	元宵·重聚
+equip	3065053	Lee—Celebration under the Moon	里·月下庆典
+equip	3065057	Liv: United	丽芙·团聚一宵
+equip	3065058	Chrome: Banquet	库洛姆·夜宴
+equip	3065059	Bianca: Tipsy Night	比安卡·微醺之夜
+equip	3065060	Luna: Fullmoon Laurel	露娜·满月桂冠
+equip	3065061	Cerberus - Rave Party	三头犬.热音派对
+equip	3065062	ChaCha: Qu	洽洽·曲
+equip	3065063	ChaCha: Hanying	洽洽·含英
+equip	3065064	Nabati: Lucia	纳宝帝·露西亚
+equip	3065065	Nabati: Lee	纳宝帝·里
+equip	3065066	Nabati: Liv	纳宝帝·丽芙
+equip	3065067	Treasure Gem: Bianca	珍宝珠·比安卡
+equip	3065068	Treasure Gem: Nanami	珍宝珠·七实
+equip	3065069	Nanami: Holoverse	七实·全息宇宙
+equip	3065070	Lawson: Mind Station	罗森·心灵驿站
+equip	3065071	Grand Feast of Light	盛筵拾光
+equip	3065072	Liv: Travel Notes	丽芙·漫游小记
+equip	3065073	Gray Raven	灰鸦小队
+equip	3066001	Condelina	康德丽娜
+equip	3066002	Shakespeare	莎士比亚
+equip	3066003	Heisen	海森
+equip	3066004	Darwin	达尔文
+equip	3066005	Hanna	汉娜
+equip	3066006	Cottie	库莉珂
+equip	3066007	Da Vinci	达芬奇
+equip	3066008	Catherine	凯瑟琳
+equip	3066009	Einsteina	爱因斯坦娜
+equip	3066010	Philip II	费列特二世
+equip	3066011	Guinevere	桂尼
+equip	3066012	Frederick	腓特烈
+equip	3066013	Bathlon	芭斯隆
+equip	3066014	Patton	巴顿
+equip	3066015	Chen Jiyuan	辰积原
+equip	3066016	Koya	科亚
+equip	3066017	Leeuwenhoek	列文虎克
+equip	3066018	Wu'an	武安君
+equip	3066019	Flamel	勒梅
+equip	3066020	Lucrezia	卢克雷齐娅
+equip	3066021	Exupery	埃克苏佩里
+equip	3066022	Tifa	提法
+equip	3066023	Jack	杰克
+equip	3066024	Elizabeth	伊丽莎白
+equip	3066025	Seraphine	萨贺芬
+equip	3066026	Marco	玛尔珂
+equip	3066027	Unimate	尤尼梅特
+equip	3066028	Isabel	艾夏
+equip	3066029	Boone	布恩
+equip	3066030	Shelley	雪莱
+equip	3066031	Charlotte	夏洛蒂
+equip	3066032	Turing	图灵
+equip	3066033	Aline	艾琳
+equip	3066034	Diesel	狄瑟尔
+equip	3066035	Fran	弗兰
+equip	3066036	Signa	希格娜
+equip	3066037	Derketo	德珂朵
+equip	3066038	Alphonse	阿尔冯斯
+equip	3066039	Liliana	莉莉安娜
+equip	3066040	Ji Bo'an	姬伯安
+equip	3066041	Cleopatra	克娄帕特拉
+equip	3066042	Chang Wuzi	长梧子
+equip	3066043	Liston	利斯顿
+equip	3066044	Heraclitus	赫拉克利特
+equip	3066045	Wilde	王尔德
+equip	3066046	Herschell	赫尔舍尔
+equip	3066047	Sothoth	索托斯
+equip	3066048	Barcelo	巴塞罗
+equip	3066049	Burana	布兰
+equip	3066050	Klenova	克涅诺娃
+equip	3066051	Hervor	赫尔薇
+equip	3066052	Jeanne	让娜
+equip	3066053	Keats	济慈
+equip	3066054	Natasha	娜塔莎
+equip	3066055	Poincare	庞加莱
+equip	3066056	Joanna	乔安娜
+equip	3066057	Nimue	妮缪
+equip	3066058	Bunsen	本笙
+equip	3066059	Bulgakov	布尔加科夫
+equip	3066060	Feynman	费曼
+equip	3066061	Pavlichenko	帕夫利琴科
+equip	3066062	Clusius	克卢修丝
+equip	3066063	Cogito	柯绮朵
+equip	3066064	Santiago	圣地亚哥
+equip	3066065	Pesanteur	裴桑朵
+equip	3066066	Mousme	莫斯梅
+equip	3066067	Chaos	卡俄斯
+equip	3068053	Ceremony - Liv	礼装·丽芙
+equip	3069050	Vera - Scarlet Summers	薇拉·绯红夏日
+equip	3911001	Memory Enhancer	意识强化素材
+equip	3912001	Memory Enhancer	意识强化素材
+equip	3913001	Memory Enhancer	意识强化素材
+equip	3914001	Memory Enhancer	意识强化素材
+equip	3915001	Memory Enhancer	意识强化素材
+equip	3916001	Memory Enhancer	意识强化素材
+equip	3921001	Memory Enhancer	意识强化素材
+equip	3922001	Memory Enhancer	意识强化素材
+equip	3923001	Memory Enhancer	意识强化素材
+equip	3924001	Memory Enhancer	意识强化素材
+equip	3925001	Memory Enhancer	意识强化素材
+equip	3926001	Memory Enhancer	意识强化素材
+equip	3931001	Memory Enhancer	意识强化素材
+equip	3932001	Memory Enhancer	意识强化素材
+equip	3933001	Memory Enhancer	意识强化素材
+equip	3934001	Memory Enhancer	意识强化素材
+equip	3935001	Memory Enhancer	意识强化素材
+equip	3936001	Memory Enhancer	意识强化素材
+equip	3941001	Memory Enhancer	意识强化素材
+equip	3942001	Memory Enhancer	意识强化素材
+equip	3943001	Memory Enhancer	意识强化素材
+equip	3944001	Memory Enhancer	意识强化素材
+equip	3945001	Memory Enhancer	意识强化素材
+equip	3946001	Memory Enhancer	意识强化素材
+equip	3951001	Memory Enhancer	意识强化素材
+equip	3952001	Memory Enhancer	意识强化素材
+equip	3953001	Memory Enhancer	意识强化素材
+equip	3954001	Memory Enhancer	意识强化素材
+equip	3955001	Memory Enhancer	意识强化素材
+equip	3956001	Memory Enhancer	意识强化素材
+equip	3961001	Memory Enhancer	意识强化素材
+equip	3962001	Memory Enhancer	意识强化素材
+equip	3963001	Memory Enhancer	意识强化素材
+equip	3964001	Memory Enhancer	意识强化素材
+equip	3965001	Memory Enhancer	意识强化素材
+equip	3966001	Memory Enhancer	意识强化素材
+fashion	6000101	Generic	泛用式
+fashion	6000102	Generic - Modified	泛用式·改
+fashion	6000103	Generic - Final	泛用式·终
+fashion	6000104	Chief Mechanic	御座机工
+fashion	6000105	Starry Desert	星砂夜行
+fashion	6000106	Mandala Dance	曼荼纱舞
+fashion	6000201	Generic	泛用式
+fashion	6000202	Generic - Modified	泛用式·改
+fashion	6000203	Generic - Final	泛用式·终
+fashion	6000204	Dream Eater	噬梦机兵
+fashion	6000205	Golden Days	旧日回想
+fashion	6000301	Generic	泛用式
+fashion	6000302	Generic - Modified	泛用式·改
+fashion	6000303	Generic - Final	泛用式·终
+fashion	6000304	Night Fever	殛夜残响
+fashion	6000305	Agony Break	残恸解脱
+fashion	6000401	Generic	泛用式
+fashion	6000402	Generic - Modified	泛用式·改
+fashion	6000403	Generic - Final	泛用式·终
+fashion	6000404	Yaksha Undertow	波旬夜叉
+fashion	6000405	Guard of Hell	狱门魔守
+fashion	6000406	Prince of Darkness	讫夜冥魑
+fashion	6000501	Generic	泛用式
+fashion	6000502	Generic - Modified	泛用式·改
+fashion	6000503	Generic - Final	泛用式·终
+fashion	6000504	Einherjar	灰都骑士
+fashion	6000505	Howling Crown	旌风雪冠
+fashion	6000506	Niki US1000	尼刻US1000
+fashion	6000601	Generic	泛用式
+fashion	6000602	Generic - Modified	泛用式·改
+fashion	6000603	Generic - Final	泛用式·终
+fashion	6000604	Winter Hunter	暗宵冬狩
+fashion	6000605	Ginkgo Ridge	苍山尘叶
+fashion	6000701	Generic	泛用式
+fashion	6000702	Generic - Modified	泛用式·改
+fashion	6000703	Generic - Final	泛用式·终
+fashion	6000704	Flawless Tempo	无瑕乐曲
+fashion	6000705	Scarlet Spring	红绡春榭
+fashion	6000801	Generic	泛用式
+fashion	6000802	Generic - Modified	泛用式·改
+fashion	6000803	Generic - Final	泛用式·终
+fashion	6000804	Wispthorn	荆棘火
+fashion	6000805	Street Rebellion	街头红芒
+fashion	6000806	Fiery Moon	苍空炽月
+fashion	6000901	YoRHa No.2 Type B	寄叶二号B型
+fashion	6000902	Revealing Outfit	Kaine的装束
+fashion	6001001	YoRHa No.9 Type S	寄叶九号S型
+fashion	6001002	Young Man's Outfit	少年的装束
+fashion	6001101	YoRHa Type A No.2	寄叶A型二号
+fashion	6001102	Destroyer Outfit	破坏者装束
+fashion	6001201	Generic	泛用式
+fashion	6001202	Generic - Modified	泛用式·改
+fashion	6001203	Generic - Final	泛用式·终
+fashion	6001204	Hawk Scout	游隼锋候
+fashion	6001205	Night Fume	寂夜余尘
+fashion	6001301	Generic	泛用式
+fashion	6001302	Generic - Modified	泛用式·改
+fashion	6001303	Generic - Final	泛用式·终
+fashion	6001304	Nightingale and Rose	夜莺玫瑰
+fashion	6001305	Aria of Nymph	宁芙浪谣
+fashion	6001401	Generic	泛用式
+fashion	6001402	Generic - Modified	泛用式·改
+fashion	6001403	Generic - Final	泛用式·终
+fashion	6001404	Honor Model	荣勋典范
+fashion	6001405	Nosferatu	长夜魅影
+fashion	6001406	Radiant Respite	余暇沐日
+fashion	6001501	Generic	泛用式
+fashion	6001502	Generic - Modified	泛用式·改
+fashion	6001503	Generic - Final	泛用式·终
+fashion	6001504	Red Hoodie	齿轮红帽
+fashion	6001505	Solar Frost	夏雪微鸣
+fashion	6001506	Silent Seal	玄符不语
+fashion	6001601	Generic	泛用式
+fashion	6001602	Generic - Modified	泛用式·改
+fashion	6001603	Generic - Final	泛用式·终
+fashion	6001604	Sorrowful Rose	黯言蔷薇
+fashion	6001605	Wavebender	绯澜盛律
+fashion	6001606	Mesektet	冥夜日冕
+fashion	6001607	Grandiose Glamor	绮影凛然
+fashion	6001701	Generic	泛用式
+fashion	6001702	Generic - Modified	泛用式·改
+fashion	6001703	Generic - Final	泛用式·终
+fashion	6001704	Fool's Fables	愚世诳言
+fashion	6001705	Billowing Indigo	靛墨烟波
+fashion	6001801	Generic	泛用式
+fashion	6001802	Generic - Modified	泛用式·改
+fashion	6001803	Generic - Final	泛用式·终
+fashion	6001804	Wings of Dawn	祈晓织翼
+fashion	6001805	Dreamcatcher	绮愿稚梦
+fashion	6001901	Generic	泛用式
+fashion	6001902	Generic - Modified	泛用式·改
+fashion	6001903	Generic - Final	泛用式·终
+fashion	6001904	Irisfall Ballad	落华鸢歌
+fashion	6001905	Vox Solaris	晴喻天音
+fashion	6001906	Flowing Dreams	梦隙流形
+fashion	6002001	Generic	泛用式
+fashion	6002002	Generic - Modified	泛用式·改
+fashion	6002003	Generic - Final	泛用式·终
+fashion	6002004	Dragonwood	甲乙青木
+fashion	6002005	Dreamweaver	赤锦洄梦
+fashion	6002101	Generic	泛用式
+fashion	6002102	Generic - Modified	泛用式·改
+fashion	6002103	Generic - Final	泛用式·终
+fashion	6002104	Night Navigator	白夜领航员
+fashion	6002201	Generic	泛用式
+fashion	6002202	Generic - Modified	泛用式·改
+fashion	6002203	Generic - Final	泛用式·终
+fashion	6002204	Fantastical Fellowship	奇境旅伴
+fashion	6002301	Generic	泛用式
+fashion	6002302	Generic - Modified	泛用式·改
+fashion	6002303	Generic - Final	泛用式·终
+fashion	6002304	Maleficent	孤夜黯棘
+fashion	6002305	March Hare	晓兔阗春
+fashion	6002306	Neon Dynamite ☆	炸裂霓虹☆
+fashion	6002307	Warding Ritualist	罡炁祛祟
+fashion	6002401	Generic	泛用式
+fashion	6002402	Generic - Modified	泛用式·改
+fashion	6002403	Generic - Final	泛用式·终
+fashion	6002404	Homecoming	恒想心岸
+fashion	6002405	Summer Glimmer	深夏萤
+fashion	6002501	Generic	泛用式
+fashion	6002502	Generic - Modified	泛用式·改
+fashion	6002503	Generic - Final	泛用式·终
+fashion	6002504	Exorcist	逐魇幽芒
+fashion	6002505	Solitary Dream	拾梦白菀
+fashion	6002506	Pyrewatch	赤红璨焰
+fashion	6002601	Generic	泛用式
+fashion	6002602	Generic - Modified	泛用式·改
+fashion	6002603	Generic - Final	泛用式·终
+fashion	6002604	Swan Lake	天鹅湖畔
+fashion	6002605	Catwalk	猫步轻俏
+fashion	6002606	Dreamland Waltz	梦旋序曲
+fashion	6002701	Generic	泛用式
+fashion	6002702	Generic - Modified	泛用式·改
+fashion	6002703	Generic - Final	泛用式·终
+fashion	6002704	Scarlet Redeemer	苍红救赎
+fashion	6002705	Diving Shadow	浮光潜影
+fashion	6002801	Generic	泛用式
+fashion	6002802	Generic - Modified	泛用式·改
+fashion	6002803	Generic - Final	泛用式·终
+fashion	6002804	Morningstar	闪耀晨星
+fashion	6002805	Dazzler	竞跃纷斓
+fashion	6002806	Blue Crush	滨海涟漪
+fashion	6002901	Generic	泛用式
+fashion	6002902	Generic - Modified	泛用式·改
+fashion	6002903	Generic - Final	泛用式·终
+fashion	6002904	Zhuolu's Rain	蚩龙渊渺
+fashion	6002905	Nightbreaker	破夜极星
+fashion	6002906	Vow of Dragon	绛龙佑岁
+fashion	6002907	Tsubaki	赤樗椿
+fashion	6002908	Stride of Vigor	健朗驰速
+fashion	6002909	Hunt of Retribution	终途巡猎
+fashion	6003001	Generic	泛用式
+fashion	6003002	Generic - Modified	泛用式·改
+fashion	6003003	Generic - Final	泛用式·终
+fashion	6003004	Heartseeker	鹣翎归梦
+fashion	6003005	Arboreal Slumber	亭槐依梦
+fashion	6003101	Generic	泛用式
+fashion	6003102	Generic - Modified	泛用式·改
+fashion	6003103	Generic - Final	泛用式·终
+fashion	6003104	Little Lost Nightmare	迷途梦魇
+fashion	6003105	Revival Remedy	朽骨回生
+fashion	6003106	Tiny Bad Wolf	稚眠绒狼
+fashion	6003201	Generic	泛用式
+fashion	6003202	Generic - Modified	泛用式·改
+fashion	6003203	Generic - Final	泛用式·终
+fashion	6003204	Punk Dynamo	狂骤爆音
+fashion	6003205	Sky Rider	驭龙拏云
+fashion	6003301	Generic	泛用式
+fashion	6003302	Generic - Modified	泛用式·改
+fashion	6003303	Generic - Final	泛用式·终
+fashion	6003304	Nocturnal Watch	长夜瞭望
+fashion	6003305	Twilight Veil	暮色黯星
+fashion	6003306	Sandy Spectrum	沙飞虹芒
+fashion	6003401	Generic	泛用式
+fashion	6003402	Generic - Modified	泛用式·改
+fashion	6003403	Generic - Final	泛用式·终
+fashion	6003404	Abyssal Dye	海渊殊色
+fashion	6003405	Solitary Longings	茕心溯愿
+fashion	6003406	Carmine Ripples	绛鳞游虹
+fashion	6003501	BLACK★ROCK SHOOTER	BRS
+fashion	6003502	Elder Flame	旧日灼焰
+fashion	6003601	Generic	泛用式
+fashion	6003602	Generic - Modified	泛用式·改
+fashion	6003603	Generic - Final	泛用式·终
+fashion	6003604	Sandstream	怀沙朔流
+fashion	6003605	Hell Sing	逐孽游骑
+fashion	6003701	Generic	泛用式
+fashion	6003702	Generic - Modified	泛用式·改
+fashion	6003703	Generic - Final	泛用式·终
+fashion	6003704	Ashen Wings	灰翎飞翩
+fashion	6003705	Resplendent Debut	梨缘韶华
+fashion	6003706	Sparragon's Triumph	龙雀归膺
+fashion	6003801	Generic	泛用式
+fashion	6003802	Generic - Modified	泛用式·改
+fashion	6003803	Generic - Final	泛用式·终
+fashion	6003804	Pixelpop	绚彩节拍
+fashion	6003805	Good Vibrations	泳歌盈步
+fashion	6003806	Blush of Daybreak	绯彩盈曦
+fashion	6003901	Generic	泛用式
+fashion	6003902	Generic - Modified	泛用式·改
+fashion	6003903	Generic - Final	泛用式·终
+fashion	6003904	Moonlight Soliloquy	弥月寒调
+fashion	6003905	Crystalline Glance	璃蓝眸转
+fashion	6003906	Tainted Moonrise	罪妄月华
+fashion	6003907	Graffiti Code	涂鸦法则
+fashion	6004001	Generic	泛用式
+fashion	6004002	Generic - Modified	泛用式·改
+fashion	6004003	Generic - Final	泛用式·终
+fashion	6004004	Ardent Trek	热忱漫途
+fashion	6004005	Radiant Formula	熠耀方程
+fashion	6004101	Generic	泛用式
+fashion	6004102	Generic - Modified	泛用式·改
+fashion	6004103	Generic - Final	泛用式·终
+fashion	6004104	Flying Apsara	瑶云流华
+fashion	6004105	River Dancer	泠泫旖碧
+fashion	6004106	Tapestry of Spring	鸿韵绣春
+fashion	6004201	Generic	泛用式
+fashion	6004202	Generic - Modified	泛用式·改
+fashion	6004203	Generic - Final	泛用式·终
+fashion	6004204	Frosty Perch	霜绫栖鸮
+fashion	6004205	Infernal Deliverance	冥土渡魂
+fashion	6004301	Generic	泛用式
+fashion	6004302	Generic - Modified	泛用式·改
+fashion	6004303	Generic - Final	泛用式·终
+fashion	6004304	Prestigious Accolade	光耀颂赞
+fashion	6004305	Love's Dawn	拂晓长誓
+fashion	6004306	Rippling Luminescence	粼海浮荧
+fashion	6004401	Generic	泛用式
+fashion	6004402	Generic - Modified	泛用式·改
+fashion	6004403	Generic - Final	泛用式·终
+fashion	6004404	Higanbana	彼岸浮华
+fashion	6004501	Generic	泛用式
+fashion	6004502	Generic - Modified	泛用式·改
+fashion	6004503	Generic - Final	泛用式·终
+fashion	6004504	Candy Rider	甜莓绯轮
+fashion	6004505	Starward Dragon	秘龙驰星
+fashion	6004506	Chromatic ☆ Night	虹夜☆漫游
+fashion	6004601	Generic	泛用式
+fashion	6004602	Generic - Modified	泛用式·改
+fashion	6004603	Generic - Final	泛用式·终
+fashion	6004604	Wings of Equilibrium	御衡圣翼
+fashion	6004605	Ritual of Souls	巫渺魂祀
+fashion	6004606	Nightfall Finale	夜诏终章
+fashion	6004607	Cradled Moonfrost	霜尘拥月
+fashion	6004701	Generic	泛用式
+fashion	6004702	Generic - Modified	泛用式·改
+fashion	6004703	Generic - Final	泛用式·终
+fashion	6004704	Conceited Mirage	遐寐矜妄
+fashion	6004705	Fatal Temptation	妖蛊魇色
+fashion	6004706	Roulette of Stolen Time	诡祚轮契
+fashion	6004801	Generic	泛用式
+fashion	6004802	Generic - Modified	泛用式·改
+fashion	6004803	Generic - Final	泛用式·终
+fashion	6004804	Obsidian Balladeer	曜弦游吟
+fashion	6004805	Threads of Destiny	缘纺祈糸
+fashion	6004806	Shimmering Tide	汐光曳影
+fashion	6004901	Generic	泛用式
+fashion	6004902	Generic - Modified	泛用式·改
+fashion	6004903	Generic - Final	泛用式·终
+fashion	6004904	Mischievous Wings	翼痕悦趣
+fashion	6004905	Sunny Splash	晴滩涟影
+fashion	6004906	Ember Ceremony	烬色礼典
+fashion	6005001	Generic	泛用式
+fashion	6005002	Generic - Modified	泛用式·改
+fashion	6005003	Generic - Final	泛用式·终
+fashion	6005004	Hollow Crown	焰骸孤冕
+fashion	6005005	Sanguine Justice	焰血裁决
+fashion	6005101	Vergil	维吉尔
+fashion	6005201	Dante	但丁
+fashion	6005301	Generic	泛用式
+fashion	6005302	Generic - Modified	泛用式·改
+fashion	6005303	Generic - Final	泛用式·终
+fashion	6005304	Thorns of Crimson	绯烬黯棘
+fashion	6005305	Night Sonata	旖夜咏奏
+fashion	6005306	Sunlit Tides	晴屿漫汐
+fashion	6005307	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6005401	Generic	泛用式
+fashion	6005402	Generic - Modified	泛用式·改
+fashion	6005403	Generic - Final	泛用式·终
+fashion	6005404	Moonweave Shorn	胧月裂帛
+fashion	6005405	Blossom Breeze	纤卉裁风
+fashion	6005501	Generic	泛用式
+fashion	6005502	Generic - Modified	泛用式·改
+fashion	6005503	Generic - Final	泛用式·终
+fashion	6005504	Sash of Silence	冥神绶寂
+fashion	6005505	Stygian Pinion	冥契妖翎
+fashion	6005601	Generic	泛用式
+fashion	6005602	Generic - Modified	泛用式·改
+fashion	6005603	Generic - Final	泛用式·终
+fashion	6005604	Lotus Ballad	莲歌行
+fashion	6005605	Fluttering Ballet	悠羽倾舞
+fashion	6005701	Generic	泛用式
+fashion	6005702	Generic - Modified	泛用式·改
+fashion	6005703	Generic - Final	泛用式·终
+fashion	6005704	Poetic Journey	熊迹旅诗
+fashion	6005705	Drift Into Summer	浮梦浅夏
+fashion	6005801	Generic	泛用式
+fashion	6005802	Generic - Modified	泛用式·改
+fashion	6005803	Generic - Final	泛用式·终
+fashion	6005804	Gilded Creed	圣律锢金
+fashion	6005901	Generic	泛用式
+fashion	6005902	Generic - Modified	泛用式·改
+fashion	6005903	Generic - Final	泛用式·终
+fashion	6005904	Sylvan Intercessor	幽林巫祷
+fashion	6005905	Fading Reverie	旖梦逝影
+fashion	6006001	Generic	泛用式
+fashion	6006002	Generic - Modified	泛用式·改
+fashion	6006003	Generic - Final	泛用式·终
+fashion	6006004	Unending Pursuit	矢志猎踪
+fashion	6006101	Generic	泛用式
+fashion	6006102	Generic - Modified	泛用式·改
+fashion	6006103	Generic - Final	泛用式·终
+fashion	6006104	Nightshroud Coronet	雾夜赤冕
+fashion	6006105	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6006106	The Sword's Reflection	拭剑问尘
+fashion	6006201	Generic	泛用式
+fashion	6006202	Generic - Modified	泛用式·改
+fashion	6006203	Generic - Final	泛用式·终
+fashion	6006204	Azure Embrace	缱绻晴空
+fashion	6006205	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6006206	Hardcore Service	硬核侍礼
+fashion	6006301	Generic	泛用式
+fashion	6006302	Generic - Modified	泛用式·改
+fashion	6006303	Generic - Final	泛用式·终
+fashion	6006304	Blazing Rhythm	炽音破律
+fashion	6006305	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6006401	Kurumi Tokisaki	时崎狂三
+fashion	6006501	Generic	泛用式
+fashion	6006502	Generic - Modified	泛用式·改
+fashion	6006503	Generic - Final	泛用式·终
+fashion	6006504	Calamity's End	禁隙摧厄
+fashion	6006505	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6006601	Generic	泛用式
+fashion	6006602	Generic - Modified	泛用式·改
+fashion	6006603	Generic - Final	泛用式·终
+fashion	6006604	Brilliant Instant	揽光一瞬
+fashion	6006605	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6006701	Generic	泛用式
+fashion	6006702	Generic - Modified	泛用式·改
+fashion	6006703	Generic - Final	泛用式·终
+fashion	6006704	Odyssey of All Beings	众生巡礼
+fashion	6006705	Generic - Final Alternate Coating	泛用式·终 异色涂装
+fashion	6110101	Generic	泛用式
+fashion	6110102	Generic - Modified	泛用式·改
+fashion	6110103	Generic - Final	泛用式·终
+fashion	6110104	Gray Feathers: Palefire	灰羽·异火
+fashion	6110105	Ivy	常春藤
+fashion	6110301	Generic	泛用式
+fashion	6110302	Generic - Modified	泛用式·改
+fashion	6110303	Generic - Final	泛用式·终
+fashion	6110304	Gray Feathers: Entropy	灰羽·乱数
+fashion	6110305	Ashen End	终焉灰烬
+fashion	6110306	Oceanic Blues	深海蓝调
+fashion	6110307	Illusionist	撷影迷情
+fashion	6210101	Generic	泛用式
+fashion	6210102	Generic - Modified	泛用式·改
+fashion	6210103	Generic - Final	泛用式·终
+fashion	6210104	Daybreak	破晓
+fashion	6210105	Gray Feathers: Lotus	灰羽·红莲
+fashion	6210106	Rain Walking	雨街漫步
+fashion	6210201	Generic	泛用式
+fashion	6210202	Generic - Modified	泛用式·改
+fashion	6210203	Generic - Final	泛用式·终
+fashion	6210204	Gothic	哥特机兵
+fashion	6210205	Gray Feathers: Dawn	灰羽·黎明
+fashion	6210206	Holiday of Eden	伊甸假日
+fashion	6210301	Generic	泛用式
+fashion	6210302	Generic - Modified	泛用式·改
+fashion	6210303	Generic - Final	泛用式·终
+fashion	6210304	Gray Feathers: Crimson Abyss	灰羽·深红之渊
+fashion	6210305	Final Journey	终末之旅
+fashion	6210306	Seaside Sunbath	热夏白贝
+fashion	6210307	Azure Apocalypse	末世绀华
+fashion	6210401	Generic	泛用式
+fashion	6210402	Generic - Modified	泛用式·改
+fashion	6210403	Generic - Final	泛用式·终
+fashion	6210404	Eventide Glow	朱云流霭
+fashion	6210405	Dance of Ripplets	鳞波沫舞
+fashion	6210406	Vermillion Bargain	罪誓茜羽
+fashion	6310101	Generic	泛用式
+fashion	6310102	Generic - Modified	泛用式·改
+fashion	6310103	Generic - Final	泛用式·终
+fashion	6310104	Tiara	银庭花冠
+fashion	6310105	Gray Feathers: Eclipse	灰羽·蚀暗
+fashion	6310106	Maid of Time	时之女仆
+fashion	6310107	Christmas Promise	圣诞之约
+fashion	6310108	Generic	生命之星
+fashion	6310109	Agent Peacock	假面丽影
+fashion	6310201	Generic	泛用式
+fashion	6310202	Generic - Modified	泛用式·改
+fashion	6310203	Generic - Final	泛用式·终
+fashion	6310204	Gray Feathers: Lux	灰羽·流光
+fashion	6310205	Florescence	纺光同尘
+fashion	6310206	Lingering Fragrance	垂露芳馥
+fashion	6310301	Generic	泛用式
+fashion	6310302	Generic - Modified	泛用式·改
+fashion	6310303	Generic - Final	泛用式·终
+fashion	6310304	Skeletal Bride	骸骨新娘
+fashion	6310305	Gray Feathers: Luminance	灰羽·仰光
+fashion	6310306	Puella Subnautica	深海少女
+fashion	6310307	Snowbreak Bloom	雪解百合
+fashion	6410101	Generic	泛用式
+fashion	6410102	Generic - Modified	泛用式·改
+fashion	6410103	Generic - Final	泛用式·终
+fashion	6410104	Thistle	蓟
+fashion	6410105	Gray Feathers: Zero	灰羽·零度
+fashion	6410301	Generic	泛用式
+fashion	6410302	Generic - Modified	泛用式·改
+fashion	6410303	Generic - Final	泛用式·终
+fashion	6410304	Pact of Zero	零时合约
+fashion	6410305	Ink-lit Hermit	幽涧青卞
+fashion	6410306	Grace	天赐恩典
+fashion	6410307	Spring Huntress	春围巡狩
+fashion	6510101	Generic	泛用式
+fashion	6510102	Generic - Modified	泛用式·改
+fashion	6510103	Generic - Final	泛用式·终
+fashion	6510104	Gray Feathers: Storm	灰羽·风暴
+fashion	6510301	Generic	泛用式
+fashion	6510302	Generic - Modified	泛用式·改
+fashion	6510303	Generic - Final	泛用式·终
+fashion	6510304	Gray Feathers: Pulse	灰羽·脉冲
+fashion	6510305	Shooting Star	辉煌流星
+fashion	6510306	Summer Triangle	潮汐心景
+fashion	6510307	Beach Frolics	鲨滩嬉戏
+fashion	6610101	Generic	泛用式
+fashion	6610102	Generic - Modified	泛用式·改
+fashion	6610103	Generic - Final	泛用式·终
+fashion	6610104	End Messenger	终焉讯使
+fashion	6610105	Gray Feathers: Bastion	灰羽·重能
+fashion	6610301	Generic	泛用式
+fashion	6610302	Generic - Modified	泛用式·改
+fashion	6610303	Generic - Final	泛用式·终
+fashion	6610304	Gray Feathers: Tenebrion	灰羽·暗能
+fashion	6610305	Shadow Vanguard	闇影尖兵
+fashion	6610306	Spectral Parade	万灵游行
+fashion	6610307	Tiger Imperium	扬威虎将
+fashion	6710101	Generic	泛用式
+fashion	6710102	Generic - Modified	泛用式·改
+fashion	6710103	Generic - Final	泛用式·终
+fashion	6710104	Gray Feathers: Blast	灰羽·爆裂
+fashion	6710105	Crack 'n Blast	爆竹声中
+fashion	6710301	Generic	泛用式
+fashion	6710302	Generic - Modified	泛用式·改
+fashion	6710303	Generic - Final	泛用式·终
+fashion	6710304	Gray Feathers: Ember	灰羽·烬燃
+fashion	6710305	Machina	鬼装神机
+fashion	6710306	Tulle Redbud	薄纱紫荆
+fashion	6710307	Silver White	白色恋人
+fashion	6710308	Deed of Snow Leopard	雪豹之契
+fashion	6710309	Bloody Love	猩红注射
+fashion	6810101	Generic	泛用式
+fashion	6810102	Generic - Modified	泛用式·改
+fashion	6810103	Generic - Final	泛用式·终
+fashion	6810104	Gray Feathers: Nightblade	灰羽·夜刃
+fashion	6810301	Generic	泛用式
+fashion	6810302	Generic - Modified	泛用式·改
+fashion	6810303	Generic - Final	泛用式·终
+fashion	6810304	Field Training	荒野集训
+fashion	6810305	Skyline Trial	天际试行
+fashion	6810306	Captain Hook	弯钩船长
+fashion	6903201	Spring Breeze	春风浅
+fashion	6910101	Generic	泛用式
+fashion	6910102	Generic - Modified	泛用式·改
+fashion	6910103	Generic - Final	泛用式·终
+fashion	6910104	Adventurous Spirit	冒险精神
+fashion	6910105	Aster Hare	紫苑跃兔
+fashion	6910106	Lost Butterfly	逐声迷蝶
+item	13019748	Emerge Transformed	“破茧成蝶”
