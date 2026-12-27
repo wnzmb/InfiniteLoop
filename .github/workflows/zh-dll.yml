@@ -94,9 +94,12 @@ jobs:
           set -euo pipefail
           dll=$(find up/AscNet.SDKServer/bin/Release -name AscNet.SDKServer.dll | head -1)
           test -n "$dll"
+          common=$(find up/AscNet.Common/bin/Release -name AscNet.Common.dll | head -1)
+          test -n "$common"
           mkdir -p dist
           cp "$dll" dist/AscNet.SDKServer.dll
-          ls -l dist/AscNet.SDKServer.dll
+          cp "$common" dist/AscNet.Common.dll
+          ls -l dist/AscNet.SDKServer.dll dist/AscNet.Common.dll
           python3 - <<'PY'
           data = open('dist/AscNet.SDKServer.dll', 'rb').read()
           for s in ['数据管理', '批量操作', '玩法与活动', '更多设置', '最近变更', '撤销：']:
@@ -116,11 +119,12 @@ jobs:
           assert len(lines) > 4000, '名字表条数异常'
           for s in ['1\x1fCogs\t螺母', '3\x1fBlack Card\t黑卡', '4\x1fSerum\t免疫血清']:
               assert s in text, s
-          data = pathlib.Path('dist/AscNet.SDKServer.dll').read_bytes()
-          assert b'ZhNames' in data, 'dll 里没有 ZhNames'
-          print('名字覆盖表校验通过')
+          common = pathlib.Path('dist/AscNet.Common.dll').read_bytes()
+          assert b'ZhNames' in common, 'AscNet.Common.dll 里没有 ZhNames'
+          assert b'Lookup' in common, 'AscNet.Common.dll 里没有 Lookup'
+          print(f'名字覆盖表校验通过（AscNet.Common.dll {len(common):,} 字节）')
           PY
-          (cd dist && sha256sum AscNet.SDKServer.dll > SHA256SUMS && cat SHA256SUMS)
+          (cd dist && sha256sum AscNet.SDKServer.dll AscNet.Common.dll > SHA256SUMS && cat SHA256SUMS)
 
       - uses: actions/upload-artifact@v4
         if: steps.ref.outputs.build == 'true'
@@ -140,25 +144,26 @@ jobs:
           sha="${{ steps.ref.outputs.sha }}"
           gh release delete "zh-$ref" -R "$GITHUB_REPOSITORY" --yes 2> /dev/null || true
           cat > notes.md <<EOF
-          ### 中文版 AscNet.SDKServer.dll · 上游 \`$ref\`
+          ### 中文版 dll（AscNet.SDKServer + AscNet.Common）· 上游 \`$ref\`
 
           - 上游 tag: \`$ref\`
           - tag commit: \`$sha\`
-          - 内容: 数据管理面板全中文（共用词典 + 10 个界面模块中文表 + 变更记录中文表）\n- 数据名: 道具 / 构造体 / 装备 / 涂装名称换成国服简体中文（查不到回落英文）
+          - 内容: 数据管理面板全中文（共用词典 + 10 个界面模块中文表 + 变更记录中文表）
+          - 数据名: 道具 / 构造体 / 装备 / 涂装名称换成国服简体中文（查不到回落英文），改在 AscNet.Common.dll
           - 未翻译的新增键自动回落英文（不会出现 undefined）
 
           安装（手机 Termux，必须 rm + cp，避免硬链接连带改掉旧 release）：
 
           \`\`\`
           cd ~/.local/share/infinite-loop
-          rm current/server/AscNet.SDKServer.dll
-          cp /sdcard/Download/InfiniteLoop/AscNet.SDKServer.dll current/server/AscNet.SDKServer.dll
-          sha256sum current/server/AscNet.SDKServer.dll
+          rm current/server/AscNet.SDKServer.dll current/server/AscNet.Common.dll
+          cp /sdcard/Download/InfiniteLoop/AscNet.SDKServer.dll /sdcard/Download/InfiniteLoop/AscNet.Common.dll current/server/
+          sha256sum current/server/AscNet.SDKServer.dll current/server/AscNet.Common.dll
           \`\`\`
 
           改动记录见本次运行的 “打中文补丁” 日志。
           EOF
-          gh release create "zh-$ref" dist/AscNet.SDKServer.dll dist/SHA256SUMS \
+          gh release create "zh-$ref" dist/AscNet.SDKServer.dll dist/AscNet.Common.dll dist/SHA256SUMS \
             --title "中文 dll · $ref" --notes-file notes.md -R "$GITHUB_REPOSITORY"
 
       - name: 汇总
